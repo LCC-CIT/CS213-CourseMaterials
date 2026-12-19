@@ -1,17 +1,17 @@
 ---
-title: CS 212 Syllabus
+title: CS 213 Syllabus
 ---
 
-<h1>Artificial Intelligence Programming 1</h1>
+<h1>Artificial Intelligence Programming 2</h1>
 
-<h2>CS 212 Syllabus for Fall 2026</h2>
+<h2>CS 213 Syllabus for Winter 2027</h2>
 
 | <u>Class</u>      |                                                              |      | <u>Instructor</u> |                                                              |
 | ----------------- | ------------------------------------------------------------ | ---- | ----------------- | ------------------------------------------------------------ |
-| **Course Number** | CS 212                                                       |      | **Name**          | Brian Bird                                                   |
-| **CRN**           | Hybrid (on campus) 22143<br />Online 22144                   |      | **E-mail**        | [birdb@lanecc.edu](mailto:birdb@lanecc.edu)                  |
-| **Day & Time**    | Tu, Th 10:00&ndash;11:50                                     |      | **Office Hours**  | M, W 2:00&ndash;2:50 (In person & Zoom)<br />Tu, Th 1:00&ndash;1:50 (Lab, in person) |
-| **Classroom**     | Building 19, Room 126<br /><a href="https://lanecc.zoom.us/j/99586887638" target="_blank">Zoom meeting</a> |      | **Office / Lab**  | M, W: Bldg 19, Rm 152 & <a href="https://lanecc.zoom.us/j/8982554800" target="_blank">Zoom</a><br />Tu, Th: CIT Lab (Bldg 19, Rm 135) |
+| **Course Number** | CS 213                                                       |      | **Name**          | Brian Bird                                                   |
+| **CRN**           | Hybrid (on campus) 31462<br />Online 31463                   |      | **E-mail**        | [birdb@lanecc.edu](mailto:birdb@lanecc.edu)                  |
+| **Day & Time**    | Tu, Th 12:00&ndash;1:50                                      |      | **Office Hours**  | M, W 4:00&ndash;4:50 <br />In person & on Zoom               |
+| **Classroom**     | Bldg. 19, Room 126 and [Zoom](https://lanecc.zoom.us/j/95646808995) |      | **Office**        | Tu&mdash;Th: Bldg 19, Rm 152 and [Zoom](https://lanecc.zoom.us/j/8982554800) |
 
 <h2>Table of Contents</h2>
 
@@ -19,19 +19,19 @@ title: CS 212 Syllabus
 
 ## Course Description
 
-This course provides an overview of the field of Artificial Intelligence (AI) and how to write computer programs that use AI. Students will learn what AI is, how machine learning works and how to write programs using AI libraries, models and techniques. There will be a focus on generative AI and LLMs (Large Language Models) and how to write programs that use LLMs. The risks and dangers and ethical issues related to AI will be explored along with its potential benefits.
+Building on CS 212, covers more ways to write AI-powered software using Large Language Models (LLMs). Students will learn to: use Model Context Protocol (MCP), Fine-tune models, manage AI agents and run small LLMs on local computers while continuing to learn to do AI-assisted coding.
 
 ## Learning Outcomes
 
-Upon successful completion of this course, students will be able to:
+Upon successful completion of this course, the student will be able to:
 
-1. Explain what AI programming is.
-2. Discuss the potential dangers and benefits of AI to society.
-3. Write programs that use symbolic AI techniques.
-4. Understand basic principles of Machine Learning (ML).
-5. Be able to prepare data for ML training.
-6. Write programs that use statistical ML techniques.
-7. Write programs that use neural networks.
+1. Understand recent developments in the field of AI.
+2. Effectively use AI to write and test computer software.
+3. Write software that uses or can be used by AI through the Model Context Protocol MCP.
+4. Fine-tune open LLMs for use in custom software applications.
+5. Run small LLMs "locally" on a consumer grade computer and write software to use a local LLM.
+6. Write software that uses AI agents.
+7. Apply critical thinking and actions in response to social and ethics issues presented by AI.
 
 
 
@@ -40,8 +40,6 @@ Upon successful completion of this course, students will be able to:
 #### Course Materials
 
 There is no textbook for this class. In place of a textbook you will read online tutorials and other free online resources.
-
-<a href="https://www.elementsofai.com" target="_blank">Elements of AI</a>, is a free high-quality course that I recommend, although it won't be directly used in this course. Elements of AI is mainly for non-programmers, but does a good job of covering many concepts relevant to this course.
 
 #### Learning Management System
 
@@ -53,7 +51,7 @@ All of the software required for this class is free.  You can use any operating 
 
 #### Software Required for Course Work
 
-See the <a href="https://lcc-cit.github.io/CS212-CourseMaterials/CS212_GettingStartedGuide.html" target="_blank">Getting Started Guide</a> for a list of the software needed for this class.
+See the <a href="https://lcc-cit.github.io/CS213-CourseMaterials/CS213_GettingStartedGuide.html" target="_blank">Getting Started Guide</a> for a list of the software needed for this class.
 
 You will need to download and install any software you don't already have on your computer. The software has already been installed on the computers in the classroom and in the CIT computer lab.
 
@@ -90,13 +88,13 @@ The table below summarizes the possible points for each assessment task as well 
 | **Assessment Tasks**               | **Points Each**          | **Total Points** | Percentage |
 | ---------------------------------- | ------------------------ | ---------------- | ---------- |
 | Labs  1 - 8                        | 40                       | 320              | 32%        |
-| Code  Reviews<sup>*</sup> 1 - 8    | 8                        | 64               | 6.5%       |
-| Reading  Quizzes<sup>*</sup> 1 - 8 | 8                        | 64               | 6.5%       |
-| Term Project                       | 252                      | 252              | 25%        |
+| Code  Reviews<sup>*</sup> 1 - 8    | 8                        | 64               | 6.4%       |
+| Reading  Quizzes<sup>*</sup> 1 - 8 | 8                        | 64               | 6.4%       |
+| Term Project                       | 252                      | 252              | 25.2%        |
 | Midterm and Final Quizzes          | Midterm: 100, Final: 200 | 300              | 30%        |
 | **Course Total**                   |                          | **1000**         |            |
 
-<sup>*</sup> The code review and reading quiz with the lowest grade will be dropped from the grade calculation.
+<sup>*</sup> The lowest code review grade and the lowest reading quiz grade will be dropped from the grade calculation.
 
 ### Grade Scale
 
@@ -135,14 +133,14 @@ While students are encouraged to discuss assignments and to use each other as re
 
 ### Use of AI
 
-Generative AI tools such as Claude, Gemini or ChatGPT are useful resources and you are encouraged to use them, but don't use them to give you quiz answers or do your assignments for you. Use them to help you learn, to come up with ideas, or for drafts of text you write.
+Generative AI tools such as Claude, Gemini or ChatGPT are useful resources and you are encouraged to use them, but don't use them to give you quiz answers. There will be some programming assignments where you will use AI to do programming and others where you will use it to help you, but not to do the coding. The lab instructions will make clear how AI can be used in a particular lab assignment.
 
 ### Late Work
 
-- Grades for assignments submitted after the due date will be reduced by 10%.
-- No late assignments accepted after Tuesday of week 11, finals week.
-- Quizzes and exams cannot be taken after the due date. 
-  Plan ahead! Exceptions will only be made for illness or emergency situations.
+- Grades for assignments submitted after the due date will be reduced by up to 10%.
+- **No late assignments accepted after Tuesday of week 11, finals week.**
+- **Quizzes and exams cannot be taken after the due date.** 
+  Exceptions will only be made for illness or emergency situations.
 
  
 
@@ -156,7 +154,7 @@ Lane Community College (LCC) is dedicated to providing inclusive learning enviro
 **Location:** Main Campus, Building 19, Room 263A
 
 **Remote Support through Support Hub:** Monday - Thursday 9:00am&ndash;12:30 and 1:30pm&ndash;3:00pm. 
-Enter the Support Hub by going to <a href="https://www.lanecc.edu/hub" target="_blank">lanecc.edu/hub</a>. Wait for a Lane staff to let you into the Zoom.
+Enter the Support Hub by going to <a href="https://www.lanecc.edu/hub" target="_blank">lanecc.edu/hub</a>. Wait for a Lane staff member to let you into the Zoom.
 
 **Phone:** Voice, (541) 463-5150 TTY: 711, Monday&mdash;Friday 9:00am&ndash;12:30pm and 1:30pm&ndash;3:00pm.
 **Email:** AccessibleResources@lanecc.edu
@@ -172,18 +170,18 @@ For upcoming closures, please visit the <a href="https://www.lanecc.edu/disabili
 
 ## Schedules
 
-### Academic Calendar for Fall Term 2026
+### Academic Calendar for Winter Term 2027
 
-| Event                                  | Date              |                  |
-| -------------------------------------- | ----------------- | ---------------- |
-| Fall term classes begin                | 9/28              | Monday           |
-| Last day to receive refund             | 10/5              | Monday           |
-| Veteran’s Day&mdash;college closed     | 11/11             | Wednesday        |
-| Last day for schedule changes          | 11/20             | Friday           |
-| Thanksgiving Vacation – college closed | 11/26&ndash;11/29 | Thursday, Friday |
-| Final exam                             | 12/8              | Tuesday          |
+| Event                                      | Date |         |
+| ------------------------------------------ | ---- | ------- |
+| Winter term classes begin                    | 1/4  | Monday  |
+| Last day to receive refund                 | 1/11 | Monday  |
+| MLK Jr. holiday&mdash;college closed      | 1/18 | Monday  |
+| Presidents Day&mdash;college closed | 2/15 | Monday  |
+| Last day for schedule changes              | 2/26 | Friday  |
+| Final exam                                 | 3/16 | Tuesday |
 
-View <a href="https://www.lanecc.edu/calendars/academic-calendar" target="_blank">academic calendars</a> on the LCC web site.  
+View [academic calendars](https://www.lanecc.edu/calendars/academic-calendar) on the LCC web site.  
 
 ### Weekly Learning Activities
 
@@ -205,19 +203,19 @@ View <a href="https://www.lanecc.edu/calendars/academic-calendar" target="_blank
 
 (Tentative, may be subject to change)
 
-| Week             | Topics                                | Activities                                                   |
+| Week / days | Topics                                | Activities                                  |
 | ---------------- | ------------------------------------- | ------------------------------------------------------------ |
-| **1**<br />9/28  | Intro to AI<br />Python               | Introduce yourself on Discord<br />Start lab 1&mdash;Python & expert systems<br />Quiz 1 |
-| **2**<br />10/5  | TBD                        | Start lab 2&mdash;Python and SMT solver<br />Quiz 2<br />Lab 1 code review, production version |
-| **3**<br />10/12 | Intro to ML and Bayes                 | Start lab 3&mdash;ML & Bayes rule<br />Quiz 3<br />Lab 2 code review, production version |
-| **4**<br />10/19 | Training an ML Model                  | Start lab 4&mdash;Evaluating a text classifier<br />Quiz 4<br />Lab 3 code review, production version |
-| **5**<br />10/26 | History of AI and Midterm Quiz        | Lab 4 code review, production version<br />Midterm quiz: Thursday, 10/29 (hybrid section)<br />See Canvas for locations and dates for the online class section. |
-| **6**<br />11/2  | Neural Networks                       | Term project proposal<br />Start lab 5&mdash;Neural networks with TensorFlow<br />Quiz 5 |
-| **7**<br />11/9  | Generative AI                         | Start lab 6&mdash;Writing code with AI<br />Quiz 6<br />Lab 5 code review, production version |
-| **8**<br />11/16 | Chat Completion API                   | Start lab 7&mdash;Chat completion API<br />Quiz 7<br />Lab 6 code review, production version |
-| **9**<br />11/23 | MCP                                   | Start lab 8&mdash;MCP clients and server<br />Quiz 8<br />Lab 7 code review, production version |
-| **10**<br />11/30 | Social and ethical issues of AI       | Lab 8 code review, production version<br />Term Project code review, production version<br />Term project presentations |
-| **11**<br />12/7 | Final Quiz           | Final quiz: Tuesday, 12/8 (hybrid class section)<br />See Canvas for locations and dates for the online class section. |
+| **1**<br />1/4&ndash;10 | Running local models. <br />Understanding different model types | Introduce yourself on Discord<br />Lab 1&mdash;Ollama<br />Quiz 1 |
+| **2**<br />1/11&ndash;17 | AI assisted and agentic coding | Start lab 2&mdash;Python and SMT solver<br />Quiz 2<br />Lab 1 code review, production version |
+| **3**<br />1/18&ndash;24 | Integrating local inference into an app | Start lab 3&mdash;ML & Bayes rule<br />Quiz 3<br />Lab 2 code review, production version |
+| **4**<br />1/25&ndash;31 | Tool use: function calling, MCP, etc. | Start lab 4&mdash;Evaluating a text classifier<br />Quiz 4<br />Lab 3 code review, production version |
+| **5**<br />2/1&ndash;7 | Preview of topics 6-9, midterm | Lab 4 code review, production version<br />Midterm quiz: Thursday, 2/4 (hybrid section)<br />See Canvas for locations and dates for the online class section. |
+| **6**<br />2/8&ndash;14 | Using a model router  | Term project proposal<br />Start lab 5&mdash;Neural networks with TensorFlow<br />Quiz 5 |
+| **7**<br />2/15&ndash;21 | Implementing RAG         | Start lab 6&mdash;Writing code with AI<br />Quiz 6<br />Lab 5 code review, production version |
+| **8**<br />2/22&ndash;28 | Fine-tuning a model | Start lab 7&mdash;Chat completion API<br />Quiz 7<br />Lab 6 code review, production version |
+| **9**<br />3/1&ndash;7 | Quantizing a model                 | Start lab 8&mdash;MCP clients and server<br />Quiz 8<br />Lab 7 code review, production version |
+| **10**<br />3/8&ndash;14 | Current topics (decision models, agent harnesses, etc.) <br/>     Term project completion | Lab 8 code review, production version<br />Term Project code review, production version |
+| **11**<br />3/15&ndash;16 | Term project presentations and final exam | Final quiz: Tuesday, 3/16 (hybrid class section)<br />See Canvas for locations and dates for the online class section. |
 
 <a href="#top">Go back to the top</a>
 
