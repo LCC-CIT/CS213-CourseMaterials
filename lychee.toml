@@ -1,0 +1,13 @@
+# Link checker settings: https://lychee.cli.rs/guides/config/
+# Servers that block bots answer 403, and busy servers answer 429 (too many requests).
+# Some answer a bot's request with 202 (accepted) and a "checking your browser" page.
+# All of these mean the page exists, so they don't count as broken.
+accept = [200, 202, 403, 429]
+
+# A site that is slow or briefly down isn't a broken link. Timeouts are still listed in
+# the report, so look there for a site that times out week after week.
+accept_timeouts = true
+
+# Jekyll leaves a raw copy of any .md page that has no front matter next to its
+# generated .html. Check only the .html pages, which are what gets published.
+exclude_path = ['\.md$']
