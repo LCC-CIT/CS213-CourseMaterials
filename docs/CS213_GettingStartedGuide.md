@@ -14,13 +14,7 @@ title: CS 213 Getting Started Guide
 
 Welcome to CS 213!
 
-This course picks up where CS 212 left off. In CS 212 you learned how AI models work, wrote code with the help of AI, called an LLM from your own programs, and were introduced to the Model Context Protocol (MCP). In CS 213 you will go further with LLMs. You will:
-
-- Run small LLMs on your own computer and write programs that use them.
-- Use AI coding agents to write and test software.
-- Give models tools to use, through function calling and MCP.
-- Use a model router, and add *retrieval-augmented generation* (RAG) to an app.
-- Fine-tune and quantize open models.
+This course picks up where CS 212 left off. In CS 212 you learned how AI models work, wrote code with the help of AI, called an LLM from your own programs, and were introduced to the Model Context Protocol (MCP). In CS 213 you will go further with LLMs. This guide will help you get ready. The [Syllabus](CS213_Syllabus.md) has the learning outcomes, grading policies, and schedule.
 
 ### Time commitment
 
@@ -48,18 +42,13 @@ Here are the things you should do to get ready for this course:
 
 ### Class Meetings and Office Hours
 
-Come to class in person or via Zoom or watch the class Zoom recordings.
-
-- There are Zoom links in the syllabus.
-- All Zoom links for live class sessions, lecture recordings, and Zoom office hours can be found in the **Zoom Pro** app in our Canvas course: click **Zoom Pro** in the course navigation menu on the left side of the course.
+Class times, office hours, and Zoom links are in the [Syllabus](CS213_Syllabus.md). You can also find the Zoom links, along with the lecture recordings, in the **Zoom Pro** app in our Canvas course: click **Zoom Pro** in the course navigation menu on the left side of the course.
 
 Come see me during office hours&mdash;drop in! No appointment needed. Come get help with assignments, discuss programming and AI, or just to say "hi". If you would like to meet at another time you can message me to make an appointment.
 
 ## Basic Technology and Computer Skills
 
 ### Software You Will Need
-
-All of the software required for this class is free. You can use Windows, macOS, or Linux.
 
 #### Software You Already Have from CS 212
 
@@ -133,15 +122,15 @@ Each week includes a set of objectives that are helpful to read before starting 
 
 ### Reading
 
-There is no textbook. Links to the online reading required for the week will be listed here.
+Links to the online reading required for the week will be listed here.
 
 ### Activities
 
-Activities include lab assignments, code reviews, reading quizzes, and a term project, all of which have due dates. The midterm and final quizzes are closed-book exams taken during weeks 5 and 11. You may bring one sheet of notes. See the [Syllabus](CS213_Syllabus.md#midterm-and-final-quizzes) for details.
+Activities include lab assignments, code reviews, reading quizzes, and a term project, all of which have due dates. See the [Syllabus](CS213_Syllabus.md#assessment-and-grading) for points and quiz rules.
 
 #### Lab assignments
 
-In weeks 1–4 and 6–9 you will have a lab assignment. This is a hands-on programming assignment. The instructions for each lab will tell you how you may use AI in that lab.
+Labs are hands-on assignments. The [course schedule](CS213_Syllabus.md#course-schedule) shows when each one starts.
 
 #### Lab Partners
 
@@ -149,13 +138,11 @@ Each of you will be assigned to a team with one or two lab partners on Canvas. W
 
 #### Getting and Giving a Code Review
 
-Code reviews work the same way they did in CS 212. For each lab that has a code review:
+Code reviews work the same way they did in CS 212. The syllabus lists the [due days](CS213_Syllabus.md#weekly-learning-activities) for each step. For each lab that has a code review:
 
-| **When** | **What to do** |
-| --- | --- |
-| By Saturday | Share the beta (draft) version of your lab work in your team's Discord channel. |
-| By Tuesday | Check your lab partner's work and complete the "Beta" column of the code review form. Share the review in your team's Discord channel and submit it on Canvas. |
-| By Thursday | Revise your own work, and fill out the "Production" column of the review you received. Submit the production version of your lab work and the completed form on Canvas. |
+1. **Beta version:** Share the beta (draft) version of your lab work in your team's Discord channel.
+2. **Code review:** Check your lab partner's work and complete the "Beta" column of the code review form. Share the review in your team's Discord channel and submit it on Canvas.
+3. **Production version:** Revise your own work, and fill out the "Production" column of the review you received. Submit the production version of your lab work and the completed form on Canvas.
 
 #### What to Do If Something Goes Wrong
 
@@ -193,6 +180,6 @@ Course announcements will be posted by the instructor on Canvas Announcements an
 
 ## Canvas Support
 
-Our course is on LCC's Canvas site, <a href="https://canvas.lanecc.edu" target="_blank">canvas.lanecc.edu</a>. Help links can be found by clicking on the **Help** icon in the global navigation menu on the left side of Canvas. Canvas support is available 24/7 via live chat or phone, along with self-help Canvas Guides.
+Help links can be found by clicking on the **Help** icon in the global navigation menu on the left side of Canvas. Canvas support is available 24/7 via live chat or phone, along with self-help Canvas Guides.
 
 Support information and technical assistance from LCC's Student Help Desk (SHeD) is also available at <a href="https://support.lanecc.edu" target="_blank">support.lanecc.edu</a> or <a href="https://library.lanecc.edu/shed" target="_blank">library.lanecc.edu/shed</a>.
