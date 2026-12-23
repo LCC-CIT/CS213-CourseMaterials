@@ -187,7 +187,7 @@ View [academic calendars](https://www.lanecc.edu/calendars/academic-calendar) on
 
 - Tuesday
   - Participate in **class** (in-person, via Zoom, or watch the Zoom recording).
-  - Submit a **code review** of last week's lab for your lab partner (starting the 2nd week).
+  - Submit a **code review** of last week's lab for your lab partner (starting the 3rd week).
 
 - Thursday
   - Participate in **class**.
@@ -205,8 +205,8 @@ View [academic calendars](https://www.lanecc.edu/calendars/academic-calendar) on
 
 | Week / days | Topics                                | Activities                                  |
 | ---------------- | ------------------------------------- | ------------------------------------------------------------ |
-| **1**<br />1/4&ndash;10 | Running local models. <br />Understanding different model types | Introduce yourself on Discord<br />Lab 1&mdash;Ollama<br />Quiz 1 |
-| **2**<br />1/11&ndash;17 | AI assisted and agentic coding | Start lab 2&mdash;Python and SMT solver<br />Quiz 2<br />Lab 1 code review, production version |
+| **1**<br />1/4&ndash;10 | Running local models. <br />Understanding different model types | Introduce yourself on Discord<br />Lab 1&mdash;Jan and llama.cpp<br />Quiz 1 |
+| **2**<br />1/11&ndash;17 | AI assisted and agentic coding | Start lab 2&mdash;Python and SMT solver<br />Quiz 2 |
 | **3**<br />1/18&ndash;24 | Integrating local inference into an app | Start lab 3&mdash;ML & Bayes rule<br />Quiz 3<br />Lab 2 code review, production version |
 | **4**<br />1/25&ndash;31 | Tool use: function calling, MCP, etc. | Start lab 4&mdash;Evaluating a text classifier<br />Quiz 4<br />Lab 3 code review, production version |
 | **5**<br />2/1&ndash;7 | Preview of topics 6-9, midterm | Lab 4 code review, production version<br />Midterm quiz: Thursday, 2/4 (hybrid section)<br />See Canvas for locations and dates for the online class section. |

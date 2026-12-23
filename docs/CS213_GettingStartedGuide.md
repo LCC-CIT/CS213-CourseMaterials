@@ -91,18 +91,21 @@ Set up your computer in this order:
 
 #### New Software for CS 213
 
-- <a href="https://ollama.com/" target="_blank">Ollama</a>, a free program that downloads and runs LLMs on your own computer. You will use it in the first week, for Lab 1.
+- [Jan](https://www.jan.ai/), a free program that downloads and runs LLMs on your own computer. It includes [llama.cpp](https://github.com/ggml-org/llama.cpp), the software that runs the models. You will use Jan in the first week, for Lab 1.
 
-You can wait and install Ollama as part of the lab, but <u>check your computer now</u> so there are no surprises. You need:
+You can wait and install Jan as part of the lab, but <u>check your computer now</u> so there are no surprises. You need:
 
-- Windows 10 (22H2) or newer, macOS 14 or newer, or Linux.
-- About 10 GB of free disk space.
+- One of these computers:
+  - Windows 10 or newer, or Linux, with an x64 processor that supports AVX2. Most Intel processors made since 2013 and AMD processors made since 2015 do. Windows computers with an ARM64 processor will also work.
+  - A Mac with Apple Silicon (M1 or newer) and macOS 14 or newer. Jan can't run local models on Intel Macs.
+- At least 8 GB of memory (RAM). 16 GB is better.
+- About 15 GB of free disk space.
 
-You do **not** need a powerful computer or a GPU. A small model runs on an ordinary laptop, just more slowly. The lab instructions explain how to [install Ollama and choose a model](Labs/Lab01-LocalLLM/CS213_LocalLLM_Instructions.md#part-1-install-ollama-and-a-model) that fits your computer's memory.
+You do **not** need a powerful computer or a GPU. A small model runs on an ordinary laptop, just more slowly. Jan's website lists a minimum amount of GPU memory, but that only matters if you want to run models on a GPU. The lab instructions explain how to [install Jan and choose a model](Labs/Lab01-LocalLLM/CS213_LocalLLM_Instructions.md#part-1-install-jan-llamacpp-and-a-model) that fits your computer's memory.
 
-Ollama and a model together are a large download. If your internet connection is slow, plan to do the download on campus.
+Jan and a model together are a large download. If your internet connection is slow, plan to do the download on campus.
 
-**If your computer can't run Ollama**, contact your instructor early in the first week to arrange another computer.
+**If your computer can't run Jan**, contact your instructor early in the first week to arrange another computer.
 
 Other software may be needed for topics later in the term. The lab instructions will tell you what to install.
 
@@ -118,7 +121,7 @@ This course builds on what you learned in CS 212. You should be able to do the t
 | Call an LLM from a Python program, and keep your API key out of your code | <a href="https://lcc-cit.github.io/CS212-CourseMaterials/LectureNotes/CS212-Unit08-1-ChatCompletionAPI.html" target="_blank">Chat Completion API</a> |
 | Explain what an MCP server and an MCP client do | <a href="https://lcc-cit.github.io/CS212-CourseMaterials/LectureNotes/CS212-Unit09-1-MCP.html" target="_blank">Model Context Protocol</a> |
 
-You will use the first four skills in Lab 1, so review those first.
+You will use `uv` and run a Python program that calls an LLM in Lab 1, so review those two skills first.
 
 ## Course Structure
 
