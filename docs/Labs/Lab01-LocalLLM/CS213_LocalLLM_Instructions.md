@@ -39,9 +39,9 @@ You will use [llama.cpp](https://github.com/ggml-org/llama.cpp), one of the most
 You need:
 
 - One of these computers:
-  - Windows 10 or newer, or Linux. Either of these processors will work:
+  - Windows 10 or newer, or Linux. One of these processors is required:
     - An  x64 processor that supports AVX2&mdash;most Intel processors made since 2013 and AMD processors made since 2015 do. 
-    - Any ARM64 processor.
+    - An ARM64 processor (Windows only).
   - A Mac with Apple Silicon (M1 or newer) and macOS 14 or newer. Jan can't run local models on Intel Macs.
 - At least 8 GB of memory (RAM). (16 GB is better.)
 - About 15 GB of free disk space.
