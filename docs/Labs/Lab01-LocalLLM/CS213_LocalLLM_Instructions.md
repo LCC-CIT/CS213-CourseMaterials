@@ -268,7 +268,7 @@ Your instructor may ask you to run `check_setup.py` and show your model working 
 | Your computer freezes, or runs out of memory | Quit Jan to take the model out of memory. Then start it again and use a smaller model. |
 | The first answer is slow, but the rest are faster | This is normal. The model has to be loaded into memory first. |
 
-When you are done with the course, you can free up disk space by deleting your models. In Jan, go to *Settings > Llama.cpp* and click the trash icon next to each model.
+
 
 ## Reference
 
