@@ -55,7 +55,7 @@ You need:
 
 ### Install LM Studio
 
-1. Download LM Studio from [lmstudio.ai/download](https://lmstudio.ai/download), install it, and start it. Be sure to choose **LM Studio**, not *LM Studio Bionic*, which is a different app.
+1. Download LM Studio from [lmstudio.ai/download](https://lmstudio.ai/download), install it, and start it. Be sure to choose **LM Studio**, not *LM Studio Bionic*, which is a different app at the top of the same page.
 
 2. If you already have LM Studio, check its version number and update it. This lab was written for version 0.4.32. Older versions may not be able to download or run these models, and their menus are different.
 
@@ -64,8 +64,8 @@ You need:
 3. If LM Studio offers you a model the first time it starts, you can skip it. You will choose your own models. If your computer has an NVIDIA graphics card, LM Studio may also download an engine for it (about 700 MB). Let it finish.
 
 4. Download a small model that will run on almost any computer:
-   - Click *Model Search* in the left sidebar.
-   - Search for `gemma 3 1b`.
+   - Click *Model Search* in the left sidebar. If an announcement covers the search box, close it.
+   - Search for `gemma 3 1b`. If you see "No results found", wait a few seconds for the search to finish.
    - Click **Gemma 3 1B** in the list. It may not be the first one, so don't confuse it with *Gemma 4 31B*, which is a much bigger model. The name at the top of the model's page should be `google/gemma-3-1b`.
    - Click *Download*. The download is less than 1 GB.
 
@@ -81,7 +81,7 @@ You need:
 
 ### Add a Second Model
 
-1. Find out how much memory (RAM) your computer has. In LM Studio, go to *Settings > Hardware* and look at *Memory Capacity*. If you have a graphics card, its memory (VRAM) is listed too.
+1. Find out how much memory (RAM) your computer has. In LM Studio, go to *Settings > Hardware* and look at *Memory Capacity*. If you have a separate graphics card, its memory (VRAM) is listed too. If your computer only has integrated graphics, such as Intel UHD Graphics, ignore the VRAM number. That memory is part of your RAM.
 
 2. Choose a model from this table, or use what you learned in [Choosing a Model](../../LectureNotes/CS213-Unit01-1-LocalModels.md#choosing-a-model) to pick a different one.
 
@@ -92,7 +92,7 @@ You need:
 
 3. Download the model:
    - Search for it in *Model Search*, and click its name in the list. If you chose one from the table, the name at the top of its page should be `google/gemma-4-e2b` or `google/gemma-4-e4b`.
-   - Open the list under *Download Options* to see the different quantizations. LM Studio shows whether each one fits your computer. If one says *Likely too large*, don't use it.
+   - Open the list under *Download Options* to see the different quantizations. An icon next to each one shows whether it fits your computer. After you choose one, look for a message below the list, such as *Full GPU Offload Possible*. If it says *Likely too large*, choose a smaller one.
    - Choose a 4-bit version, such as `Q4_K_M`, and write down its name. On a Mac it may just say *4bit*.
    - Click *Download*.
 
@@ -120,7 +120,7 @@ You need:
 4. Take a screenshot that shows at least one of your questions, its answer, and the token speed. Save it as `lmstudio_chat.png`.
 
 5. Find out what hardware the model is using:
-   - Windows or Linux: go to *Settings > Hardware* and look at the *GPUs* section. If a GPU is listed and turned on, LM Studio can use it. If no GPU is listed, the model runs on your CPU.
+   - Windows or Linux: go to *Settings > Hardware* and look at the *GPUs* section. If a GPU is listed and turned on, LM Studio can use it. If the GPU is turned off, or no GPU is listed, the model runs on your CPU. You don't need to change this setting.
    - macOS: LM Studio uses the GPU that is built into your Mac's Apple Silicon chip.
 
 6. Open the program that shows how busy your computer is:
@@ -146,7 +146,7 @@ You need:
    - Click *Model Server* in the left sidebar. (Some versions call it *Developer*.)
    - Turn on the *Status* switch.
    - Check that the address is `http://127.0.0.1:1234` or `http://localhost:1234`. They mean the same thing.
-   - Leave the other settings as they are. *Require Authentication* should be off.
+   - Click *Server Settings* and check that *Require Authentication* is off. Leave the other settings as they are.
 
    Keep LM Studio running until you finish Part 3. If you quit LM Studio, the server stops.
 
@@ -297,6 +297,7 @@ Your instructor may ask you to run `check_setup.py` and show your model working 
 | An error message that mentions *reasoning* | Your model may not have a reasoning setting. Delete the `reasoning_effort="none",` line and run the program again. |
 | A download says "Checksum failed" or never finishes | Your version of LM Studio is probably too old. Update it, and download the model again. |
 | "Failed to load model" | Your version of LM Studio may be too old for the model, or the model may be too big for your computer's memory. Update LM Studio, or try a smaller model. |
+| `check_setup.py` takes more than a few minutes | Some reasoning models ignore the setting that turns off reasoning. Press *Ctrl + C* to stop the program, change `MODEL` to one of the Gemma models, and run it again. |
 | "No models loaded" | Load your model in LM Studio (*Ctrl + L*, or *Cmd + L* on a Mac), and run the program again. |
 | Very slow answers | Close other programs and plug in your laptop. Ask for short answers. Turn off reasoning. If it's still too slow, use Gemma 3 1B. |
 | Your computer freezes, or runs out of memory | Quit LM Studio to take the model out of memory. Then start it again and use a smaller model. |
