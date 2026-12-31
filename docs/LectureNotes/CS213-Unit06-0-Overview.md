@@ -57,6 +57,8 @@ This week's work supports these [course learning outcomes](../CS213_Syllabus.md#
 
 ## Announcements
 
+- **Term project proposal: due Thursday, Feb. 11**
+   See Canvas for the requirements.
 - **No class Monday, Feb. 15**
    The college is closed next Monday for Presidents Day. Our Tuesday class meets as usual.
 
@@ -65,7 +67,7 @@ This week's work supports these [course learning outcomes](../CS213_Syllabus.md#
 Do you have any questions or comments about:
 
 - The midterm quiz?
-- Feedback on your term project proposal?
+- Your term project proposal?
 - The reading on model routers?
 - Anything else?
 
@@ -74,6 +76,7 @@ Do you have any questions or comments about:
 - Tuesday 2/9
   - Class: Model routers.
 - Thursday 2/11
+  - Term project proposal.
   - Class: Building a router.
 - Saturday 2/13
   - Lab 5 beta version&mdash;share it with your lab partner on Discord.

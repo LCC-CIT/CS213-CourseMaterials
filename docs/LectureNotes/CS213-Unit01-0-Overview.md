@@ -1,27 +1,27 @@
 ---
 title: Week 1 Overview
-description: What's happening in CS 212 during week 1
+description: What's happening in CS 213 during week 1
 keywords: Announcements, Due Dates, Help
 generator: Typora
 author: Brian Bird
 ---
 
-**CS 212, AI Programming 1**
+**CS 213, AI Programming 2**
 
-<h1>Week 1 Overview for Fall 2026</h1>
+<h1>Week 1 Overview for Winter 2027</h1>
 
-<h2>Sept. 28 through Oct. 4</h2>
+<h2>Jan. 4 through Jan. 10</h2>
 
 
 
-| Topics                                   |                               |
-| ---------------------------------------- | ----------------------------- |
-| <mark>1. What is AI, Python</mark>       | 6. ANN: Image recognition     |
-| 2.  Symbolic AI                          | 7. Generative AI              |
-| 3. Classical machine learning: training  | 8. Custom chatbot             |
-| 4. Classical machine learning: inference | 9. LLM tool use with MCP      |
-| 5. Midterm                               | 10. Social and ethical issues |
-|                                          | 11. Final                     |
+| Topics | |
+| --- | --- |
+| <mark>1. Running local models</mark> | 6. Using a model router |
+| 2. AI assisted and agentic coding | 7. Implementing RAG |
+| 3. Local inference in an app | 8. Fine-tuning a model |
+| 4. Tool use: function calling, MCP | 9. Quantizing a model |
+| 5. Preview of topics 6&ndash;9, midterm | 10. Current topics, term project |
+|  | 11. Presentations, final |
 
 
 
@@ -31,16 +31,16 @@ author: Brian Bird
 
 ## This Week's Learning Objectives
 
-This week you will review or get introduced to Python and learn about GOFAI (Good Old Fashioned AI) aka "classical" AI. 
+Welcome to CS 213! In CS 212 your programs called *cloud models* over the internet. This week you'll run Large Language Models (LLMs) on your own computer, learn about the different types of models, and call a *local model* from a Python program.
 
 <div style="display: flex; flex-wrap: wrap; align-items: center; gap: 1em 1.5em; margin-bottom: 4.5em;">
   <div style="flex: 1 1 300px;">
-    <p style="margin-top: 0;">The goals for this week are to:</p>
+    <p style="margin-top: 0;">By the end of this week you will:</p>
     <ul style="margin-bottom: 0;">
-      <li>Install Python.</li>
-      <li>Adapt what you already know about programming to Python.</li>
-      <li>Understand what "classical AI" (GOFAI) is.</li>
-      <li>Write a simple Python program that uses an AI algorithm.</li>
+      <li>Explain when a local model is a good choice and when a cloud model is better.</li>
+      <li>Understand the different types of models, and how size and quantization affect memory, speed, and quality.</li>
+      <li>Choose a model that fits your computer's memory.</li>
+      <li>Run a model with LM Studio and call it from a Python program, in <a href="../Labs/Lab01-LocalLLM/CS213-Lab01-LocalModels.html">Lab 1</a>.</li>
     </ul>
   </div>
   <figure style="position: relative; flex: 0 0 200px; width: 200px; margin: 0 auto;">
@@ -49,21 +49,43 @@ This week you will review or get introduced to Python and learn about GOFAI (Goo
   </figure>
 </div>
 
+This week's work supports these [course learning outcomes](../CS213_Syllabus.md#learning-outcomes):
+
+- **Outcome 1:** Understand recent developments in the field of AI.
+- **Outcome 5:** Run small LLMs "locally" on a consumer grade computer and write software to use a local LLM.
+
 ## Announcements
 
 - **No-show/drop**
-  Be aware of LCC's <u>no-show/drop</u> policy. You need to come to class once during the first week, or take the quiz in order to not be automatically dropped!
-- **Last day for a refund** 
-   Monday, Oct. 5, is the last day to get a refund if you drop a class.
+   Be aware of LCC's <u>no-show/drop</u> policy. You must complete at least one activity, such as Quiz 1, during the first week or you will be dropped from the class!
+- **Last day for a refund**
+   Next Monday, Jan. 11, is the last day to get a refund if you drop a class.
+- **Start the Lab 1 downloads early**
+   You'll download 6 to 8 GB of models for Lab 1, and you need about 15 GB of free disk space. The downloads can take an hour or more on a slow connection, so you may want to do them on campus.
+
+## Discussion
+
+Do you have any questions or comments about:
+
+- The syllabus or the Getting Started Guide?
+- Setting up your computer for this class?
+- Anything else?
 
 ## Things to Do This Week
 
-- Read the Getting Started Guide and Syllabus.
-- Join the Discord server so you can communicate with your team.
-- Introduce yourself on Discord. 
-- We'll choose teams on Thursday.
-- Fill out the personal survey.
-- Take the quiz over the reading by Sunday.
+- Before Tuesday's class, or as soon as you can
+  - Read the [Getting Started Guide](../CS213_GettingStartedGuide.md) and the [Syllabus](../CS213_Syllabus.md).
+  - Join the class Discord server and introduce yourself. The invitation link is on the *Discord* page in Canvas.
+- Tuesday 1/5
+  - Class: Introduction to the course and running local models.
+  - Read the lecture notes, [Intro to Using Local Models](CS213-Unit01-1-LocalModels.md).
+  - Start [Lab 1](../Labs/Lab01-LocalLLM/CS213-Lab01-LocalModels.md). It's due next Thursday, 1/14, and there's no code review for this lab.
+- Thursday 1/7
+  - Class: Types of models and choosing a model.
+  - We'll choose lab partner teams.
+- Sunday 1/10
+  - Quiz 1 over this week's reading.
+  - Start next week's reading.
 
 ## Reminders
 
@@ -71,12 +93,11 @@ This week you will review or get introduced to Python and learn about GOFAI (Goo
 
 #### Office Hours
 
-- I have drop-in office hours on <a href="https://lanecc.zoom.us/j/8982554800" target="_blank">Zoom</a> and in person, building 19, room 152 at these times:
+- I have drop-in office hours in person and on <a href="https://lanecc.zoom.us/j/8982554800" target="_blank">Zoom</a>:
 
-  - M, W 2:00–2:50 in building 19 room 152 (my office) &  <a href="https://lanecc.zoom.us/j/8982554800" target="_blank">Zoom</a>.
-  - Tu, Th 1:00–1:50 in building 19 room 135 (CIT lab).
+  - M, W 4:00&ndash;4:50 in building 19, room 152 (my office) and on <a href="https://lanecc.zoom.us/j/8982554800" target="_blank">Zoom</a>.
 
-  I'm available at other times too, just let me know when you'd like to meet. 
+  I'm available at other times too, just let me know when you'd like to meet.
 
 #### Contacting Me
 
@@ -91,15 +112,15 @@ There are tutors available in the CIT Lab, building 19, room 135, or <a href="ht
 
 #### Discord
 
-Ask questions in the class <a href="https://discord.com/channels/1290812758249701396/1324897172981809273" target="_blank">Discussion channel</a>. I'll answer questions pretty quickly on weekdays, often on Saturday and sometimes on Sunday. Other students will often help you too!
+Ask questions in the class Discussion channel on Discord. <!-- TODO: add the link to the CS 213 Discussion channel -->  I'll answer questions pretty quickly on weekdays, often on Saturday and sometimes on Sunday. Other students will often help you too!
 
 ### Class Participation
 
-- If you are an on-campus or online student who can join us during class time, then come to the classroom (building 19, room 128) or join us on Zoom. You'll find the link to the live class session in the **Zoom Pro** app in the Canvas course navigation menu.
-- If you are an online student be sure to <u>watch the video recordings</u> of the in-class, lectures. Access these in the **Zoom Pro** app in the Canvas course navigation menu.
-
+- If you are an on-campus or online student who can join us during class time, then come to the classroom (building 19, room 126) or join us on Zoom. You'll find the link to the live class session in the **Zoom Pro** app in the Canvas course navigation menu.
+- If you are an online student be sure to <u>watch the video recordings</u> of the in-class lectures. Access these in the **Zoom Pro** app in the Canvas course navigation menu.
 - You will get the most out of this class if you can come or Zoom to class where you can get help with your lab assignments! You can also get help during office hours or from a tutor in the lab (in person or on Zoom).
 
 
+---
 
-<a href="http://creativecommons.org/licenses/by-sa/4.0/" target="_blank"><img src="https://i.creativecommons.org/l/by-sa/4.0/88x31.png" alt="Creative Commons License"></a> AI Programming 1 Course Materials by <a href="https://profbird.dev" target="_blank">Brian Bird</a>, written in <time>2025</time>, revised in 2026 are licensed under a <a href="http://creativecommons.org/licenses/by-sa/4.0/" target="_blank">Creative Commons Attribution-ShareAlike 4.0 International License</a>. 
+<a href="http://creativecommons.org/licenses/by-sa/4.0/" target="_blank"><img src="https://i.creativecommons.org/l/by-sa/4.0/88x31.png" alt="Creative Commons License"></a> AI Programming 2 Course Materials by <a href="https://profbird.dev" target="_blank">Brian Bird</a>, written in <time>2026</time>, are licensed under a <a href="http://creativecommons.org/licenses/by-sa/4.0/" target="_blank">Creative Commons Attribution-ShareAlike 4.0 International License</a>. 

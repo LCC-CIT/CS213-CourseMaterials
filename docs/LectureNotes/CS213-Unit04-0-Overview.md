@@ -59,8 +59,8 @@ This week's work supports these [course learning outcomes](../CS213_Syllabus.md#
 
 - **Midterm quiz next week**
    The midterm quiz is Thursday, Feb. 4, for the hybrid section. Online students, see Canvas for dates and locations.
-- **Term project proposal next week**
-   The proposal is due Thursday, Feb. 4. Start thinking about your project idea.
+- **Term project proposal coming up**
+   The proposal is due Thursday, Feb. 11. Start thinking about your project idea.
 
 ## Discussion
 
