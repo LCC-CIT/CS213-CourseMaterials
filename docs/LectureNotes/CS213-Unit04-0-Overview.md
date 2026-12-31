@@ -31,27 +31,29 @@ author: Brian Bird
 
 ## This Week's Learning Objectives
 
-<figure style="float: right; width: 200px; margin: 0 0 1em 1.5em;">
-  <img src="Images/MCP_Logo.png" alt="The Model Context Protocol logo, a black line drawing that loops back and forth like a bent paper clip" width="200">
-  <figcaption style="font-size: 0.7em;">MCP logo, from the Model Context Protocol project</figcaption>
-</figure>
-
 In CS 212 you built an MCP weather server and client from a tutorial, and the host ran the tool calls for you. This week you'll write the tool-calling loop yourself, build an MCP server with more than tools, run it over the network, and measure how well local models use tools.
 
-By the end of this week you will:
-
-- Write your own multi-step tool-calling loop, the core of every agent harness.
-- Build an MCP server with tools, resources, and prompts, and run it over Streamable HTTP.
-- Write an MCP client that uses more than one server.
-- Measure how well local and cloud models use tools in [Lab 4](../Labs/Lab04-ToolUse/CS213-Lab04-ToolUse.md).
+<div style="display: flex; flex-wrap: wrap; align-items: center; gap: 1em 1.5em; margin-bottom: 3em;">
+  <div style="flex: 1 1 300px;">
+    <p style="margin-top: 0;">By the end of this week you will:</p>
+    <ul style="margin-bottom: 0;">
+      <li>Write your own multi-step tool-calling loop, the core of every agent harness.</li>
+      <li>Build an MCP server with tools, resources, and prompts, and run it over Streamable HTTP.</li>
+      <li>Write an MCP client that uses more than one server.</li>
+      <li>Measure how well local and cloud models use tools in <a href="../Labs/Lab04-ToolUse/CS213-Lab04-ToolUse.html">Lab 4</a>.</li>
+    </ul>
+  </div>
+  <figure style="position: relative; flex: 0 0 200px; width: 200px; margin: 0 auto;">
+    <img src="Images/MCP_Logo.png" alt="The Model Context Protocol logo, a black line drawing that loops back and forth like a bent paper clip" width="200" style="display: block;">
+    <figcaption style="position: absolute; top: 100%; left: 0; right: 0; text-align: center; font-size: small;">MCP logo, from the Model Context Protocol project</figcaption>
+  </figure>
+</div>
 
 This week's work supports these [course learning outcomes](../CS213_Syllabus.md#learning-outcomes):
 
 - **Outcome 3:** Write software that uses or can be used by AI through the Model Context Protocol MCP.
 - **Outcome 5:** Run small LLMs "locally" on a consumer grade computer and write software to use a local LLM.
 - **Outcome 6:** Write software that uses AI agents.
-
-<div style="clear: both;"></div>
 
 ## Announcements
 
