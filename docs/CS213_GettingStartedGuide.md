@@ -80,21 +80,21 @@ Set up your computer in this order:
 
 #### New Software for CS 213
 
-- [Jan](https://www.jan.ai/), a free program that downloads and runs LLMs on your own computer. It includes [llama.cpp](https://github.com/ggml-org/llama.cpp), the software that runs the models. You will use Jan in the first week, for Lab 1.
+- [LM Studio](https://lmstudio.ai/download), a free program that downloads and runs LLMs on your own computer. It includes [llama.cpp](https://github.com/ggml-org/llama.cpp), the software that runs the models. You will use LM Studio in the first week, for Lab 1. Be sure to choose **LM Studio**, not *LM Studio Bionic*, which is a different app on the same page.
 
-You can wait and install Jan as part of the lab, but <u>check your computer now</u> so there are no surprises. You need:
+You can wait and install LM Studio as part of the lab, but <u>check your computer now</u> so there are no surprises. You need:
 
 - One of these computers:
   - Windows 10 or newer, or Linux, with an x64 processor that supports AVX2. Most Intel processors made since 2013 and AMD processors made since 2015 do. Windows computers with an ARM64 processor will also work.
-  - A Mac with Apple Silicon (M1 or newer) and macOS 14 or newer. Jan can't run local models on Intel Macs.
+  - A Mac with Apple Silicon (M1 or newer) and macOS 14 or newer. LM Studio doesn't run on Intel Macs.
 - At least 8 GB of memory (RAM). 16 GB is better.
 - About 15 GB of free disk space.
 
-You do **not** need a powerful computer or a GPU. A small model runs on an ordinary laptop, just more slowly. Jan's website lists a minimum amount of GPU memory, but that only matters if you want to run models on a GPU. The lab instructions explain how to [install Jan and choose a model](Labs/Lab01-LocalLLM/CS213-Unit01-1-LocalModels-Jan.md#part-1-install-jan-and-two-models) that fits your computer's memory.
+You do **not** need a powerful computer or a GPU. A small model runs on an ordinary laptop, just more slowly. LM Studio's website recommends 16 GB of RAM and a GPU, but you can do the lab without them. The lab instructions explain how to [install LM Studio and choose a model](Labs/Lab01-LocalLLM/CS213-Unit01-1-LocalModels-LMStudio.md#part-1-install-lm-studio-and-two-models) that fits your computer's memory.
 
-For the first lab, you will download Jan and two models, up to 9 GB in all. This can take an hour or more on a slow connection, so start early, or plan to do the download on campus.
+For the first lab, you will download LM Studio and two models, 6 to 8 GB in all. This can take an hour or more on a slow connection, so start early, or plan to do the download on campus.
 
-**If your computer can't run Jan**, contact your instructor early in the first week to arrange another computer.
+**If your computer can't run LM Studio**, contact your instructor early in the first week to arrange another computer.
 
 Other software may be needed for topics later in the term. The lab instructions will tell you what to install.
 
