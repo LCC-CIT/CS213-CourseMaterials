@@ -77,6 +77,8 @@ You need:
 
    The first answer can take a minute. When you get it, write down the tokens per second.
 
+7. Windows or Linux only: if your computer has integrated graphics, such as Intel UHD Graphics, and no separate graphics card, the model may run faster without the GPU. Go to *Settings > Hardware*, turn off the GPU in the *GPUs* section, and send the same message in a new chat. Keep the setting that is faster.
+
 ### Add a Second Model
 
 1. Find out how much memory (RAM) your computer has.
@@ -122,11 +124,11 @@ You need:
 4. Take a screenshot that shows at least one of your questions, its answer, and the token speed. Save it as `jan_chat.png`.
 
 5. Find out what hardware the model is using:
-   - Windows or Linux: go to *Settings > Hardware* and look at the *GPUs* section. If a GPU is listed and turned on, Jan can use it. If no GPU is listed, the model runs on your CPU.
+   - Windows or Linux: go to *Settings > Hardware* and look at the *GPUs* section. If a GPU is listed and turned on, Jan can use it. If the GPU is turned off, or no GPU is listed, the model runs on your CPU.
    - macOS: Jan uses the GPU that is built into your Mac's Apple Silicon chip.
 
 6. See how the model uses your computer:
-   - Go to *Settings* and click *Llama.cpp*, under *Model Providers*. Click every *Stop* button in the list of models, so that no model is loaded. Wait a few seconds for the memory to be freed.
+   - Go to *Settings* and click *Llama.cpp*, under *Model Providers*. Click every *Stop* button in the list of models, so that no model is loaded. Wait a few seconds for the memory to be freed. If a *Stop* button doesn't change to *Start*, look at [Troubleshooting](#troubleshooting).
    - Go to *Settings > Hardware* and click *System Monitor*. Before you chat, write down the CPU and memory use, and the GPU use if it's shown.
    - Start a new chat, select your model, and ask it for something long, so you have time to watch. For example: `Write a 1,500-word story about a robot who learns to paint.`
    - While it's answering, write down the numbers again and take a screenshot of the System Monitor window. Save it as `system_monitor.png`.
@@ -166,7 +168,8 @@ You need:
    from openai import APIConnectionError, OpenAI
    
    STUDENT_NAME = "Your Name"
-   MODEL = "your-model-name"
+   # Keep the r before the quotation marks. Names on Windows can have a backslash.
+   MODEL = r"your-model-name"
    
    SERVER = "http://127.0.0.1:1337/v1"
    
@@ -225,7 +228,7 @@ You need:
    uv run check_setup.py
    ```
 
-   The first time, the program prints the names of the models in Jan and stops. Find the model you decided to use, and copy its name into `MODEL` exactly as it's shown. It may be a little different from the name you searched for. Don't use `sentence-transformer-mini`, or a name with `embedding` in it, because those aren't chat models.
+   The first time, the program prints the names of the models in Jan and stops. Find the model you decided to use, and copy its name between the quotation marks after `MODEL = r`, exactly as it's shown. It may be a little different from the name you searched for. Don't use `sentence-transformer-mini`, or a name with `embedding` in it, because those aren't chat models.
 
 5. Run the program again. This time you should see a short poem with your name, the name of the model that answered, and a new file named `evidence.json`. Open the file and look at what the API sent back. Don't edit it.
 
@@ -285,10 +288,11 @@ Your instructor may ask you to run `check_setup.py` and show your model working 
 | **Problem** | **Try this** |
 | --- | --- |
 | Connection error, or "could not connect" | Jan's server isn't running. Start Jan, go to *Settings > Local API Server*, and click *Start Server*. |
-| The program says to change `MODEL` | Copy a name from the list that `check_setup.py` prints. It must match exactly, including capital letters. |
+| The program says to change `MODEL` | Copy a name from the list that `check_setup.py` prints. It must match exactly, including capital letters and slashes. |
 | An error message says the model failed to load | The model may be too big for your computer's memory, or too new for your version of Jan. Update Jan, or try a smaller model. |
 | The model runs commands, or searches the web, instead of just answering | Turn off *Shell* and web search with the icons below the message box, and start a new chat. |
-| Very slow answers | Close other programs and plug in your laptop. Ask for short answers. Turn off reasoning. If it's still too slow, use Gemma 3 1B. |
+| A *Stop* button does nothing, or Jan won't quit or open again | Jan may be stuck. On Windows, open *Task Manager*, select *Jan* on the *Processes* tab, and click *End task*. On a Mac, use *Force Quit*. Then start Jan again. |
+| Very slow answers | Close other programs and plug in your laptop. Ask for short answers. Turn off reasoning. On Windows or Linux, if you only have integrated graphics, turn off the GPU in *Settings > Hardware*. If it's still too slow, use Gemma 3 1B. |
 | Your computer freezes, or runs out of memory | Quit Jan to take the model out of memory. Closing its window may not be enough, because Jan can keep running. On Windows, also quit it from its icon in the system tray. Then start it again and use a smaller model. |
 | The first answer is slow, but the rest are faster | This is normal. The model has to be loaded into memory first. |
 
