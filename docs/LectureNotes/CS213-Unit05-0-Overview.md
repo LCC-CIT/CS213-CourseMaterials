@@ -40,7 +40,7 @@ This is midterm week. On Tuesday we'll review weeks 1&ndash;4 and preview the se
       <li>Review the main ideas from weeks 1&ndash;4.</li>
       <li>Know what's coming in weeks 6&ndash;9, and how each topic could fit into your term project.</li>
       <li>Take the midterm quiz.</li>
-      <li>Submit your term project proposal.</li>
+      <li>Choose an idea for your term project proposal, due next week.</li>
       <li>Optional: learn to use AI as a first-pass code reviewer, in the <a href="CS213-Unit05-3-AiCodeReview.html">AI Code Review</a> notes and the <a href="../Labs/LabOptional-AiCodeReview/CS213-OptionalLab-AiCodeReview.html">optional AI code review lab</a>.</li>
     </ul>
   </div>
@@ -61,7 +61,7 @@ This week's work supports these [course learning outcomes](../CS213_Syllabus.md#
 
 - **Midterm quiz: Thursday, Feb. 4** (hybrid section)
    The quiz is closed book, but you may bring one 8&frac12; &times; 11 sheet of notes. Online students, see Canvas for dates and locations.
-- **Term project proposal: due Thursday, Feb. 4**
+- **Term project proposal: due next week, Thursday, Feb. 11**
    See the preview of topics 6&ndash;9 for ideas, and Canvas for the requirements.
 - **No reading quiz this week.**
 - **Optional lab: AI code review**
@@ -83,8 +83,8 @@ Do you have any questions or comments about:
 - Thursday 2/4
   - Lab 4 production version.
   - Midterm quiz (hybrid section).
-  - Term project proposal.
 - Sunday 2/7
+  - Start your term project proposal, due Thursday 2/11.
   - Start next week's reading.
   - Optional AI code review lab.
 

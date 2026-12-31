@@ -51,7 +51,7 @@ author: Brian Bird
 - Requirements and timeline <!-- TODO: link to term project instructions -->
 - Choosing a project: ideas that use topics from this term
 - What to include in the proposal, and how it will be graded <!-- TODO -->
-- Proposal due Thursday, Feb. 4
+- Proposal due Thursday, Feb. 11
 
 ## References
 
