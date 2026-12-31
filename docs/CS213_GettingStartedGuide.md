@@ -90,7 +90,7 @@ You can wait and install Jan as part of the lab, but <u>check your computer now<
 - At least 8 GB of memory (RAM). 16 GB is better.
 - About 15 GB of free disk space.
 
-You do **not** need a powerful computer or a GPU. A small model runs on an ordinary laptop, just more slowly. Jan's website lists a minimum amount of GPU memory, but that only matters if you want to run models on a GPU. The lab instructions explain how to [install Jan and choose a model](Labs/Lab01-LocalLLM/CS213_LocalLLM_Instructions.md#part-1-install-jan-llamacpp-and-a-model) that fits your computer's memory.
+You do **not** need a powerful computer or a GPU. A small model runs on an ordinary laptop, just more slowly. Jan's website lists a minimum amount of GPU memory, but that only matters if you want to run models on a GPU. The lab instructions explain how to [install Jan and choose a model](Labs/Lab01-LocalLLM/CS213-Unit01-1-LocalModels-Jan.md#part-1-install-jan-and-two-models) that fits your computer's memory.
 
 Jan and a model together are a large download. If your internet connection is slow, plan to do the download on campus.
 
