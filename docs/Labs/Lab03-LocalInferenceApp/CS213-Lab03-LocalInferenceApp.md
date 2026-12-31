@@ -30,7 +30,7 @@ By the end of this lab you will be able to:
 
 - Read the lecture notes, [Integrating Local Inference into an App](../../LectureNotes/CS213-Unit03-1-LocalInferenceInApps.md) and [Running a Model Inside Your App](../../LectureNotes/CS213-Unit03-2-RunningModelsInYourApp.md).
 - Finish [Lab 1](../Lab01-LocalLLM/CS213-Lab01-LocalModels.md), so LM Studio and a model are on your computer.
-- Use the app you wrote in CS 212 Lab 7, which added a chat completion API call to your Lab 6 app, or the starter app, [Message Triage](../../Examples/Lab03-MessageTriage/README.md). It sorts help desk messages with a cloud model and comes with 20 test messages. Copy its <a href="https://github.com/LCC-CIT/CS213-CourseMaterials/tree/main/docs/Examples/Lab03-MessageTriage" target="_blank">folder</a> into a new repository of your own.
+- Use the app you wrote in CS 212 Lab 7, which added a chat completion API call to your Lab 6 app, or the starter app, [Message Triage](../../Examples/Lab03-MessageTriage/README.md). It sorts help desk messages with a cloud model and comes with 20 test messages. To use it, open the <a href="https://github.com/LCC-CIT/CS213-Lab03-MessageTriage" target="_blank">CS213-Lab03-MessageTriage</a> template repository, click **Use this template**, and make a repository of your own from it.
 
 ## Part 1: Port the App
 

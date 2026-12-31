@@ -37,7 +37,8 @@ By the end of this lab you will be able to:
 ## Part 1: Set Up the Project and the Agent
 
 - Start from the starter app, [Study Planner](../../Examples/Lab02-StudyPlanner/README.md), a small command-line app with tests, bugs, and missing features
-- Copy the <a href="https://github.com/LCC-CIT/CS213-CourseMaterials/tree/main/docs/Examples/Lab02-StudyPlanner" target="_blank">starter folder</a> into a new GitHub repository of your own, and copy each issue in its `ISSUES.md` into your repository's Issues tab
+- Open the <a href="https://github.com/LCC-CIT/CS213-Lab02-StudyPlanner" target="_blank">CS213-Lab02-StudyPlanner</a> template repository, click **Use this template**, and make a repository of your own from it
+- Copy each issue in `ISSUES.md` into your repository's Issues tab
 - Configure the agent's permissions: which commands it may run without asking
 - Have the agent explore the code and explain how it's organized, and check its explanation yourself
 - Write an `AGENTS.md` for this existing code: layout, how to run the tests, and the design rules you found
