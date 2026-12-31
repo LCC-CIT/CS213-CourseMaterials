@@ -36,14 +36,14 @@ author: Brian Bird
   <figcaption style="font-size: 0.7em;">MCP logo, from the Model Context Protocol project</figcaption>
 </figure>
 
-An LLM can only produce text, but with *tool use* it can ask your program to run a function and use the result. This week you'll see how function calling works in the chat completion API, and how the *Model Context Protocol* (MCP), which you met in CS 212, builds on it. You'll also see how well local models handle tools.
+In CS 212 you built an MCP weather server and client from a tutorial, and the host ran the tool calls for you. This week you'll write the tool-calling loop yourself, build an MCP server with more than tools, run it over the network, and measure how well local models use tools.
 
 By the end of this week you will:
 
-- Understand how function calling works: tool definitions, tool calls, and tool results.
-- Write a program that lets a model call your Python functions.
-- Connect an LLM to tools through an MCP server.
-- Compare how well local and cloud models use tools in [Lab 4](../Labs/Lab04-ToolUse/CS213-Lab04-ToolUse.md).
+- Write your own multi-step tool-calling loop, the core of every agent harness.
+- Build an MCP server with tools, resources, and prompts, and run it over Streamable HTTP.
+- Write an MCP client that uses more than one server.
+- Measure how well local and cloud models use tools in [Lab 4](../Labs/Lab04-ToolUse/CS213-Lab04-ToolUse.md).
 
 This week's work supports these [course learning outcomes](../CS213_Syllabus.md#learning-outcomes):
 

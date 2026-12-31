@@ -31,14 +31,14 @@ author: Brian Bird
 
 ## This Week's Learning Objectives
 
-In CS 212 you used AI to help you write code. This week you'll go further, with *agentic coding*: AI tools that plan a change, edit files, run commands and tests, and fix their own mistakes, while you direct and review the work.
+In CS 212 you used an AI coding assistant to build a new app, as its architect and inspector. This week you'll look inside coding agents, configure and extend them, and use them the way teams do: on existing code, with issues, pull requests, continuous integration, and agent reviews.
 
 By the end of this week you will:
 
-- Know the difference between AI-assisted coding and agentic coding.
-- Be able to set up and give good instructions to a coding agent.
-- Review, test, and take responsibility for code an agent writes.
-- Use a coding agent to build a small Python project in [Lab 2](../Labs/Lab02-AgenticCoding/CS213-Lab02-AgenticCoding.md).
+- Review the AI-assisted coding practices from CS 212.
+- Understand how a coding agent works inside: the agent loop, context, permissions, and extensions such as hooks and subagents.
+- Use a coding agent on code you didn't write, with pull requests and continuous integration.
+- Fix an issue in an existing codebase with an agent, and have another agent review it, in [Lab 2](../Labs/Lab02-AgenticCoding/CS213-Lab02-AgenticCoding.md).
 
 This week's work supports these [course learning outcomes](../CS213_Syllabus.md#learning-outcomes):
 

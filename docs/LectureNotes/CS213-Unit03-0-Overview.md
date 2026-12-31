@@ -37,8 +37,9 @@ By the end of this week you will:
 
 - Know the main ways an app can use a local model.
 - Handle the problems that come with local inference: slow first answers, missing models, and servers that aren't running.
-- Stream responses and get structured (JSON) output from a local model.
-- Build an app that uses a local model in [Lab 3](../Labs/Lab03-LocalInferenceApp/CS213-Lab03-LocalInferenceApp.md).
+- Enforce structured output with a JSON schema, instead of only asking for JSON as you did in CS 212.
+- Stream responses, send requests at once, and measure performance.
+- Port an app to a local model and compare local models on your own test set, in [Lab 3](../Labs/Lab03-LocalInferenceApp/CS213-Lab03-LocalInferenceApp.md).
 
 This week's work supports these [course learning outcomes](../CS213_Syllabus.md#learning-outcomes):
 

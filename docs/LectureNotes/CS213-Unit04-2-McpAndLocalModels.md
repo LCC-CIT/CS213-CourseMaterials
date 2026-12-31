@@ -1,6 +1,6 @@
 ---
 title: MCP and Local Models
-description: How the Model Context Protocol builds on function calling, and how to use MCP servers with local models.
+description: MCP beyond the CS 212 weather tutorial: resources and prompts, remote servers over Streamable HTTP, clients that use several servers, and MCP security, with local models.
 keywords: MCP, Model Context Protocol, MCP server, MCP client, tools, local model
 generator: Typora
 author: Brian Bird
@@ -18,42 +18,48 @@ author: Brian Bird
 
 *Outline: these notes are an outline to be filled in.*
 
-## Review of MCP
+## Review from CS 212
 
-- Hosts, clients, servers, and tools (see <a href="https://lcc-cit.github.io/CS212-CourseMaterials/LectureNotes/CS212-Unit09-1-MCP.html" target="_blank">Model Context Protocol</a> in the CS 212 notes)
-- How MCP relates to function calling: MCP supplies the tools, function calling uses them
+- Hosts, clients, servers, and tools; JSON-RPC over stdio (see <a href="https://lcc-cit.github.io/CS212-CourseMaterials/LectureNotes/CS212-Unit09-1-MCP.html" target="_blank">Model Context Protocol</a>)
+- The weather server and client you built in CS 212 Lab 8
 
-## Writing an MCP Server
+## More Than Tools
 
-- The Python MCP SDK and FastMCP
-- Tools, resources, and prompts
-- Testing a server with the MCP Inspector
+- Resources: data the host or model can read, such as files or records
+- Prompts: templates the user can pick in the host
+- Elicitation: a server asking the user for more information
+- Choosing between a tool, a resource, and a prompt
 
-## Writing an MCP Client for Your App
+## Remote Servers
 
-- Connecting to a server over stdio
-- Turning the server's tool list into tool definitions for the model
-- Running tool calls through the client
+- Streamable HTTP instead of stdio
+- Running an MCP server on another computer, such as the class workstations
+- Authorization: how remote servers check who is calling
 
-## Local Models as the Brain
+## A Client for Several Servers
 
-- Using MCP servers from LM Studio and other local hosts
-- Using a local model in your own MCP client
-- How many tools a small model can handle
+- Combining tool lists from more than one server
+- Name clashes and how many tools a small model can handle
+- Connecting your client from week 4's first session to MCP servers
+
+## MCP with Local Models
+
+- LM Studio as an MCP host (`mcp.json`)
+- Your own client using a local model
+- Testing servers with the MCP Inspector
 
 ## MCP Security
 
-- Only install servers you trust
-- What a server can do on your computer
-- Remote servers and authentication
+- Tool descriptions are untrusted: tool poisoning and prompt injection
+- Only install servers you trust; what a server can do on your computer
+- Asking the user before a tool runs
 
 ## References
 
-- <a href="https://modelcontextprotocol.io/docs/getting-started/intro" target="_blank">Introduction to MCP</a>&mdash;modelcontextprotocol.io
-- <a href="https://modelcontextprotocol.io/docs/develop/build-server" target="_blank">Build an MCP server</a>&mdash;modelcontextprotocol.io
-- <a href="https://lcc-cit.github.io/CS212-CourseMaterials/LectureNotes/CS212-Unit09-1-MCP.html" target="_blank">Model Context Protocol</a>&mdash;CS 212 lecture notes
+- <a href="https://modelcontextprotocol.io/specification/latest" target="_blank">MCP specification</a>&mdash;modelcontextprotocol.io
 - <a href="https://github.com/modelcontextprotocol/python-sdk" target="_blank">MCP Python SDK</a>&mdash;GitHub repository
 - <a href="https://lmstudio.ai/docs/app/mcp" target="_blank">Use MCP servers</a>&mdash;LM Studio
+- <a href="https://lcc-cit.github.io/CS212-CourseMaterials/LectureNotes/CS212-Unit09-1-MCP.html" target="_blank">Model Context Protocol</a>&mdash;CS 212 lecture notes
 
 
 *Note: Parts of this document were drafted with assistance from Claude.*

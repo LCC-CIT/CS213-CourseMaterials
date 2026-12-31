@@ -1,6 +1,6 @@
 ---
 title: Managing a Coding Agent
-description: How to direct a coding agent: instructions files, planning, small tasks, testing, and reviewing its work.
+description: Using coding agents on an existing codebase, in parallel, and in a team workflow with pull requests and continuous integration.
 keywords: Coding agent, AGENTS.md, CLAUDE.md, prompt, testing, code review, git
 generator: Typora
 author: Brian Bird
@@ -18,47 +18,53 @@ author: Brian Bird
 
 *Outline: these notes are an outline to be filled in.*
 
-## Giving Good Instructions
+## Review from CS 212
 
-- Describe the goal, the constraints, and how you'll know it's done
-- Break large jobs into small, checkable tasks
-- Ask for a plan first, then approve it before the agent writes code
+- Plan first, one task per session, commit often, and review the tests (see <a href="https://lcc-cit.github.io/CS212-CourseMaterials/LectureNotes/CS212-Unit07-2-AI-AssistedCoding.html" target="_blank">AI-Assisted Coding</a>)
+- In CS 212 you started a new app. This week the code already exists, and the agent has to fit in
 
-## Project Instruction Files
+## Working on an Existing Codebase
 
-- `AGENTS.md`, `CLAUDE.md`, and similar files: what goes in them
-- Coding style, how to run the tests, what not to touch
-- Example instruction file for a Python project
+- Having the agent explore and explain unfamiliar code before it changes anything
+- Writing an instruction file for code someone else wrote
+- Making small changes that follow the existing design
+- Characterization tests: pin down what the code does now before you change it
 
-## Tests as the Agent's Guide
+## Context Engineering
 
-- Write or ask for tests first, then let the agent make them pass
-- Running tests with `pytest`
-- Watch for an agent that changes the tests instead of the code
+- What goes in the context and what stays out
+- Long sessions vs. fresh sessions, compaction, and handing off a task in a written plan
+- Giving the agent the right files, docs, and error messages
 
-## Using Git with an Agent
+## Running Agents in Parallel
 
-- Commit before you start, so you can undo a bad change
-- Read the diff of every change before you accept it
-- Small commits with clear messages
+- Separate branches in separate folders with `git worktree`
+- Splitting a job so that two agents don't edit the same files
+- Merging their work and resolving conflicts
 
-## Reviewing an Agent's Work
+## Agents in a Team Workflow
 
-- Does it do what was asked, and only that?
-- Can you explain every line? If not, ask the agent, or rewrite it
-- Checklist for reviewing AI-written code
+- Issue, branch, pull request, review, merge
+- Continuous integration with GitHub Actions: tests, linter, and type checker on every push
+- A second agent, or a fresh session, as a pull request reviewer
+- Cloud agents that take an issue and open a pull request
+
+## Measuring the Work
+
+- Tokens and cost per task
+- How often the agent's change passed review the first time
 
 ## Demo
 
-- Live demo: building a small feature with a coding agent, from plan to commit
+- Live demo: adding a feature to an existing open-source project, from issue to merged pull request
 
 ## References
 
+- <a href="https://git-scm.com/docs/git-worktree" target="_blank">git worktree</a>&mdash;Git documentation
+- <a href="https://docs.github.com/en/actions" target="_blank">GitHub Actions documentation</a>&mdash;GitHub
 - <a href="https://agents.md/" target="_blank">AGENTS.md</a>
-- <a href="https://docs.pytest.org/en/stable/" target="_blank">pytest documentation</a>
 - <a href="https://en.wikipedia.org/wiki/Test-driven_development" target="_blank">Test-driven development</a>&mdash;Wikipedia
-- <a href="https://git-scm.com/book/en/v2" target="_blank">Pro Git</a>&mdash;Scott Chacon and Ben Straub
-- <a href="https://lcc-cit.github.io/CS212-CourseMaterials/Labs/CodeReviewProcedure.html" target="_blank">Code review procedure</a>&mdash;CS 212 labs
+- <a href="https://lcc-cit.github.io/CS212-CourseMaterials/LectureNotes/CS212-Unit07-2-AI-AssistedCoding.html" target="_blank">AI-Assisted Coding</a>&mdash;CS 212 lecture notes
 
 
 *Note: Parts of this document were drafted with assistance from Claude.*

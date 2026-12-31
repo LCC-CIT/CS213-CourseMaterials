@@ -1,7 +1,7 @@
 ---
-title: "Lab 2: Agentic Coding"
-description: Use a coding agent to plan, write, and test a small Python project, and review its work.
-keywords: Agentic coding, coding agent, AGENTS.md, pytest, git
+title: "Lab 2: Agentic Coding on an Existing Codebase"
+description: Use a coding agent to add a feature to code you didn't write, with an issue, a pull request, continuous integration, and an agent review.
+keywords: Agentic coding, coding agent, existing codebase, pull request, GitHub Actions, git worktree
 material: Lab Instructions
 generator: Typora
 author: Brian Bird
@@ -9,7 +9,7 @@ author: Brian Bird
 
 **CS 213, AI Programming 2**
 
-<h1>Lab 2: Agentic Coding</h1>
+<h1>Lab 2: Agentic Coding on an Existing Codebase</h1>
 
 <h2>Lab Instructions</h2>
 
@@ -21,52 +21,53 @@ author: Brian Bird
 
 By the end of this lab you will be able to:
 
-- Set up a coding agent and give it a project instruction file.
-- Direct an agent to plan, write, and test a small program.
-- Review an agent's changes and fix what it gets wrong.
-- Explain what the agent did well and where it needed help.
+- Configure a coding agent's permissions, instruction file, and one custom command or hook.
+- Use an agent to understand and change code you didn't write.
+- Work through an issue, a branch, and a pull request, with tests and a linter running in GitHub Actions.
+- Have a second agent session review the pull request, and decide which findings matter.
 
 ## Before You Start
 
 - Read the lecture notes, [AI-Assisted and Agentic Coding](../../LectureNotes/CS213-Unit02-1-AgenticCoding.md) and [Managing a Coding Agent](../../LectureNotes/CS213-Unit02-2-ManagingCodingAgents.md).
-- Have `uv` and `git` installed, and a GitHub account.
-- Choose a coding agent. <!-- TODO: list the agents students can use, and whether they need a paid plan -->
+- Review <a href="https://lcc-cit.github.io/CS212-CourseMaterials/LectureNotes/CS212-Unit07-2-AI-AssistedCoding.html" target="_blank">AI-Assisted Coding</a> from CS 212. In CS 212 Lab 6 you built a new app with an AI assistant. In this lab the code already exists.
+- Have `uv`, `git`, and a GitHub account.
+- Choose a coding agent that runs in the terminal or as an agent in your editor. <!-- TODO: list the agents students can use, and whether they need a paid plan -->
 - A local model on a typical student laptop is probably too slow and not reliable enough with tools for a coding agent. Use a cloud model, or a shared model on the class's DGX Spark workstations if one is available. <!-- TODO: decide -->
 
-## Part 1: Set Up Your Project
+## Part 1: Set Up the Project and the Agent
 
-- Make a new project folder with `uv init`, and commit it to a new GitHub repository
-- Install the coding agent, and work only in this practice folder
-- Leave the agent's permission prompts on
-- Write an `AGENTS.md` file: what the project is, how to run it, how to run the tests, and the coding style
+- Fork the starter repository <!-- TODO: provide a starter Python app with tests and a few open issues -->
+- Configure the agent's permissions: which commands it may run without asking
+- Have the agent explore the code and explain how it's organized, and check its explanation yourself
+- Write an `AGENTS.md` for this existing code: layout, how to run the tests, and the design rules you found
 
-## Part 2: Plan with the Agent
+## Part 2: Add Continuous Integration
 
-- Project idea <!-- TODO: give students a small project, or a list to choose from -->
-- Ask the agent for a plan before it writes code
-- Change the plan if needed, and save it in the repository
+- Add a GitHub Actions workflow that runs the tests and a linter on every push and pull request
+- Add one custom command or hook, such as running the tests after each edit
 
-## Part 3: Build and Test
+## Part 3: Fix an Issue with the Agent
 
-- Have the agent write tests with `pytest`, then the code
-- Work in small steps, and commit after each one
-- Read every diff before you accept it
-- Keep a log of your prompts and what the agent did
+- Pick an open issue, and create a branch for it
+- Before changing anything, have the agent write characterization tests for the code it will touch
+- Ask for a plan, approve it, and let the agent work in small commits
+- Open a pull request, and make the checks pass
 
-## Part 4: Review and Fix
+## Part 4: Review
 
-- Run the tests and the program yourself
-- Find at least one mistake or weak spot in the agent's code, and fix it, with or without the agent
-- Make sure you can explain every part of the code
+- Start a fresh session, or a different agent, and have it review the pull request
+- Decide which review findings are real, fix those, and merge
+- Optional: work on a second issue at the same time in a separate `git worktree`
 
 ## Write Your Report
 
 Put your report in the project's `README.md` file. Outline of the headings:
 
-1. **My Agent and Setup**: which agent and model you used, and your `AGENTS.md`
-1. **How It Went**: what the agent did well, and where it needed help
-1. **What I Fixed**: the mistake you found and how you fixed it
-1. **Reflection**: when you would and wouldn't use a coding agent
+1. **My Agent and Setup**: which agent and model you used, your permission settings, and your custom command or hook
+1. **Understanding the Code**: what the agent got right and wrong when it explained the code
+1. **The Pull Request**: the issue, the plan, and how many tries it took to pass the checks
+1. **The Review**: which findings you accepted or rejected, and why
+1. **Cost**: tokens or usage for the lab, if your agent shows it
 
 ## Submitting Your Lab Work on Canvas
 
@@ -78,35 +79,35 @@ This lab follows the weekly cycle in the syllabus:
 
 Submit a link to your GitHub repository, or a zip file of your project folder without the `.venv` folder. Files to include:
 
-- Your project code and tests
-- `AGENTS.md` and the saved plan
-- Your prompt log
+- A link to your fork, with the merged pull request and its checks
+- `AGENTS.md`, your workflow file, and your custom command or hook
 - `README.md` with your report
-- `pyproject.toml` and `uv.lock`, made by `uv`
 
 ## Grading Criteria
 
 | **Requirement** | **Points** |
 | --- | ---: |
-| `AGENTS.md` and plan | 6 |
-| Working program that meets the requirements | 10 |
-| Tests that pass and check the important behavior | 8 |
-| Git history with small commits | 4 |
-| Prompt log and report | 12 |
+| Agent configured, with `AGENTS.md` and a custom command or hook | 6 |
+| GitHub Actions workflow runs tests and linter | 6 |
+| Characterization tests and a working fix for the issue | 12 |
+| Pull request reviewed and merged, with findings handled | 6 |
+| Report | 10 |
 | **Total** | **40** |
 
 ## Troubleshooting
 
 | **Problem** | **Try this** |
 | --- | --- |
-| The agent keeps changing files you didn't ask about | Make the task smaller, and add a rule to `AGENTS.md`. |
-| The agent changes the tests so they pass | Undo the change with git, and tell the agent not to edit the tests. |
+| The agent changes files outside the issue | Make the task smaller, and add a rule to `AGENTS.md`. |
+| The agent changes the tests so they pass | Undo the change with git, and tell the agent not to edit the characterization tests. |
+| The workflow fails on GitHub but the tests pass on your computer | Check the Python version and the install step in the workflow file. |
 | You ran out of free usage | <!-- TODO --> |
 
 ## Reference
 
+- <a href="https://docs.github.com/en/actions" target="_blank">GitHub Actions documentation</a>&mdash;GitHub
+- <a href="https://git-scm.com/docs/git-worktree" target="_blank">git worktree</a>&mdash;Git documentation
 - <a href="https://agents.md/" target="_blank">AGENTS.md</a>
-- <a href="https://docs.pytest.org/en/stable/" target="_blank">pytest documentation</a>
 - <a href="https://lmstudio.ai/docs/integrations/claude-code" target="_blank">Using Claude Code with LM Studio</a>&mdash;LM Studio
 
 

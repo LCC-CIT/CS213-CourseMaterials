@@ -1,6 +1,6 @@
 ---
 title: "Lab 3: Building an App with a Local Model"
-description: Build a Python app that uses a local model through LM Studio's server, with streaming, structured output, and error handling.
+description: Port an app to a local model, enforce structured output with a JSON schema, stream answers, handle several requests, and compare local models on your own test set.
 keywords: Local inference, LM Studio, OpenAI SDK, streaming, structured output
 material: Lab Instructions
 generator: Typora
@@ -21,47 +21,49 @@ author: Brian Bird
 
 By the end of this lab you will be able to:
 
-- Write an app that uses a local model to do a useful job.
-- Handle a server that isn't running, a model that isn't loaded, and slow answers.
-- Stream answers, and get structured output that your program can use.
-- Measure how your app performs on your computer.
+- Port an app that uses a cloud chat completion API to a local model.
+- Enforce structured output with a JSON schema, not only a prompt.
+- Stream answers, and send several requests at once.
+- Compare two or three local models on a test set for your app.
 
 ## Before You Start
 
 - Read the lecture notes, [Integrating Local Inference into an App](../../LectureNotes/CS213-Unit03-1-LocalInferenceInApps.md) and [Running a Model Inside Your App](../../LectureNotes/CS213-Unit03-2-RunningModelsInYourApp.md).
 - Finish [Lab 1](../Lab01-LocalLLM/CS213-Lab01-LocalModels.md), so LM Studio and a model are on your computer.
+- Use the app you wrote in CS 212 Lab 7, which added a chat completion API call to your Lab 6 app, or the starter app. <!-- TODO: provide a starter app for students who didn't take CS 212 here -->
 
-## Part 1: Plan Your App
+## Part 1: Port the App
 
-- App idea <!-- TODO: give a required app, or a list of ideas, such as a note summarizer or a message sorter -->
-- Choose a model that fits your computer, using what you learned in Lab 1
-- Put the server address and model name in a settings file
-
-## Part 2: Connect to the Local Server
-
-- Check that the server is running and the model is available before the first request
-- Check the model's name yourself: LM Studio may answer with whichever model is loaded, even if the name is wrong
-- Show a clear message when something is wrong
+- Move the server address and model name into a settings file
+- Point the app at LM Studio's server
+- Check that the server is running and the model is loaded before the first request; LM Studio may answer with whichever model is loaded, even if the name is wrong
 - Optional: start the server and load the model with LM Studio's `lms` command
 
-## Part 3: Stream and Structure
+## Part 2: Enforce Structured Output
 
-- Stream the model's answers to the screen
-- Get JSON output for at least one feature, and check it before you use it
+- Define the app's response as a Pydantic model
+- Send its JSON schema as the response format, so the server constrains the answer
+- Validate every answer, and handle the ones that fail
 
-## Part 4: Measure
+## Part 3: Stream and Run Requests at Once
 
-- Time the first answer and later answers
-- Try a second model, and compare speed and quality
+- Stream the model's answers to the user
+- Send several requests at once with the async client, and measure how the server handles them
+
+## Part 4: Compare Models
+
+- Write 20 test inputs with the outputs you expect
+- Run them through two or three local models, and record accuracy, valid JSON rate, and speed
+- Choose the model for your app
 
 ## Write Your Report
 
 Put your report in the project's `README.md` file. Outline of the headings:
 
-1. **My App**: what it does, and the model you chose
-1. **Handling Problems**: what happens when the server is off or the model is missing
-1. **Measurements**: speed of the first and later answers, for both models
-1. **Local or Cloud?**: would your app be better with a cloud model, and why
+1. **Porting**: what you had to change to move from a cloud API to a local model
+1. **Structured Output**: how often answers were valid with only a prompt vs. with a schema
+1. **Performance**: time to first token, tokens per second, and what happened with several requests at once
+1. **Model Comparison**: your results table and your choice
 
 ## Submitting Your Lab Work on Canvas
 
@@ -74,6 +76,7 @@ This lab follows the weekly cycle in the syllabus:
 Submit a link to your GitHub repository, or a zip file of your project folder without the `.venv` folder. Files to include:
 
 - Your app's code and settings file
+- Your test inputs and results
 - A screenshot of your app running
 - `README.md` with your report
 - `pyproject.toml` and `uv.lock`, made by `uv`
@@ -82,11 +85,11 @@ Submit a link to your GitHub repository, or a zip file of your project folder wi
 
 | **Requirement** | **Points** |
 | --- | ---: |
-| App does a useful job with a local model | 10 |
-| Error handling for the server and model | 8 |
-| Streaming | 5 |
-| Structured output that's checked | 7 |
-| Report with measurements | 10 |
+| App ported to a local model, with error handling | 8 |
+| Schema-constrained output, validated | 10 |
+| Streaming and concurrent requests | 6 |
+| Model comparison on a test set | 8 |
+| Report | 8 |
 | **Total** | **40** |
 
 ## Troubleshooting
@@ -95,7 +98,8 @@ Submit a link to your GitHub repository, or a zip file of your project folder wi
 | --- | --- |
 | Connection error | Start LM Studio's server, as in Lab 1. |
 | A different model answers than the one you asked for | Check the name with `client.models.list()`, and load the right model. |
-| The JSON is broken | Use the server's response format option, or ask the model again. |
+| The server ignores the response format | Check that your server version supports JSON schema output, and that the schema is valid. |
+| Requests at once are slower than one at a time | Local servers may run requests one after another. Check the server's parallel setting. |
 
 ## Reference
 

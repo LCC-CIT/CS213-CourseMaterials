@@ -1,6 +1,6 @@
 ---
 title: "Lab 4: Tool Use and MCP"
-description: Write a tool-calling program, connect a small MCP server to LM Studio, and compare how well local and cloud models use tools.
+description: Write your own tool-calling loop, build an MCP server with tools, a resource, and a prompt over Streamable HTTP, and measure how well local and cloud models use tools.
 keywords: Function calling, tool use, MCP, LM Studio, local model
 material: Lab Instructions
 generator: Typora
@@ -21,42 +21,50 @@ author: Brian Bird
 
 By the end of this lab you will be able to:
 
-- Write the tool-calling loop with the OpenAI SDK.
-- Write a small MCP server in Python and connect it to an MCP host.
-- Compare how well a local model and a cloud model use your tools.
+- Write a multi-step tool-calling loop yourself, without a framework.
+- Build an MCP server with tools, a resource, and a prompt, and run it over Streamable HTTP.
+- Connect your loop to MCP servers, and to LM Studio as a host.
+- Measure how well a local model and a cloud model use your tools.
 
 ## Before You Start
 
 - Read the lecture notes, [Function Calling](../../LectureNotes/CS213-Unit04-1-FunctionCalling.md) and [MCP and Local Models](../../LectureNotes/CS213-Unit04-2-McpAndLocalModels.md).
+- Review <a href="https://lcc-cit.github.io/CS212-CourseMaterials/LectureNotes/CS212-Unit09-1-MCP.html" target="_blank">Model Context Protocol</a> from CS 212. In CS 212 Lab 8 you built a weather server and client from a tutorial. This lab goes further.
 - Use a local model that is good at tool use. Many small models aren't. <!-- TODO: list models that were tested on student laptops -->
 - Use only MCP servers that you write yourself, or ones on the approved list. <!-- TODO: approved list -->
 
-## Part 1: Function Calling
+## Part 1: Write the Tool-Calling Loop
 
-- Write two or three Python functions for the model to use <!-- TODO: suggest functions -->
-- Write the tool-calling loop with the OpenAI SDK, using LM Studio's server
-- Run the same program with a cloud model
-- Optional: try the shortcut, `.act()` in LM Studio's Python library
+- Write three or more Python functions for the model to use <!-- TODO: suggest functions, such as a course schedule lookup -->
+- Generate their tool definitions from the functions' type hints
+- Write the loop with the OpenAI SDK: parallel calls, multi-step tasks, a step limit, and errors sent back to the model
+- Validate arguments before running a tool
+- Compare your loop with LM Studio's `.act()`
 
-## Part 2: An MCP Server
+## Part 2: Build an MCP Server
 
-- Turn your functions into a small MCP server with the Python MCP SDK
-- Test it with the MCP Inspector
-- Connect it to LM Studio by editing `mcp.json`, and use it in a chat
+- Move your functions into an MCP server with the Python MCP SDK
+- Add a resource and a prompt
+- Run it over Streamable HTTP, and test it with the MCP Inspector
 
-## Part 3: Compare Models
+## Part 3: Connect Everything
 
-- Give each model the same set of prompts
-- Record whether it chose the right tool, sent valid arguments, and used the result correctly
+- Make your loop an MCP client that uses your server and one more server
+- Add your server to LM Studio in `mcp.json`, and use it in a chat
+
+## Part 4: Measure Tool Use
+
+- Write 15 prompts with the tool calls you expect
+- Run them with a local model and a cloud model, and record whether each picked the right tool, sent valid arguments, and finished the task
 
 ## Write Your Report
 
 Put your report in the project's `README.md` file. Outline of the headings:
 
-1. **My Tools**: what each tool does
-1. **Local vs. Cloud**: a table of results from Part 3
-1. **Problems**: what went wrong with tool calls, and what you changed
-1. **Safety**: what your tools can do, and how you limited it
+1. **My Tools**: what each tool, resource, and prompt does
+1. **My Loop**: how it handles parallel calls, errors, and the step limit, and how it compares with `.act()`
+1. **Results**: a table comparing the local and cloud models
+1. **Security**: what your tools can do, and how you limited it
 
 ## Submitting Your Lab Work on Canvas
 
@@ -68,7 +76,8 @@ This lab follows the weekly cycle in the syllabus:
 
 Submit a link to your GitHub repository, or a zip file of your project folder without the `.venv` folder. Files to include:
 
-- Your tool-calling program and MCP server
+- Your tool-calling loop and MCP server
+- Your test prompts and results
 - Your `mcp.json` (without any API keys)
 - A screenshot of LM Studio using your MCP server
 - `README.md` with your report
@@ -78,10 +87,11 @@ Submit a link to your GitHub repository, or a zip file of your project folder wi
 
 | **Requirement** | **Points** |
 | --- | ---: |
-| Tool-calling loop works with a local model | 10 |
-| MCP server works in an MCP host | 10 |
-| Comparison of local and cloud models | 10 |
-| Report | 10 |
+| Tool-calling loop with parallel calls, multi-step tasks, and errors | 12 |
+| MCP server with tools, a resource, and a prompt over Streamable HTTP | 10 |
+| Client uses two servers, and LM Studio uses yours | 6 |
+| Measurement of local vs. cloud tool use | 6 |
+| Report | 6 |
 | **Total** | **40** |
 
 ## Troubleshooting

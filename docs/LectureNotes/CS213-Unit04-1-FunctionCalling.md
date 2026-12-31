@@ -1,6 +1,6 @@
 ---
 title: Function Calling
-description: How LLM tool use works in the chat completion API: tool definitions, tool calls, and returning results.
+description: Writing the tool-calling loop yourself: tool definitions, multi-step and parallel tool calls, validating arguments, and measuring how well a model uses tools.
 keywords: Function calling, tool use, tool calls, JSON schema, chat completion API
 generator: Typora
 author: Brian Bird
@@ -18,47 +18,52 @@ author: Brian Bird
 
 *Outline: these notes are an outline to be filled in.*
 
-## What Tool Use Is
+## Review from CS 212
 
-- An LLM can't run code, but it can ask your program to
-- Examples: look up the weather, query a database, do exact math
+- In the CS 212 MCP lab, the host or the tutorial's client ran the tool calls for you (see <a href="https://lcc-cit.github.io/CS212-CourseMaterials/LectureNotes/CS212-Unit09-1-MCP.html" target="_blank">Model Context Protocol</a>)
+- The idea: the model replies with a tool call, the program runs it, and the result goes back
+- This week you write that loop yourself, which is what an agent harness does
 
-## The Tool Calling Loop
+## Writing the Loop
 
-- 1. Your program sends the messages and a list of tool definitions
-- 2. The model answers with a tool call: a function name and arguments
-- 3. Your program runs the function and sends back the result
-- 4. The model uses the result to answer, or asks for another tool
-- Diagram of the loop <!-- TODO: Mermaid diagram -->
+- Tool definitions: name, description, and a JSON schema for the parameters
+- Generating schemas from Python functions and type hints
+- The loop: send, check for tool calls, run them, send results, and repeat
+- Stopping rules: a final answer, a step limit, or an error
+- Code walkthrough with the OpenAI SDK against a local server
 
-## Defining Tools
+## Beyond One Tool Call
 
-- Name, description, and a JSON schema for the parameters
-- Why good descriptions matter
-- Generating schemas from Python functions
+- Several tool calls in one reply (parallel calls)
+- Multi-step tasks where each result decides the next call
+- `tool_choice`: letting the model decide, requiring a tool, or turning tools off
+- Returning errors to the model so it can try again
 
-## Code Example
+## How Local Models See Tools
 
-- A complete tool-calling program with the OpenAI SDK
-- Running the same program against a local server and a cloud model
+- The chat template turns your tool list into text the model was trained on
+- Why some small models are good at tools and others aren't
+- Common problems: made-up tools, bad arguments, and calling tools when not needed
+- LM Studio's `.act()`: a shortcut that runs the loop for you
 
-## Tool Use with Local Models
+## Measuring Tool Use
 
-- Which local models are trained for tool use
-- Common problems: made-up tools, bad JSON, calling tools when not needed
-- How LM Studio, Ollama, and Jan support tool calls
+- A small test set: did the model pick the right tool, with valid arguments?
+- Public benchmarks such as the Berkeley Function Calling Leaderboard
 
 ## Safety
 
-- Check arguments before running a tool
+- Validate arguments before running a tool
 - Ask the user before tools that change things
 - Prompt injection through tool results
 
 ## References
 
 - <a href="https://developers.openai.com/api/docs/guides/function-calling" target="_blank">Function calling</a>&mdash;OpenAI
-- <a href="https://docs.ollama.com/capabilities/tool-calling" target="_blank">Tool calling</a>&mdash;Ollama
 - <a href="https://lmstudio.ai/docs/developer/openai-compat/tools" target="_blank">Tool use</a>&mdash;LM Studio
+- <a href="https://lmstudio.ai/docs/python/agent/act" target="_blank">The .act() call</a>&mdash;LM Studio Python library
+- <a href="https://docs.ollama.com/capabilities/tool-calling" target="_blank">Tool calling</a>&mdash;Ollama
+- <a href="https://gorilla.cs.berkeley.edu/leaderboard.html" target="_blank">Berkeley Function Calling Leaderboard</a>&mdash;UC Berkeley
 
 
 *Note: Parts of this document were drafted with assistance from Claude.*

@@ -32,16 +32,17 @@ author: Brian Bird
 
 ## Week 2: Agentic Coding
 
-- AI-assisted vs. agentic coding, the agent loop
-- Instruction files, tests, git, and reviewing an agent's work
+- Inside a coding agent: the loop, context, permissions, and extensions
+- Agents on existing code, in parallel, and with pull requests and CI
 
 ## Week 3: Local Inference in an App
 
-- Server vs. library, error handling, streaming, structured output
+- Server vs. library, local-specific errors, schema-constrained output, streaming, and concurrency
 
 ## Week 4: Tool Use
 
-- The tool calling loop, tool definitions, MCP servers and clients
+- Writing the tool-calling loop, parallel and multi-step calls, measuring tool use
+- MCP resources, prompts, Streamable HTTP, and clients for several servers
 
 ## Practice Questions
 

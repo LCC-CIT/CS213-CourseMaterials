@@ -38,7 +38,7 @@ author: Brian Bird
 ## Routers You Can Use
 
 - LiteLLM: one API for many providers, with routing and fallbacks
-- OpenRouter: a hosted service with many models behind one API
+- OpenRouter: the aggregator you used in CS 212, now as a router, with its Auto Router choosing the model
 - RouteLLM: an open-source framework for learned routers
 - Routers built into products, such as the model picker in chat apps
 

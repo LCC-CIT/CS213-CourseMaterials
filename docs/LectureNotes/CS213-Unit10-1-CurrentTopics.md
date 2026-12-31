@@ -44,9 +44,9 @@ author: Brian Bird
 
 ## Social and Ethical Issues
 
-- Agents that act for people: who is responsible?
-- Jobs and the software industry
-- Energy use and the environment
+- Review: jobs, energy use, and the other issues from CS 212 week 10
+- New: agents that act for people, and who is responsible when they make a mistake
+- New: decision models making choices about people without explaining them
 
 ## References
 
