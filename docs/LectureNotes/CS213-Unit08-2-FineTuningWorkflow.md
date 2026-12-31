@@ -38,6 +38,15 @@ author: Brian Bird
 - Reading the training and validation loss
 - Overfitting: when the model memorizes your examples
 
+## Training on the Class Workstations
+
+- The two NVIDIA DGX Spark workstations: Linux, shared by the class
+- Interactive sandbox (about 12 GB of memory) for writing and debugging your script with a small model
+- Job queue (about 120 GB) for the full training run, one job at a time
+- Plan for about 10 hours of compute per lab, and queue your job early
+- Connecting with SSH, and copying files to and from the workstation <!-- TODO: access details -->
+- NVIDIA DGX Cloud as a second option
+
 ## Evaluating the Result
 
 - Compare answers from the original and fine-tuned models on the test set

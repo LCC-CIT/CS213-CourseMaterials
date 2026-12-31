@@ -1,6 +1,6 @@
 ---
 title: "Lab 7: Fine-Tuning a Model"
-description: Fine-tune a small open model with LoRA on the online workstation, and compare it with the base model in LM Studio.
+description: Fine-tune a small open model with LoRA on the class's NVIDIA DGX Spark workstations, and compare it with the base model in LM Studio.
 keywords: Fine-tuning, LoRA, Unsloth, PEFT, TRL, GGUF, LM Studio
 material: Lab Instructions
 generator: Typora
@@ -39,7 +39,9 @@ By the end of this lab you will be able to:
 ## Before You Start
 
 - Read the lecture notes, [Introduction to Fine-Tuning](../../LectureNotes/CS213-Unit08-1-FineTuning.md) and [The Fine-Tuning Workflow](../../LectureNotes/CS213-Unit08-2-FineTuningWorkflow.md).
-- Get your account on the online workstation. <!-- TODO: how students get access -->
+- Get your account on the class's NVIDIA DGX Spark workstations, and connect with SSH. <!-- TODO: how students get access -->
+- Plan for about 10 hours of compute time. Training runs wait in a queue, so start early.
+- If you can't use the workstations, use NVIDIA DGX Cloud. <!-- TODO: how students get DGX Cloud access -->
 - Use a model with 1 to 4 billion parameters that llama.cpp can convert. <!-- TODO: name the tested base model -->
 
 ## Part 1: Prepare the Dataset
@@ -50,6 +52,8 @@ By the end of this lab you will be able to:
 
 ## Part 2: Fine-Tune on the Workstation
 
+- Write and debug your training script in the interactive sandbox, with a few examples and a few steps
+- Submit the full training run to the job queue
 - Train LoRA adapters with Unsloth, or Hugging Face PEFT and TRL
 - Watch the training and validation loss
 
@@ -105,7 +109,9 @@ Don't include the model files.
 
 | **Problem** | **Try this** |
 | --- | --- |
-| Out of GPU memory | Use a smaller model, a smaller batch size, or 4-bit loading (QLoRA). |
+| Out of memory in the sandbox | The sandbox has about 12 GB. Test with a smaller model or fewer examples, and run the full job in the queue. |
+| Out of GPU memory in the queue | Use a smaller model, a smaller batch size, or 4-bit loading (QLoRA). |
+| Your job is still waiting in the queue | Other students are training too. Submit early, and test in the sandbox first so the job doesn't fail. |
 | The model rambles or never stops | The chat template is probably wrong. Check it when you convert. |
 | The fine-tuned model is worse at everything | You may have trained too long. Use fewer epochs or a lower learning rate. |
 

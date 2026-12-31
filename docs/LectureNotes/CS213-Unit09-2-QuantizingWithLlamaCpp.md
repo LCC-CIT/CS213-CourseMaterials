@@ -21,6 +21,7 @@ author: Brian Bird
 ## Getting llama.cpp
 
 - Prebuilt releases vs. building from source
+- llama.cpp on the class's DGX Spark workstations (ARM64 Linux with an NVIDIA GPU) <!-- TODO: confirm it's installed -->
 - The Python conversion scripts
 
 ## Step 1: Convert to GGUF

@@ -1,6 +1,6 @@
 ---
 title: "Lab 8: Quantizing a Model"
-description: Quantize a model with llama.cpp on the online workstation, and compare the size, speed, and quality of different versions.
+description: Quantize a model with llama.cpp on the class's NVIDIA DGX Spark workstations, and compare the size, speed, and quality of different versions.
 keywords: Quantization, llama.cpp, GGUF, llama-quantize, perplexity, LM Studio
 material: Lab Instructions
 generator: Typora
@@ -38,9 +38,11 @@ By the end of this lab you will be able to:
 
 - Read the lecture notes, [How Quantization Works](../../LectureNotes/CS213-Unit09-1-Quantization.md) and [Quantizing a Model with llama.cpp](../../LectureNotes/CS213-Unit09-2-QuantizingWithLlamaCpp.md).
 - Use your fine-tuned model from [Lab 7](../Lab07-FineTuning/CS213-Lab07-FineTuning.md), or a small base model. <!-- TODO: decide -->
+- Use your account on the class's NVIDIA DGX Spark workstations, or NVIDIA DGX Cloud. Plan for about 4 to 10 hours of compute time.
 
 ## Part 1: Quantize on the Workstation
 
+- Work in the interactive sandbox for small models, and use the job queue for big ones
 - Start from an F16 GGUF file
 - Make Q8_0, Q4_K_M, and Q2_K versions with `llama-quantize`
 - Optional: make an importance matrix and compare

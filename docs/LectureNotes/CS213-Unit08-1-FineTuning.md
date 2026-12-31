@@ -35,7 +35,7 @@ author: Brian Bird
 - Full fine-tuning: updates every weight, needs a lot of GPU memory
 - LoRA: trains small adapter matrices instead
 - QLoRA: LoRA on a 4-bit quantized model
-- Where we'll train: the online workstation <!-- TODO: confirm -->
+- Where we'll train: the class's two NVIDIA DGX Spark workstations (128 GB of memory each), or NVIDIA DGX Cloud
 
 ## Training Data
 
@@ -48,6 +48,12 @@ author: Brian Bird
 - Who owns the training data, and do you have the right to use it?
 - Fine-tuning can remove safety training
 - Bias in your examples becomes bias in the model
+- Environmental impact: training on local workstations instead of cloud data centers
+
+## Related: Distillation
+
+- Training a small model to copy a large model's answers, to get a small model for one job
+- How it compares with fine-tuning on examples you write <!-- TODO: decide whether CS 213 covers distillation -->
 
 ## References
 

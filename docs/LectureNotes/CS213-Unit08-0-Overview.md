@@ -60,7 +60,7 @@ This week's work supports these [course learning outcomes](../CS213_Syllabus.md#
 - **Last day for schedule changes**
    Friday, Feb. 26, is the last day to change your schedule.
 - **GPU time**
-   Lab 7 needs a GPU. You'll use the online workstation. <!-- TODO: how students get access -->
+   Lab 7 needs a GPU. You'll use the class's NVIDIA DGX Spark workstations. Training jobs wait in a queue, so start early. <!-- TODO: how students get access -->
 
 ## Discussion
 

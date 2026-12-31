@@ -41,7 +41,7 @@ By the end of this lab you will be able to:
 - Read the lecture notes, [AI-Assisted and Agentic Coding](../../LectureNotes/CS213-Unit02-1-AgenticCoding.md) and [Managing a Coding Agent](../../LectureNotes/CS213-Unit02-2-ManagingCodingAgents.md).
 - Have `uv` and `git` installed, and a GitHub account.
 - Choose a coding agent. <!-- TODO: list the agents students can use, and whether they need a paid plan -->
-- A local model on a typical student laptop is probably too slow and not reliable enough with tools for a coding agent. Use a cloud model, or a shared model on the online workstation if one is available. <!-- TODO: decide -->
+- A local model on a typical student laptop is probably too slow and not reliable enough with tools for a coding agent. Use a cloud model, or a shared model on the class's DGX Spark workstations if one is available. <!-- TODO: decide -->
 
 ## Part 1: Set Up Your Project
 
