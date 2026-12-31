@@ -34,5 +34,6 @@ Course materials for CS 213, AI Programming 2, at Lane Community College. The si
 
 ## Git
 
+- Do all work on `main`. This project has only one developer, so don't create or suggest feature branches.
 - Commit only when asked. Write commit messages that say what changed and why, in the imperative mood.
 - Never commit secrets or `.DS_Store` files.
