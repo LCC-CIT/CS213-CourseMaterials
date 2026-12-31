@@ -13,17 +13,7 @@ author: Brian Bird
 
 <h2>Lab Instructions</h2>
 
-- [Objectives](#objectives)
-- [Before You Start](#before-you-start)
-- [Part 1: Set Up Your Project](#part-1-set-up-your-project)
-- [Part 2: Plan with the Agent](#part-2-plan-with-the-agent)
-- [Part 3: Build and Test](#part-3-build-and-test)
-- [Part 4: Review and Fix](#part-4-review-and-fix)
-- [Write Your Report](#write-your-report)
-- [Submitting Your Lab Work on Canvas](#submitting-your-lab-work-on-canvas)
-- [Grading Criteria](#grading-criteria)
-- [Troubleshooting](#troubleshooting)
-- [Reference](#reference)
+[TOC]
 
 *Outline: these instructions are an outline to be filled in.*
 

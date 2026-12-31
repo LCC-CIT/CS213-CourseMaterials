@@ -27,17 +27,7 @@ author: Brian Bird
 
 <h2>Contents</h2>
 
-- [This Week's Learning Objectives](#this-weeks-learning-objectives)
-- [Announcements](#announcements)
-- [Discussion](#discussion)
-- [Things to Do This Week](#things-to-do-this-week)
-- [Reminders](#reminders)
-  - [Getting Help](#getting-help)
-    - [Office Hours](#office-hours)
-    - [Contacting Me](#contacting-me)
-    - [Tutoring](#tutoring)
-    - [Discord](#discord)
-  - [Class Participation](#class-participation)
+[TOC]
 
 ## This Week's Learning Objectives
 
@@ -49,6 +39,7 @@ By the end of this week you will:
 - Understand what a decision model like Jev does, and when to use one instead of an LLM.
 - Understand what an agent harness does, and how it relates to the tools you used this term.
 - Finish your term project and prepare your presentation.
+- Optional: distill a large model into a small one, in the [Model Distillation](CS213-Unit10-3-Distillation.md) notes and [Lab 9](../Labs/Lab09-Distillation/CS213-Lab09-Distillation.md).
 
 This week's work supports these [course learning outcomes](../CS213_Syllabus.md#learning-outcomes):
 
@@ -62,6 +53,8 @@ This week's work supports these [course learning outcomes](../CS213_Syllabus.md#
    Online students, see Canvas for dates and locations.
 - **Late work**
    No late assignments will be accepted after Tuesday of week 11, Mar. 16.
+- **Optional distillation lab**
+   Lab 9 is optional. It's due Tuesday, Mar. 16.
 
 ## Discussion
 

@@ -13,16 +13,7 @@ author: Brian Bird
 
 <h2>Lab Instructions: LM Studio Version</h2>
 
-- [Objectives](#objectives)
-- [Before You Start](#before-you-start)
-- [Part 1: Install LM Studio and Two Models](#part-1-install-lm-studio-and-two-models)
-- [Part 2: Chat with Your Model](#part-2-chat-with-your-model)
-- [Part 3: Check the API](#part-3-check-the-api)
-- [Part 4: Write Your Report](#part-4-write-your-report)
-- [Submitting Your Lab Work on Canvas](#submitting-your-lab-work-on-canvas)
-- [Grading Criteria](#grading-criteria)
-- [Troubleshooting](#troubleshooting)
-- [Reference](#reference)
+[TOC]
 
 ## Objectives
 

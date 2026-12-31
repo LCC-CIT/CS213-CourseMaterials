@@ -13,17 +13,7 @@ author: Brian Bird
 
 <h2>Lab Instructions</h2>
 
-- [Objectives](#objectives)
-- [Before You Start](#before-you-start)
-- [Part 1: Try RAG in the App](#part-1-try-rag-in-the-app)
-- [Part 2: Index Your Documents](#part-2-index-your-documents)
-- [Part 3: Answer Questions](#part-3-answer-questions)
-- [Part 4: Test and Improve](#part-4-test-and-improve)
-- [Write Your Report](#write-your-report)
-- [Submitting Your Lab Work on Canvas](#submitting-your-lab-work-on-canvas)
-- [Grading Criteria](#grading-criteria)
-- [Troubleshooting](#troubleshooting)
-- [Reference](#reference)
+[TOC]
 
 *Outline: these instructions are an outline to be filled in.*
 

@@ -13,17 +13,7 @@ author: Brian Bird
 
 <h2>Lab Instructions</h2>
 
-- [Objectives](#objectives)
-- [Before You Start](#before-you-start)
-- [Part 1: Prepare the Dataset](#part-1-prepare-the-dataset)
-- [Part 2: Fine-Tune on the Workstation](#part-2-fine-tune-on-the-workstation)
-- [Part 3: Merge and Convert](#part-3-merge-and-convert)
-- [Part 4: Compare](#part-4-compare)
-- [Write Your Report](#write-your-report)
-- [Submitting Your Lab Work on Canvas](#submitting-your-lab-work-on-canvas)
-- [Grading Criteria](#grading-criteria)
-- [Troubleshooting](#troubleshooting)
-- [Reference](#reference)
+[TOC]
 
 *Outline: these instructions are an outline to be filled in.*
 
@@ -41,7 +31,7 @@ By the end of this lab you will be able to:
 - Read the lecture notes, [Introduction to Fine-Tuning](../../LectureNotes/CS213-Unit08-1-FineTuning.md) and [The Fine-Tuning Workflow](../../LectureNotes/CS213-Unit08-2-FineTuningWorkflow.md).
 - Get your account on the class's NVIDIA DGX Spark workstations, and connect with SSH. <!-- TODO: how students get access -->
 - Plan for about 10 hours of compute time. Training runs wait in a queue, so start early.
-- If you can't use the workstations, use NVIDIA DGX Cloud. <!-- TODO: how students get DGX Cloud access -->
+- If you can't use the workstations, use a free Kaggle notebook. Kaggle gives about 30 hours of NVIDIA P100 GPU time a week, after you verify your phone number. <!-- TODO: test the lab on Kaggle -->
 - Use a model with 1 to 4 billion parameters that llama.cpp can convert. <!-- TODO: name the tested base model -->
 
 ## Part 1: Prepare the Dataset
@@ -119,6 +109,7 @@ Don't include the model files.
 
 - <a href="https://unsloth.ai/docs" target="_blank">Unsloth documentation</a>
 - <a href="https://huggingface.co/docs/peft/index" target="_blank">PEFT documentation</a>&mdash;Hugging Face
+- <a href="https://www.kaggle.com/docs/efficient-gpu-usage" target="_blank">Efficient GPU usage tips</a>&mdash;Kaggle
 - <a href="https://github.com/ggml-org/llama.cpp" target="_blank">llama.cpp</a>&mdash;GitHub repository
 
 

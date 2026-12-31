@@ -13,16 +13,7 @@ author: Brian Bird
 
 <h2>Lab Instructions</h2>
 
-- [Objectives](#objectives)
-- [Before You Start](#before-you-start)
-- [Part 1: Function Calling](#part-1-function-calling)
-- [Part 2: An MCP Server](#part-2-an-mcp-server)
-- [Part 3: Compare Models](#part-3-compare-models)
-- [Write Your Report](#write-your-report)
-- [Submitting Your Lab Work on Canvas](#submitting-your-lab-work-on-canvas)
-- [Grading Criteria](#grading-criteria)
-- [Troubleshooting](#troubleshooting)
-- [Reference](#reference)
+[TOC]
 
 *Outline: these instructions are an outline to be filled in.*
 

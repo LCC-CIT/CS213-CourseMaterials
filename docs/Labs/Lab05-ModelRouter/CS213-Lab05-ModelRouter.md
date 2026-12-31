@@ -13,17 +13,7 @@ author: Brian Bird
 
 <h2>Lab Instructions</h2>
 
-- [Objectives](#objectives)
-- [Before You Start](#before-you-start)
-- [Part 1: Set Up LiteLLM](#part-1-set-up-litellm)
-- [Part 2: Write the Routing Rules](#part-2-write-the-routing-rules)
-- [Part 3: Fallbacks and Logging](#part-3-fallbacks-and-logging)
-- [Part 4: Test the Router](#part-4-test-the-router)
-- [Write Your Report](#write-your-report)
-- [Submitting Your Lab Work on Canvas](#submitting-your-lab-work-on-canvas)
-- [Grading Criteria](#grading-criteria)
-- [Troubleshooting](#troubleshooting)
-- [Reference](#reference)
+[TOC]
 
 *Outline: these instructions are an outline to be filled in.*
 

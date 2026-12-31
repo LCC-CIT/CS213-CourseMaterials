@@ -35,7 +35,7 @@ author: Brian Bird
 - Full fine-tuning: updates every weight, needs a lot of GPU memory
 - LoRA: trains small adapter matrices instead
 - QLoRA: LoRA on a 4-bit quantized model
-- Where we'll train: the class's two NVIDIA DGX Spark workstations (128 GB of memory each), or NVIDIA DGX Cloud
+- Where we'll train: the class's two NVIDIA DGX Spark workstations (128 GB of memory each), or free Kaggle notebooks
 
 ## Training Data
 
@@ -53,7 +53,8 @@ author: Brian Bird
 ## Related: Distillation
 
 - Training a small model to copy a large model's answers, to get a small model for one job
-- How it compares with fine-tuning on examples you write <!-- TODO: decide whether CS 213 covers distillation -->
+- How it compares with fine-tuning on examples you write
+- Covered in the optional week 10 lecture, [Model Distillation](CS213-Unit10-3-Distillation.md)
 
 ## References
 

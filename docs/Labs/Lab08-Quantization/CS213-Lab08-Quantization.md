@@ -13,16 +13,7 @@ author: Brian Bird
 
 <h2>Lab Instructions</h2>
 
-- [Objectives](#objectives)
-- [Before You Start](#before-you-start)
-- [Part 1: Quantize on the Workstation](#part-1-quantize-on-the-workstation)
-- [Part 2: Measure on the Workstation](#part-2-measure-on-the-workstation)
-- [Part 3: Compare on Your Computer](#part-3-compare-on-your-computer)
-- [Write Your Report](#write-your-report)
-- [Submitting Your Lab Work on Canvas](#submitting-your-lab-work-on-canvas)
-- [Grading Criteria](#grading-criteria)
-- [Troubleshooting](#troubleshooting)
-- [Reference](#reference)
+[TOC]
 
 *Outline: these instructions are an outline to be filled in.*
 
@@ -38,7 +29,7 @@ By the end of this lab you will be able to:
 
 - Read the lecture notes, [How Quantization Works](../../LectureNotes/CS213-Unit09-1-Quantization.md) and [Quantizing a Model with llama.cpp](../../LectureNotes/CS213-Unit09-2-QuantizingWithLlamaCpp.md).
 - Use your fine-tuned model from [Lab 7](../Lab07-FineTuning/CS213-Lab07-FineTuning.md), or a small base model. <!-- TODO: decide -->
-- Use your account on the class's NVIDIA DGX Spark workstations, or NVIDIA DGX Cloud. Plan for about 4 to 10 hours of compute time.
+- Use your account on the class's NVIDIA DGX Spark workstations, or a free Kaggle notebook. Plan for about 4 to 10 hours of compute time.
 
 ## Part 1: Quantize on the Workstation
 

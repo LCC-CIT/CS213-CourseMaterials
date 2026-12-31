@@ -13,17 +13,7 @@ author: Brian Bird
 
 <h2>Lab Instructions</h2>
 
-- [Objectives](#objectives)
-- [Before You Start](#before-you-start)
-- [Part 1: Plan Your App](#part-1-plan-your-app)
-- [Part 2: Connect to the Local Server](#part-2-connect-to-the-local-server)
-- [Part 3: Stream and Structure](#part-3-stream-and-structure)
-- [Part 4: Measure](#part-4-measure)
-- [Write Your Report](#write-your-report)
-- [Submitting Your Lab Work on Canvas](#submitting-your-lab-work-on-canvas)
-- [Grading Criteria](#grading-criteria)
-- [Troubleshooting](#troubleshooting)
-- [Reference](#reference)
+[TOC]
 
 *Outline: these instructions are an outline to be filled in.*
 

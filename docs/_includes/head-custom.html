@@ -86,6 +86,10 @@ document.addEventListener("DOMContentLoaded", function () {
   const ul = document.createElement("ul");
 
   headings.forEach(function (h) {
+    // Leave out headings that come before the [TOC] marker, such as a page's subtitle.
+    if (tocTarget.compareDocumentPosition(h) & Node.DOCUMENT_POSITION_PRECEDING) {
+      return;
+    }
     const text = h.textContent.trim();
     if (text.toLowerCase() === "contents" || text.toLowerCase() === "table of contents") {
       return;

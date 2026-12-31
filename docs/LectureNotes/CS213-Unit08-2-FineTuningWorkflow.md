@@ -45,7 +45,8 @@ author: Brian Bird
 - Job queue (about 120 GB) for the full training run, one job at a time
 - Plan for about 10 hours of compute per lab, and queue your job early
 - Connecting with SSH, and copying files to and from the workstation <!-- TODO: access details -->
-- NVIDIA DGX Cloud as a second option
+- A free alternative: Kaggle notebooks (an NVIDIA P100 GPU, about 30 hours a week), or Colab's free tier (GPU time limited and not guaranteed)
+- Why not DGX Cloud: it has no free tier or student pricing
 
 ## Evaluating the Result
 
@@ -66,6 +67,8 @@ author: Brian Bird
 - <a href="https://unsloth.ai/docs" target="_blank">Unsloth documentation</a>
 - <a href="https://huggingface.co/docs/trl/index" target="_blank">TRL documentation</a>&mdash;Hugging Face
 - <a href="https://github.com/ml-explore/mlx-lm" target="_blank">MLX LM</a>&mdash;GitHub repository
+- <a href="https://www.kaggle.com/docs/efficient-gpu-usage" target="_blank">Efficient GPU usage tips</a>&mdash;Kaggle
+- <a href="https://research.google.com/colaboratory/faq.html" target="_blank">Colab FAQ</a>&mdash;Google
 
 
 *Note: Parts of this document were drafted with assistance from Claude.*
