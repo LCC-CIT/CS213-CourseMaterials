@@ -126,7 +126,7 @@ You need:
    - macOS: Jan uses the GPU that is built into your Mac's Apple Silicon chip.
 
 6. See how the model uses your computer:
-   - Go to *Settings* and click *Llama.cpp*, under *Model Providers*. If a model has a *Stop* button, click it, so that no model is loaded.
+   - Go to *Settings* and click *Llama.cpp*, under *Model Providers*. Click every *Stop* button in the list of models, so that no model is loaded. Wait a few seconds for the memory to be freed.
    - Go to *Settings > Hardware* and click *System Monitor*. Before you chat, write down the CPU and memory use, and the GPU use if it's shown.
    - Start a new chat, select your model, and ask it for something long, so you have time to watch. For example: `Write a 1,500-word story about a robot who learns to paint.`
    - While it's answering, write down the numbers again and take a screenshot of the System Monitor window. Save it as `system_monitor.png`.
