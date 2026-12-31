@@ -90,7 +90,7 @@ You can wait and install LM Studio as part of the lab, but <u>check your compute
 - At least 8 GB of memory (RAM). 16 GB is better.
 - About 15 GB of free disk space.
 
-You do **not** need a powerful computer or a GPU. A small model runs on an ordinary laptop, just more slowly. LM Studio's website recommends 16 GB of RAM and a GPU, but you can do the lab without them. The lab instructions explain how to [install LM Studio and choose a model](Labs/Lab01-LocalLLM/CS213-Unit01-1-LocalModels-LMStudio.md#part-1-install-lm-studio-and-two-models) that fits your computer's memory.
+You do **not** need a powerful computer or a GPU. A small model runs on an ordinary laptop, just more slowly. LM Studio's website recommends 16 GB of RAM and a GPU, but you can do the lab without them. The lab instructions explain how to [install LM Studio and choose a model](Labs/Lab01-LocalLLM/CS213-Lab01-LocalModels.md#part-1-install-lm-studio-and-two-models) that fits your computer's memory.
 
 For the first lab, you will download LM Studio and two models, 6 to 8 GB in all. This can take an hour or more on a slow connection, so start early, or plan to do the download on campus.
 
