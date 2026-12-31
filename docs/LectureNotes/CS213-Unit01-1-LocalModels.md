@@ -197,8 +197,8 @@ Jan, LM Studio, and Ollama can run a *server* on your computer. The server accep
 ```python
 from openai import OpenAI
 
-# This is the address of Jan's server.
-client = OpenAI(base_url="http://127.0.0.1:1337/v1", api_key="not-needed")
+# This is the address of LM Studio's server.
+client = OpenAI(base_url="http://127.0.0.1:1234/v1", api_key="not-needed")
 
 response = client.chat.completions.create(
     model="your-model-name",

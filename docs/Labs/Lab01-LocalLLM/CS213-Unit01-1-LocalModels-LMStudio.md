@@ -37,7 +37,7 @@ By the end of this lab you will be able to:
 
 Read the lecture notes, [Intro to Using Local Models](../../LectureNotes/CS213-Unit01-1-LocalModels.md). They explain the terms and ideas you will use in this lab.
 
-This version of the lab uses [LM Studio](https://lmstudio.ai). There is also a [Jan version](CS213-Unit01-1-LocalModels-Jan.md). Do the version your instructor assigns.
+This lab uses [LM Studio](https://lmstudio.ai), a free app that downloads and runs LLMs on your own computer.
 
 You need:
 

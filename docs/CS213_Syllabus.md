@@ -205,7 +205,7 @@ View [academic calendars](https://www.lanecc.edu/calendars/academic-calendar) on
 
 | Week / days | Topics                                | Activities                                  |
 | ---------------- | ------------------------------------- | ------------------------------------------------------------ |
-| **1**<br />1/4&ndash;10 | Running local models. <br />Understanding different model types | Introduce yourself on Discord<br />Lab 1&mdash;Jan and llama.cpp<br />Quiz 1 |
+| **1**<br />1/4&ndash;10 | Running local models. <br />Understanding different model types | Introduce yourself on Discord<br />Lab 1&mdash;LM Studio and llama.cpp<br />Quiz 1 |
 | **2**<br />1/11&ndash;17 | AI assisted and agentic coding | Start lab 2<br />Quiz 2 |
 | **3**<br />1/18&ndash;24 | Integrating local inference into an app | Start lab 3<br />Quiz 3<br />Lab 2 code review, production version |
 | **4**<br />1/25&ndash;31 | Tool use: function calling, MCP, etc. | Start lab 4<br />Quiz 4<br />Lab 3 code review, production version |
