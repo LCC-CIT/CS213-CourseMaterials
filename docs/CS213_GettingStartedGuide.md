@@ -92,7 +92,7 @@ You can wait and install Jan as part of the lab, but <u>check your computer now<
 
 You do **not** need a powerful computer or a GPU. A small model runs on an ordinary laptop, just more slowly. Jan's website lists a minimum amount of GPU memory, but that only matters if you want to run models on a GPU. The lab instructions explain how to [install Jan and choose a model](Labs/Lab01-LocalLLM/CS213-Unit01-1-LocalModels-Jan.md#part-1-install-jan-and-two-models) that fits your computer's memory.
 
-Jan and a model together are a large download. If your internet connection is slow, plan to do the download on campus.
+For the first lab, you will download Jan and two models, up to 9 GB in all. This can take an hour or more on a slow connection, so start early, or plan to do the download on campus.
 
 **If your computer can't run Jan**, contact your instructor early in the first week to arrange another computer.
 
