@@ -33,12 +33,21 @@ author: Brian Bird
 
 In week 1 you chose a quantized model to fit your computer's memory. This week you'll quantize a model yourself. You'll learn how quantization formats work, convert a model to GGUF with llama.cpp, and measure what you gain in size and speed and what you lose in quality.
 
-By the end of this week you will:
-
-- Explain how quantization reduces a model's size, and what it costs in quality.
-- Compare common formats: GGUF, GPTQ, AWQ, and MLX.
-- Convert a model to GGUF and quantize it with llama.cpp.
-- Measure size, speed, and quality before and after quantizing, in [Lab 8](../Labs/Lab08-Quantization/CS213-Lab08-Quantization.md).
+<div style="display: flex; flex-wrap: wrap; align-items: center; gap: 1em 1.5em; margin-bottom: 4.5em;">
+  <div style="flex: 1 1 300px;">
+    <p style="margin-top: 0;">By the end of this week you will:</p>
+    <ul style="margin-bottom: 0;">
+      <li>Explain how quantization reduces a model's size, and what it costs in quality.</li>
+      <li>Compare common formats: GGUF, GPTQ, AWQ, and MLX.</li>
+      <li>Convert a model to GGUF and quantize it with llama.cpp.</li>
+      <li>Measure size, speed, and quality before and after quantizing, in <a href="../Labs/Lab08-Quantization/CS213-Lab08-Quantization.html">Lab 8</a>.</li>
+    </ul>
+  </div>
+  <figure style="position: relative; flex: 0 0 200px; width: 200px; margin: 0 auto;">
+    <img src="../Images/3-bit_resolution_analog_comparison.png" alt="A smooth red sine wave sampled at points that snap to eight dashed levels labeled with 3-bit binary codes from 000 to 111" width="200" style="display: block;">
+    <figcaption style="position: absolute; top: 100%; left: 0; right: 0; text-align: center; font-size: small;">Diagram: Hyacinth, <a href="https://commons.wikimedia.org/wiki/File:3-bit_resolution_analog_comparison.png">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a></figcaption>
+  </figure>
+</div>
 
 This week's work supports these [course learning outcomes](../CS213_Syllabus.md#learning-outcomes):
 

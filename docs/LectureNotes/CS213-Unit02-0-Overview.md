@@ -33,12 +33,21 @@ author: Brian Bird
 
 In CS 212 you used an AI coding assistant to build a new app, as its architect and inspector. This week you'll look inside coding agents, configure and extend them, and use them the way teams do: on existing code, with issues, pull requests, continuous integration, and agent reviews.
 
-By the end of this week you will:
-
-- Review the AI-assisted coding practices from CS 212.
-- Understand how a coding agent works inside: the agent loop, context, permissions, and extensions such as hooks and subagents.
-- Use a coding agent on code you didn't write, with pull requests and continuous integration.
-- Fix an issue in an existing codebase with an agent, and have another agent review it, in [Lab 2](../Labs/Lab02-AgenticCoding/CS213-Lab02-AgenticCoding.md).
+<div style="display: flex; flex-wrap: wrap; align-items: center; gap: 1em 1.5em; margin-bottom: 4.5em;">
+  <div style="flex: 1 1 300px;">
+    <p style="margin-top: 0;">By the end of this week you will:</p>
+    <ul style="margin-bottom: 0;">
+      <li>Review the AI-assisted coding practices from CS 212.</li>
+      <li>Understand how a coding agent works inside: the agent loop, context, permissions, and extensions such as hooks and subagents.</li>
+      <li>Use a coding agent on code you didn't write, with pull requests and continuous integration.</li>
+      <li>Fix an issue in an existing codebase with an agent, and have another agent review it, in <a href="../Labs/Lab02-AgenticCoding/CS213-Lab02-AgenticCoding.html">Lab 2</a>.</li>
+    </ul>
+  </div>
+  <figure style="position: relative; flex: 0 0 200px; width: 200px; margin: 0 auto;">
+    <img src="../Images/Programmer_writing_code_with_Unit_Tests.jpg" alt="A programmer at a desktop computer in a classroom, typing Java code with JUnit unit tests open in the Eclipse editor" width="200" style="display: block;">
+    <figcaption style="position: absolute; top: 100%; left: 0; right: 0; text-align: center; font-size: small;">Photo: Joonspoon, <a href="https://commons.wikimedia.org/wiki/File:Programmer_writing_code_with_Unit_Tests.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a></figcaption>
+  </figure>
+</div>
 
 This week's work supports these [course learning outcomes](../CS213_Syllabus.md#learning-outcomes):
 

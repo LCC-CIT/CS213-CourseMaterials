@@ -33,13 +33,22 @@ author: Brian Bird
 
 This is midterm week. On Tuesday we'll review weeks 1&ndash;4 and preview the second half of the term: model routers, RAG, fine-tuning, and quantization. Start thinking about which of these you'd like to use in your term project.
 
-By the end of this week you will:
-
-- Review the main ideas from weeks 1&ndash;4.
-- Know what's coming in weeks 6&ndash;9, and how each topic could fit into your term project.
-- Take the midterm quiz.
-- Submit your term project proposal.
-- Optional: learn to use AI as a first-pass code reviewer, in the [AI Code Review](CS213-Unit05-3-AiCodeReview.md) notes and the [optional AI code review lab](../Labs/LabOptional-AiCodeReview/CS213-OptionalLab-AiCodeReview.md).
+<div style="display: flex; flex-wrap: wrap; align-items: center; gap: 1em 1.5em; margin-bottom: 4.5em;">
+  <div style="flex: 1 1 300px;">
+    <p style="margin-top: 0;">By the end of this week you will:</p>
+    <ul style="margin-bottom: 0;">
+      <li>Review the main ideas from weeks 1&ndash;4.</li>
+      <li>Know what's coming in weeks 6&ndash;9, and how each topic could fit into your term project.</li>
+      <li>Take the midterm quiz.</li>
+      <li>Submit your term project proposal.</li>
+      <li>Optional: learn to use AI as a first-pass code reviewer, in the <a href="CS213-Unit05-3-AiCodeReview.html">AI Code Review</a> notes and the <a href="../Labs/LabOptional-AiCodeReview/CS213-OptionalLab-AiCodeReview.html">optional AI code review lab</a>.</li>
+    </ul>
+  </div>
+  <figure style="position: relative; flex: 0 0 200px; width: 200px; margin: 0 auto;">
+    <img src="../Images/Students_taking_computerized_exam.jpg" alt="Students seated at rows of computers in a classroom, taking an exam on screen" width="200" style="display: block;">
+    <figcaption style="position: absolute; top: 100%; left: 0; right: 0; text-align: center; font-size: small;">Photo: Michael Surran, <a href="https://commons.wikimedia.org/wiki/File:Students_taking_computerized_exam.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0/">CC BY-SA 2.0</a></figcaption>
+  </figure>
+</div>
 
 This week's work supports these [course learning outcomes](../CS213_Syllabus.md#learning-outcomes):
 

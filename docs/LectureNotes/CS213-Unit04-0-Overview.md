@@ -33,7 +33,7 @@ author: Brian Bird
 
 In CS 212 you built an MCP weather server and client from a tutorial, and the host ran the tool calls for you. This week you'll write the tool-calling loop yourself, build an MCP server with more than tools, run it over the network, and measure how well local models use tools.
 
-<div style="display: flex; flex-wrap: wrap; align-items: center; gap: 1em 1.5em; margin-bottom: 3em;">
+<div style="display: flex; flex-wrap: wrap; align-items: center; gap: 1em 1.5em; margin-bottom: 4.5em;">
   <div style="flex: 1 1 300px;">
     <p style="margin-top: 0;">By the end of this week you will:</p>
     <ul style="margin-bottom: 0;">

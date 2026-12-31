@@ -33,12 +33,21 @@ author: Brian Bird
 
 Different models are good at different things, and they cost different amounts. A *model router* sends each request to the model that fits it best: a small local model for an easy or private request, a large cloud model for a hard one. This week you'll learn how routers decide, and build one.
 
-By the end of this week you will:
-
-- Explain why an app might use more than one model.
-- Compare ways a router can choose a model: rules, a classifier, or another LLM.
-- Use a routing library or service, and add fallbacks for failed requests.
-- Build a router that chooses between a local and a cloud model in [Lab 5](../Labs/Lab05-ModelRouter/CS213-Lab05-ModelRouter.md).
+<div style="display: flex; flex-wrap: wrap; align-items: center; gap: 1em 1.5em; margin-bottom: 4.5em;">
+  <div style="flex: 1 1 300px;">
+    <p style="margin-top: 0;">By the end of this week you will:</p>
+    <ul style="margin-bottom: 0;">
+      <li>Explain why an app might use more than one model.</li>
+      <li>Compare ways a router can choose a model: rules, a classifier, or another LLM.</li>
+      <li>Use a routing library or service, and add fallbacks for failed requests.</li>
+      <li>Build a router that chooses between a local and a cloud model in <a href="../Labs/Lab05-ModelRouter/CS213-Lab05-ModelRouter.html">Lab 5</a>.</li>
+    </ul>
+  </div>
+  <figure style="position: relative; flex: 0 0 200px; width: 200px; margin: 0 auto;">
+    <img src="../Images/Railroad_switch_details_a.jpg" alt="A railroad switch where one track splits into two, with the movable rails and blue switch machinery between the ties" width="200" style="display: block;">
+    <figcaption style="position: absolute; top: 100%; left: 0; right: 0; text-align: center; font-size: small;">Photo: Xunil, <a href="https://commons.wikimedia.org/wiki/File:Railroad_switch_details_a.jpg">Wikimedia Commons</a>, public domain</figcaption>
+  </figure>
+</div>
 
 This week's work supports these [course learning outcomes](../CS213_Syllabus.md#learning-outcomes):
 

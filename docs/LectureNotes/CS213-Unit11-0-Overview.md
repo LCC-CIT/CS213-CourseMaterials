@@ -33,10 +33,19 @@ author: Brian Bird
 
 This is finals week. You'll present your term project and take the final quiz.
 
-By the end of this week you will:
-
-- Present your term project to the class.
-- Take the final quiz.
+<div style="display: flex; flex-wrap: wrap; align-items: center; gap: 1em 1.5em; margin-bottom: 4.5em;">
+  <div style="flex: 1 1 300px;">
+    <p style="margin-top: 0;">By the end of this week you will:</p>
+    <ul style="margin-bottom: 0;">
+      <li>Present your term project to the class.</li>
+      <li>Take the final quiz.</li>
+    </ul>
+  </div>
+  <figure style="position: relative; flex: 0 0 200px; width: 200px; margin: 0 auto;">
+    <img src="../Images/Evelin_presenting_at_Wikimedia_presentation.jpg" alt="A presenter gestures toward a projected web page while speaking to an audience" width="200" style="display: block;">
+    <figcaption style="position: absolute; top: 100%; left: 0; right: 0; text-align: center; font-size: small;">Photo: Beatrice Murch, <a href="https://commons.wikimedia.org/wiki/File:Evelin_presenting_at_Wikimedia_presentation.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a></figcaption>
+  </figure>
+</div>
 
 This week's work supports these [course learning outcomes](../CS213_Syllabus.md#learning-outcomes):
 

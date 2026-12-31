@@ -33,12 +33,21 @@ author: Brian Bird
 
 This week you will review or get introduced to Python and learn about GOFAI (Good Old Fashioned AI) aka "classical" AI. 
 
-The goals for this week are to:
-
-- Install Python.
-- Adapt what you already know about programming to Python.
-- Understand what "classical AI" (GOFAI) is.
-- Write a simple Python program that uses an AI algorithm.
+<div style="display: flex; flex-wrap: wrap; align-items: center; gap: 1em 1.5em; margin-bottom: 4.5em;">
+  <div style="flex: 1 1 300px;">
+    <p style="margin-top: 0;">The goals for this week are to:</p>
+    <ul style="margin-bottom: 0;">
+      <li>Install Python.</li>
+      <li>Adapt what you already know about programming to Python.</li>
+      <li>Understand what "classical AI" (GOFAI) is.</li>
+      <li>Write a simple Python program that uses an AI algorithm.</li>
+    </ul>
+  </div>
+  <figure style="position: relative; flex: 0 0 200px; width: 200px; margin: 0 auto;">
+    <img src="../Images/GPU_macro.JPG" alt="Close-up of a graphics card circuit board, with rows of black memory chips and a yellow heat warning label" width="200" style="display: block;">
+    <figcaption style="position: absolute; top: 100%; left: 0; right: 0; text-align: center; font-size: small;">Photo: Gormé, <a href="https://commons.wikimedia.org/wiki/File:GPU_macro.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a></figcaption>
+  </figure>
+</div>
 
 ## Announcements
 

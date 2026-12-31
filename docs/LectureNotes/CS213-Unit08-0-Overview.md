@@ -33,12 +33,21 @@ author: Brian Bird
 
 *Fine-tuning* trains an existing model further on your own examples, so that it learns a style, a format, or a task. This week you'll learn when fine-tuning is worth it compared with prompting or RAG, how LoRA makes it possible on modest hardware, and how to fine-tune a small open model.
 
-By the end of this week you will:
-
-- Decide when to use prompting, RAG, or fine-tuning.
-- Understand full fine-tuning, LoRA, and QLoRA.
-- Prepare a training dataset.
-- Fine-tune a small open model and compare it with the original, in [Lab 7](../Labs/Lab07-FineTuning/CS213-Lab07-FineTuning.md).
+<div style="display: flex; flex-wrap: wrap; align-items: center; gap: 1em 1.5em; margin-bottom: 4.5em;">
+  <div style="flex: 1 1 300px;">
+    <p style="margin-top: 0;">By the end of this week you will:</p>
+    <ul style="margin-bottom: 0;">
+      <li>Decide when to use prompting, RAG, or fine-tuning.</li>
+      <li>Understand full fine-tuning, LoRA, and QLoRA.</li>
+      <li>Prepare a training dataset.</li>
+      <li>Fine-tune a small open model and compare it with the original, in <a href="../Labs/Lab07-FineTuning/CS213-Lab07-FineTuning.html">Lab 7</a>.</li>
+    </ul>
+  </div>
+  <figure style="position: relative; flex: 0 0 200px; width: 200px; margin: 0 auto;">
+    <img src="../Images/TuningFork659Hz.jpg" alt="A steel tuning fork stamped 659 E, lying on cork above a ruler" width="200" style="display: block;">
+    <figcaption style="position: absolute; top: 100%; left: 0; right: 0; text-align: center; font-size: small;">Photo: Flapdragon, <a href="https://commons.wikimedia.org/wiki/File:TuningFork659Hz.jpg">Wikimedia Commons</a>, public domain</figcaption>
+  </figure>
+</div>
 
 This week's work supports these [course learning outcomes](../CS213_Syllabus.md#learning-outcomes):
 

@@ -33,13 +33,22 @@ author: Brian Bird
 
 This week we'll look at current topics in AI programming. *Decision models*, such as Jev, make fast structured decisions instead of writing text, and *agent harnesses* are the programs that run AI agents. You'll also finish your term project.
 
-By the end of this week you will:
-
-- Know about some recent developments in AI programming.
-- Understand what a decision model like Jev does, and when to use one instead of an LLM.
-- Understand what an agent harness does, and how it relates to the tools you used this term.
-- Finish your term project and prepare your presentation.
-- Optional: distill a large model into a small one, in the [Model Distillation](CS213-Unit10-3-Distillation.md) notes and [Lab 9](../Labs/Lab09-Distillation/CS213-Lab09-Distillation.md).
+<div style="display: flex; flex-wrap: wrap; align-items: center; gap: 1em 1.5em; margin-bottom: 4.5em;">
+  <div style="flex: 1 1 300px;">
+    <p style="margin-top: 0;">By the end of this week you will:</p>
+    <ul style="margin-bottom: 0;">
+      <li>Know about some recent developments in AI programming.</li>
+      <li>Understand what a decision model like Jev does, and when to use one instead of an LLM.</li>
+      <li>Understand what an agent harness does, and how it relates to the tools you used this term.</li>
+      <li>Finish your term project and prepare your presentation.</li>
+      <li>Optional: distill a large model into a small one, in the <a href="CS213-Unit10-3-Distillation.html">Model Distillation</a> notes and <a href="../Labs/Lab09-Distillation/CS213-Lab09-Distillation.html">Lab 9</a>.</li>
+    </ul>
+  </div>
+  <figure style="position: relative; flex: 0 0 200px; width: 200px; margin: 0 auto;">
+    <img src="../Images/Toutes_directions.JPG" alt="A French street sign with black arrows pointing in many directions from one road" width="200" style="display: block;">
+    <figcaption style="position: absolute; top: 100%; left: 0; right: 0; text-align: center; font-size: small;">Photo: Dyon Joël, <a href="https://commons.wikimedia.org/wiki/File:Toutes_directions.JPG">Wikimedia Commons</a>, public domain</figcaption>
+  </figure>
+</div>
 
 This week's work supports these [course learning outcomes](../CS213_Syllabus.md#learning-outcomes):
 

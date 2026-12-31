@@ -33,12 +33,21 @@ author: Brian Bird
 
 An LLM only knows what was in its training data. *Retrieval-augmented generation* (RAG) lets it answer questions about your own documents: your program finds the passages that are relevant to the question and puts them in the prompt. This week you'll learn how RAG works and build a RAG app that runs locally.
 
-By the end of this week you will:
-
-- Explain how RAG works and when to use it.
-- Understand embeddings, vector databases, and chunking.
-- Build a RAG pipeline with a local embedding model and a vector database.
-- Measure how well your app retrieves the right passages, in [Lab 6](../Labs/Lab06-RAG/CS213-Lab06-RAG.md).
+<div style="display: flex; flex-wrap: wrap; align-items: center; gap: 1em 1.5em; margin-bottom: 4.5em;">
+  <div style="flex: 1 1 300px;">
+    <p style="margin-top: 0;">By the end of this week you will:</p>
+    <ul style="margin-bottom: 0;">
+      <li>Explain how RAG works and when to use it.</li>
+      <li>Understand embeddings, vector databases, and chunking.</li>
+      <li>Build a RAG pipeline with a local embedding model and a vector database.</li>
+      <li>Measure how well your app retrieves the right passages, in <a href="../Labs/Lab06-RAG/CS213-Lab06-RAG.html">Lab 6</a>.</li>
+    </ul>
+  </div>
+  <figure style="position: relative; flex: 0 0 200px; width: 200px; margin: 0 auto;">
+    <img src="../Images/Library_books_-_Shelving_stacks_(3554627444).jpg" alt="Library shelves full of books, with a call-number label on the end of the shelving stack" width="200" style="display: block;">
+    <figcaption style="position: absolute; top: 100%; left: 0; right: 0; text-align: center; font-size: small;">Photo: CCAC North Library, <a href="https://commons.wikimedia.org/wiki/File:Library_books_-_Shelving_stacks_%283554627444%29.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a></figcaption>
+  </figure>
+</div>
 
 This week's work supports these [course learning outcomes](../CS213_Syllabus.md#learning-outcomes):
 

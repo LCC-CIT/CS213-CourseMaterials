@@ -33,13 +33,22 @@ author: Brian Bird
 
 In week 1 you ran a local model and called it from a short Python program. This week you'll build local inference into a real app: handling a server that isn't running, streaming answers, getting structured output, and choosing between calling a local server and loading the model inside your own program.
 
-By the end of this week you will:
-
-- Know the main ways an app can use a local model.
-- Handle the problems that come with local inference: slow first answers, missing models, and servers that aren't running.
-- Enforce structured output with a JSON schema, instead of only asking for JSON as you did in CS 212.
-- Stream responses, send requests at once, and measure performance.
-- Port an app to a local model and compare local models on your own test set, in [Lab 3](../Labs/Lab03-LocalInferenceApp/CS213-Lab03-LocalInferenceApp.md).
+<div style="display: flex; flex-wrap: wrap; align-items: center; gap: 1em 1.5em; margin-bottom: 4.5em;">
+  <div style="flex: 1 1 300px;">
+    <p style="margin-top: 0;">By the end of this week you will:</p>
+    <ul style="margin-bottom: 0;">
+      <li>Know the main ways an app can use a local model.</li>
+      <li>Handle the problems that come with local inference: slow first answers, missing models, and servers that aren't running.</li>
+      <li>Enforce structured output with a JSON schema, instead of only asking for JSON as you did in CS 212.</li>
+      <li>Stream responses, send requests at once, and measure performance.</li>
+      <li>Port an app to a local model and compare local models on your own test set, in <a href="../Labs/Lab03-LocalInferenceApp/CS213-Lab03-LocalInferenceApp.html">Lab 3</a>.</li>
+    </ul>
+  </div>
+  <figure style="position: relative; flex: 0 0 200px; width: 200px; margin: 0 auto;">
+    <img src="../Images/Laptop_Programmcode.jpg" alt="Close-up of a laptop screen showing colorful source code in a dark-themed editor, with the keyboard in the foreground" width="200" style="display: block;">
+    <figcaption style="position: absolute; top: 100%; left: 0; right: 0; text-align: center; font-size: small;">Photo: Negative Space via Pexels, <a href="https://commons.wikimedia.org/wiki/File:Laptop_Programmcode.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0</a></figcaption>
+  </figure>
+</div>
 
 This week's work supports these [course learning outcomes](../CS213_Syllabus.md#learning-outcomes):
 
