@@ -57,7 +57,7 @@ You need:
 
 1. Download Jan from [jan.ai/download](https://www.jan.ai/download), install it, and start it. On Linux, follow [Jan's Linux instructions](https://docs.jan.ai/desktop/install/linux).
 
-2. The first time Jan starts, it sets itself up, which can take a few minutes. Follow the steps on the screen.
+2. The first time Jan starts, it sets itself up, which can take a few minutes. Follow the steps on the screen. While Jan is setting up the engine, don't click *Skip for now*. Wait until it says *Engine ready*, and then click *Continue*. When Jan asks to collect data about how you use it, you can choose *Deny*.
 
 3. When Jan offers you a recommended model, accept it. The download is about 3 GB.
 
@@ -96,7 +96,7 @@ You need:
    - Click *Hub* in the left sidebar.
    - Copy the search text from the table and paste it into the search box. For Gemma 3 1B, choose *Gemma-3-1b-It-GGUF* by *Ggml-Org*. For the Gemma 4 models, choose the one by *Unsloth*.
    - Check the label that tells you whether the model fits your computer. If it says *Won't fit*, choose a smaller model.
-   - Click *Show variants* to see the model's download choices. Download the one tagged *Recommended*, and write down its quantization (for example, `IQ4_XS` or `Q4_K_M`).
+   - Click *Show variants* to see the model's download choices. Download the one tagged *Recommended*, and write down its quantization (for example, `IQ4_XS` or `Q4_K_M`). The download may be bigger than the size Jan shows, because Jan also downloads a file for working with images.
 
 4. Start a new chat, select your second model, and check that web search and Shell are off. Send it the same message you sent the first model. Write down the tokens per second.
 
@@ -295,7 +295,7 @@ Your instructor may ask you to run `check_setup.py` and show your model working 
 | An error message says the model failed to load | The model may be too big for your computer's memory, or too new for your version of Jan. Update Jan, or try a smaller model. |
 | The model runs commands, or searches the web, instead of just answering | Turn off *Shell* and web search with the icons below the message box, and start a new chat. |
 | Very slow answers | Close other programs and plug in your laptop. Ask for short answers. Turn off reasoning. If it's still too slow, use Gemma 3 1B. |
-| Your computer freezes, or runs out of memory | Quit Jan to take the model out of memory. Then start it again and use a smaller model. |
+| Your computer freezes, or runs out of memory | Quit Jan to take the model out of memory. Closing its window may not be enough, because Jan can keep running. On Windows, also quit it from its icon in the system tray. Then start it again and use a smaller model. |
 | The first answer is slow, but the rest are faster | This is normal. The model has to be loaded into memory first. |
 
 ## Reference
