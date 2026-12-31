@@ -7,3 +7,5 @@
 
 # Works in a browser, but lychee gets an HTTP/2 protocol error
 ^https://chatgpt\.com/$
+# Unsplash answers automated link checkers with 401 Unauthorized.
+^https://unsplash\.com/
