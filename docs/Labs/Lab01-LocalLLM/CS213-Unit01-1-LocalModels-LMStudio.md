@@ -133,12 +133,7 @@ You need:
    - Start a new chat, select your model, and ask it for something long, so you have time to watch. For example: `Write a 1,500-word story about a robot who learns to paint.`
    - While it's answering, write down the numbers again and take a screenshot of the system monitor. Save it as `system_monitor.png`.
 
-7. Try it without the internet:
-   - Turn off Wi-Fi, or unplug your network cable.
-   - Ask your local model a question. Then try to ask an online chatbot (Gemini, ChatGPT, Claude, etc.) the same question.
-   - Write down what happened, and then reconnect to the internet.
-
-8. Ask an online chatbot the three questions from step 3, so you can compare the answers in your report.
+7. Ask an online chatbot (Gemini, ChatGPT, Claude, etc.) the three questions from step 3, so you can compare the answers in your report.
 
 ## Part 3: Check the API
 
@@ -252,7 +247,6 @@ Put your report in the project's `README.md` file. Write it in your own words. O
    - Your three questions, and the name of the online chatbot you used.
    - For each question, which answer was better and why. Include any mistakes you found.
 3. **When I Would Use a Local Model**
-   - What happened when you were disconnected from the internet.
    - One situation where a local model is the better choice, and one where a cloud model is better. Give a reason for each, based on what you saw in this lab.
 
 ## Submitting Your Lab Work on Canvas
@@ -285,7 +279,7 @@ Your instructor may ask you to run `check_setup.py` and show your model working 
 | **Report** | **16** |
 | Describes your computer, compares your two models, explains your choice, and gives the speeds you measured | 6 |
 | Compares the local and online answers to your three questions | 6 |
-| Tells what happened without the internet, and gives a situation that suits a local model and one that suits a cloud model, with reasons | 4 |
+| Gives a situation that suits a local model and one that suits a cloud model, with reasons based on what you saw in this lab | 4 |
 | **Total** | **40** |
 
 ## Troubleshooting
