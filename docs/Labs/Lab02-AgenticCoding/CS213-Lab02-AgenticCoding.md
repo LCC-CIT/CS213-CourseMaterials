@@ -36,7 +36,8 @@ By the end of this lab you will be able to:
 
 ## Part 1: Set Up the Project and the Agent
 
-- Fork the starter repository <!-- TODO: provide a starter Python app with tests and a few open issues -->
+- Start from the starter app, [Study Planner](../../Examples/Lab02-StudyPlanner/README.md), a small command-line app with tests, bugs, and missing features
+- Copy the <a href="https://github.com/LCC-CIT/CS213-CourseMaterials/tree/main/docs/Examples/Lab02-StudyPlanner" target="_blank">starter folder</a> into a new GitHub repository of your own, and copy each issue in its `ISSUES.md` into your repository's Issues tab
 - Configure the agent's permissions: which commands it may run without asking
 - Have the agent explore the code and explain how it's organized, and check its explanation yourself
 - Write an `AGENTS.md` for this existing code: layout, how to run the tests, and the design rules you found
@@ -48,7 +49,7 @@ By the end of this lab you will be able to:
 
 ## Part 3: Fix an Issue with the Agent
 
-- Pick an open issue, and create a branch for it
+- Pick one of issues 1 to 4, and create a branch for it
 - Before changing anything, have the agent write characterization tests for the code it will touch
 - Ask for a plan, approve it, and let the agent work in small commits
 - Open a pull request, and make the checks pass

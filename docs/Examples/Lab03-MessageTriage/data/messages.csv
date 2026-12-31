@@ -1,0 +1,21 @@
+id,message,expected_category,expected_priority
+1,"I forgot my password and the reset email never came. I have a quiz at noon.",account,high
+2,"How do I connect to the lab printer from my own laptop?",how-to,low
+3,"I was charged twice for the lab fee this term.",billing,medium
+4,"All the computers in room 135 freeze when I open VS Code.",bug,high
+5,"Is the lab open on Presidents Day?",other,low
+6,"My Canvas account says I'm not enrolled in CS 213 but I registered last week.",account,high
+7,"Python says 'command not found' on the lab Macs.",bug,medium
+8,"Can I get a refund for the printing credits I didn't use?",billing,low
+9,"How do I install uv on Windows?",how-to,low
+10,"The Wi-Fi in building 19 keeps dropping every few minutes.",bug,medium
+11,"Who do I talk to about tutoring hours?",other,low
+12,"My student account is locked after too many login attempts.",account,high
+13,"LM Studio crashes when I load a model on the lab computers.",bug,medium
+14,"How do I make a virtual environment for my project?",how-to,low
+15,"I was billed for a parking permit I never bought.",billing,medium
+16,"Can my lab partner use my login to submit our work?",account,low
+17,"The projector in room 126 shows no picture.",bug,high
+18,"Where can I find the syllabus for this class?",other,low
+19,"How do I set up SSH keys for GitHub?",how-to,medium
+20,"The lab fee shows as unpaid even though I paid it in December.",billing,high
