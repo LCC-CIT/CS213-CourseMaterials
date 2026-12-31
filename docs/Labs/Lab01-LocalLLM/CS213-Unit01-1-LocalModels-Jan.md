@@ -59,11 +59,15 @@ You need:
 
 2. The first time Jan starts, it sets itself up, which can take a few minutes. Follow the steps on the screen.
 
-3. When Jan offers you a recommended model, accept it. The download is between 2 and 3 GB.
+3. When Jan offers you a recommended model, accept it. The download is about 3 GB.
 
-4. Go to *Settings > Interface* and turn on *Show token speed*. Now Jan shows the model's speed below each answer, in tokens per second.
+4. Go to *Settings > Appearance* and make sure *Show token speed* is on. Jan shows the model's speed below each answer, in tokens per second.
 
-5. Start a new chat and select the model. Turn off web search by clicking the globe icon below the message box, so the answers come only from the model.
+5. Start a new chat and select the model. Then use the icons below the message box to turn off two tools, so the answers come only from the model. An icon is gray when its tool is off.
+   - **Web search**: the globe icon.
+   - **Shell**: the terminal icon (`>_`). When this is on, the model can run commands on your computer.
+
+   If you don't see one of these icons, that tool isn't available, so there's nothing to turn off.
 
 6. Send this message:
 
@@ -84,17 +88,17 @@ You need:
 
    | **Your RAM** | **Model** | **Search for this in Jan** | **Download size** |
    | --- | --- | --- | --- |
-   | 8 GB, if E2B is too slow | Gemma 3 1B | `ggml-org/gemma-3-1b-it-GGUF` | About 1 GB |
+   | 8 GB, if E2B is too slow | Gemma 3 1B | `gemma-3-1b-it` | Less than 1 GB |
    | 8 GB or more | Gemma 4 E2B | `unsloth/gemma-4-E2B-it-GGUF` | About 4 GB |
    | 16 GB or more | Gemma 4 E4B | `unsloth/gemma-4-E4B-it-GGUF` | About 6 GB |
 
 3. Download the model in Jan:
    - Click *Hub* in the left sidebar.
-   - Copy the search text from the table and paste it into the search box. Make sure the name and developer match.
+   - Copy the search text from the table and paste it into the search box. For Gemma 3 1B, choose *Gemma-3-1b-It-GGUF* by *Ggml-Org*. For the Gemma 4 models, choose the one by *Unsloth*.
    - Check the label that tells you whether the model fits your computer. If it says *Won't fit*, choose a smaller model.
-   - Click the model to see its download choices. Download the one tagged *Recommended*, and write down its quantization (for example, `Q4_K_M`).
+   - Click *Show variants* to see the model's download choices. Download the one tagged *Recommended*, and write down its quantization (for example, `IQ4_XS` or `Q4_K_M`).
 
-4. Start a new chat, select your second model, and check that web search is off. Send it the same message you sent the first model. Write down the tokens per second.
+4. Start a new chat, select your second model, and check that web search and Shell are off. Send it the same message you sent the first model. Write down the tokens per second.
 
    If the model is too slow, turn off reasoning: click the brain icon below the message box and choose *Off*.
 
@@ -106,7 +110,7 @@ You need:
 
 1. Close programs you aren't using, so the model has more memory.
 
-2. Start a new chat, select the model you decided to use, and check that web search is off. If your model has a brain icon, choose *On* or *Off* for reasoning and use the same setting for all three questions.
+2. Start a new chat, select the model you decided to use, and check that web search and Shell are off. If your model has a brain icon, choose *On* or *Off* for reasoning and use the same setting for all three questions.
 
 3. Ask the model three questions that you make up:
    - One about a **fact** that you can check.
@@ -122,8 +126,8 @@ You need:
    - macOS: Jan uses the GPU that is built into your Mac's Apple Silicon chip.
 
 6. See how the model uses your computer:
-   - Quit Jan and start it again, so that no model is loaded. On Windows and Linux, Jan may keep running after you close its window. If it does, quit it from its icon in the system tray.
-   - On the *Settings > Hardware* page, click *System Monitor*. Before you chat, write down the CPU and memory use, and the GPU use if it's shown.
+   - Go to *Settings* and click *Llama.cpp*, under *Model Providers*. If a model has a *Stop* button, click it, so that no model is loaded.
+   - Go to *Settings > Hardware* and click *System Monitor*. Before you chat, write down the CPU and memory use, and the GPU use if it's shown.
    - Start a new chat, select your model, and ask it for something long, so you have time to watch. For example: `Write a 1,500-word story about a robot who learns to paint.`
    - While it's answering, write down the numbers again and take a screenshot of the System Monitor window. Save it as `system_monitor.png`.
 
@@ -139,7 +143,7 @@ You need:
 1. Start the server in Jan:
    - Go to *Settings > Local API Server*.
    - For *Default Model Local API Server*, select the model you decided to use in Part 1.
-   - Leave the other settings as they are. The *API Key* should be empty.
+   - Click *Configuration* and check that *API Key* is empty. Leave the other settings as they are.
    - Click *Start Server* and wait until the button says *Stop Server*. This can take a minute.
 
    Keep Jan running until you finish Part 3. If you quit Jan, the server stops.
@@ -226,11 +230,11 @@ You need:
    uv run check_setup.py
    ```
 
-   The first time, the program prints the names of the models in Jan and stops. Find the model you decided to use, and copy its name into `MODEL` exactly as it's shown. It may be a little different from the name you searched for. If you see a name with `embedding` in it, don't use it, because it isn't a chat model.
+   The first time, the program prints the names of the models in Jan and stops. Find the model you decided to use, and copy its name into `MODEL` exactly as it's shown. It may be a little different from the name you searched for. Don't use `sentence-transformer-mini`, or a name with `embedding` in it, because those aren't chat models.
 
 5. Run the program again. This time you should see a short poem with your name, the name of the model that answered, and a new file named `evidence.json`. Open the file and look at what the API sent back. Don't edit it.
 
-`evidence.json` holds your name, your operating system version, the server's address, the names of the models in Jan, how long the answer took, and the API's response.
+`evidence.json` holds your name, your operating system version, the server's address, the names of the models in Jan, how long the answer took, and the API's response. The response includes the location of the model's file, which usually shows the user name you use on your computer.
 
 ## Part 4: Write Your Report
 
@@ -289,6 +293,7 @@ Your instructor may ask you to run `check_setup.py` and show your model working 
 | Connection error, or "could not connect" | Jan's server isn't running. Start Jan, go to *Settings > Local API Server*, and click *Start Server*. |
 | The program says to change `MODEL` | Copy a name from the list that `check_setup.py` prints. It must match exactly, including capital letters. |
 | An error message says the model failed to load | The model may be too big for your computer's memory, or too new for your version of Jan. Update Jan, or try a smaller model. |
+| The model runs commands, or searches the web, instead of just answering | Turn off *Shell* and web search with the icons below the message box, and start a new chat. |
 | Very slow answers | Close other programs and plug in your laptop. Ask for short answers. Turn off reasoning. If it's still too slow, use Gemma 3 1B. |
 | Your computer freezes, or runs out of memory | Quit Jan to take the model out of memory. Then start it again and use a smaller model. |
 | The first answer is slow, but the rest are faster | This is normal. The model has to be loaded into memory first. |
