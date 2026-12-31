@@ -206,14 +206,14 @@ View [academic calendars](https://www.lanecc.edu/calendars/academic-calendar) on
 | Week / days | Topics                                | Activities                                  |
 | ---------------- | ------------------------------------- | ------------------------------------------------------------ |
 | **1**<br />1/4&ndash;10 | Running local models. <br />Understanding different model types | Introduce yourself on Discord<br />Lab 1&mdash;Jan and llama.cpp<br />Quiz 1 |
-| **2**<br />1/11&ndash;17 | AI assisted and agentic coding | Start lab 2&mdash;Python and SMT solver<br />Quiz 2 |
-| **3**<br />1/18&ndash;24 | Integrating local inference into an app | Start lab 3&mdash;ML & Bayes rule<br />Quiz 3<br />Lab 2 code review, production version |
-| **4**<br />1/25&ndash;31 | Tool use: function calling, MCP, etc. | Start lab 4&mdash;Evaluating a text classifier<br />Quiz 4<br />Lab 3 code review, production version |
+| **2**<br />1/11&ndash;17 | AI assisted and agentic coding | Start lab 2<br />Quiz 2 |
+| **3**<br />1/18&ndash;24 | Integrating local inference into an app | Start lab 3<br />Quiz 3<br />Lab 2 code review, production version |
+| **4**<br />1/25&ndash;31 | Tool use: function calling, MCP, etc. | Start lab 4<br />Quiz 4<br />Lab 3 code review, production version |
 | **5**<br />2/1&ndash;7 | Preview of topics 6-9, midterm | Lab 4 code review, production version<br />Midterm quiz: Thursday, 2/4 (hybrid section)<br />See Canvas for locations and dates for the online class section. |
-| **6**<br />2/8&ndash;14 | Using a model router  | Term project proposal<br />Start lab 5&mdash;Neural networks with TensorFlow<br />Quiz 5 |
-| **7**<br />2/15&ndash;21 | Implementing RAG         | Start lab 6&mdash;Writing code with AI<br />Quiz 6<br />Lab 5 code review, production version |
-| **8**<br />2/22&ndash;28 | Fine-tuning a model | Start lab 7&mdash;Chat completion API<br />Quiz 7<br />Lab 6 code review, production version |
-| **9**<br />3/1&ndash;7 | Quantizing a model                 | Start lab 8&mdash;MCP clients and server<br />Quiz 8<br />Lab 7 code review, production version |
+| **6**<br />2/8&ndash;14 | Using a model router  | Term project proposal<br />Start lab 5<br />Quiz 5 |
+| **7**<br />2/15&ndash;21 | Implementing RAG         | Start lab 6<br />Quiz 6<br />Lab 5 code review, production version |
+| **8**<br />2/22&ndash;28 | Fine-tuning a model | Start lab 7<br />Quiz 7<br />Lab 6 code review, production version |
+| **9**<br />3/1&ndash;7 | Quantizing a model                 | Start lab 8<br />Quiz 8<br />Lab 7 code review, production version |
 | **10**<br />3/8&ndash;14 | Current topics (decision models, agent harnesses, etc.) <br/>     Term project completion | Lab 8 code review, production version<br />Term Project code review, production version |
 | **11**<br />3/15&ndash;16 | Term project presentations and final exam | Final quiz: Tuesday, 3/16 (hybrid class section)<br />See Canvas for locations and dates for the online class section. |
 
