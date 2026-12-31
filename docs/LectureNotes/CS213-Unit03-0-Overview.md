@@ -45,8 +45,8 @@ In week 1 you ran a local model and called it from a short Python program. This 
     </ul>
   </div>
   <figure style="position: relative; flex: 0 0 200px; width: 200px; margin: 0 auto;">
-    <img src="../Images/Laptop_Programmcode.jpg" alt="Close-up of a laptop screen showing colorful source code in a dark-themed editor, with the keyboard in the foreground" width="200" style="display: block;">
-    <figcaption style="position: absolute; top: 100%; left: 0; right: 0; text-align: center; font-size: small;">Photo: Negative Space via Pexels, <a href="https://commons.wikimedia.org/wiki/File:Laptop_Programmcode.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0</a></figcaption>
+    <img src="../Images/Car_engine_under_open_hood.jpg" alt="A car engine under the open hood of a red car" width="200" style="display: block;">
+    <figcaption style="position: absolute; top: 100%; left: 0; right: 0; text-align: center; font-size: small;">Photo: Christopher Ziemnowicz, <a href="https://commons.wikimedia.org/wiki/File:1969_AMC_Rebel_SST_customized_hardtop_in_red_and_black_with_343_V8_at_2017_AMO_meet_09of10.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0</a></figcaption>
   </figure>
 </div>
 

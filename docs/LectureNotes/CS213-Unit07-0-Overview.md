@@ -44,8 +44,8 @@ An LLM only knows what was in its training data. *Retrieval-augmented generation
     </ul>
   </div>
   <figure style="position: relative; flex: 0 0 200px; width: 200px; margin: 0 auto;">
-    <img src="../Images/Library_books_-_Shelving_stacks_(3554627444).jpg" alt="Library shelves full of books, with a call-number label on the end of the shelving stack" width="200" style="display: block;">
-    <figcaption style="position: absolute; top: 100%; left: 0; right: 0; text-align: center; font-size: small;">Photo: CCAC North Library, <a href="https://commons.wikimedia.org/wiki/File:Library_books_-_Shelving_stacks_%283554627444%29.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a></figcaption>
+    <img src="../Images/Card_catalog_drawer.jpg" alt="A library card catalog with one drawer pulled open to show the cards inside" width="200" style="display: block;">
+    <figcaption style="position: absolute; top: 100%; left: 0; right: 0; text-align: center; font-size: small;">Photo: Dr. Marcus Gossler, <a href="https://commons.wikimedia.org/wiki/File:Schlagwortkatalog.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a></figcaption>
   </figure>
 </div>
 

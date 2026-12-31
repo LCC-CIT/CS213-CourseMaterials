@@ -44,8 +44,8 @@ author: Brian Bird
     </ul>
   </div>
   <figure style="position: relative; flex: 0 0 200px; width: 200px; margin: 0 auto;">
-    <img src="../Images/TuningFork659Hz.jpg" alt="A steel tuning fork stamped 659 E, lying on cork above a ruler" width="200" style="display: block;">
-    <figcaption style="position: absolute; top: 100%; left: 0; right: 0; text-align: center; font-size: small;">Photo: Flapdragon, <a href="https://commons.wikimedia.org/wiki/File:TuningFork659Hz.jpg">Wikimedia Commons</a>, public domain</figcaption>
+    <img src="../Images/Hand_on_mixing_board.jpg" alt="A hand adjusting one of many sliders on an audio mixing board" width="200" style="display: block;">
+    <figcaption style="position: absolute; top: 100%; left: 0; right: 0; text-align: center; font-size: small;">Photo: hanmaili, <a href="https://commons.wikimedia.org/wiki/File:Fader_tweaked_on_Mackie_D8B_Digital_Mixer_%282011-07-04_by_hanmaili%29_pixabay_-_225498.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0</a></figcaption>
   </figure>
 </div>
 

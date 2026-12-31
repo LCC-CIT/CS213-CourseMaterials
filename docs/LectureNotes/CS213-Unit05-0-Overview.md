@@ -45,8 +45,8 @@ This is midterm week. On Tuesday we'll review weeks 1&ndash;4 and preview the se
     </ul>
   </div>
   <figure style="position: relative; flex: 0 0 200px; width: 200px; margin: 0 auto;">
-    <img src="../Images/Students_taking_computerized_exam.jpg" alt="Students seated at rows of computers in a classroom, taking an exam on screen" width="200" style="display: block;">
-    <figcaption style="position: absolute; top: 100%; left: 0; right: 0; text-align: center; font-size: small;">Photo: Michael Surran, <a href="https://commons.wikimedia.org/wiki/File:Students_taking_computerized_exam.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0/">CC BY-SA 2.0</a></figcaption>
+    <img src="../Images/Students_in_exam_hall.jpg" alt="Students seated at rows of desks in a large hall, writing an exam on paper" width="200" style="display: block;">
+    <figcaption style="position: absolute; top: 100%; left: 0; right: 0; text-align: center; font-size: small;">Photo: Asaalah1, <a href="https://commons.wikimedia.org/wiki/File:Lakeside_University_College,_Students_in_Exams_Hall.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></figcaption>
   </figure>
 </div>
 

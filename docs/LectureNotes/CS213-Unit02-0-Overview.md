@@ -44,8 +44,8 @@ In CS 212 you used an AI coding assistant to build a new app, as its architect a
     </ul>
   </div>
   <figure style="position: relative; flex: 0 0 200px; width: 200px; margin: 0 auto;">
-    <img src="../Images/Programmer_writing_code_with_Unit_Tests.jpg" alt="A programmer at a desktop computer in a classroom, typing Java code with JUnit unit tests open in the Eclipse editor" width="200" style="display: block;">
-    <figcaption style="position: absolute; top: 100%; left: 0; right: 0; text-align: center; font-size: small;">Photo: Joonspoon, <a href="https://commons.wikimedia.org/wiki/File:Programmer_writing_code_with_Unit_Tests.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a></figcaption>
+    <img src="../Images/Coding_agent_permission_prompt.jpg" alt="A coding agent in a terminal shows test code it wrote and asks permission to create the file, with the choices yes, yes to all edits, and no" width="200" style="display: block;">
+    <figcaption style="position: absolute; top: 100%; left: 0; right: 0; text-align: center; font-size: small;">Photo: Bernd Dittrich (cropped), <a href="https://unsplash.com/photos/coding-on-a-dark-theme-computer-screen-9-U8xW54Le0">Unsplash</a>, <a href="https://unsplash.com/license">Unsplash License</a></figcaption>
   </figure>
 </div>
 

@@ -44,8 +44,8 @@ In CS 212 you built an MCP weather server and client from a tutorial, and the ho
     </ul>
   </div>
   <figure style="position: relative; flex: 0 0 200px; width: 200px; margin: 0 auto;">
-    <img src="Images/MCP_Logo.png" alt="The Model Context Protocol logo, a black line drawing that loops back and forth like a bent paper clip" width="200" style="display: block;">
-    <figcaption style="position: absolute; top: 100%; left: 0; right: 0; text-align: center; font-size: small;">MCP logo, from the Model Context Protocol project</figcaption>
+    <img src="../Images/Model_Context_Protocol_Component_diagram.svg" alt="Diagram of a host containing two MCP clients, each connected through a transport layer to an MCP server in its own process" width="200" style="display: block;">
+    <figcaption style="position: absolute; top: 100%; left: 0; right: 0; text-align: center; font-size: small;">Diagram: modelcontextprotocol developers, <a href="https://commons.wikimedia.org/wiki/File:Model_Context_Protocol_Component_diagram.svg">Wikimedia Commons</a>, <a href="https://opensource.org/license/mit">MIT</a></figcaption>
   </figure>
 </div>
 
