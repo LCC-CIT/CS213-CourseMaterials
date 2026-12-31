@@ -65,8 +65,9 @@ You need:
 
 4. Download a small model that will run on almost any computer:
    - Click *Model Search* in the left sidebar.
-   - Search for `google/gemma-3-1b`. Make sure the name and developer match.
-   - Click *Download*. The download is about 1 GB.
+   - Search for `gemma 3 1b`.
+   - Click **Gemma 3 1B** in the list. It may not be the first one, so don't confuse it with *Gemma 4 31B*, which is a much bigger model. The name at the top of the model's page should be `google/gemma-3-1b`.
+   - Click *Download*. The download is less than 1 GB.
 
 5. Start a new chat. Press *Ctrl + L* (*Cmd + L* on a Mac) to open the list of your models, and select the model.
 
@@ -86,11 +87,11 @@ You need:
 
    | **Your RAM** | **Model** | **Search for this in LM Studio** | **Download size** |
    | --- | --- | --- | --- |
-   | 8 GB or more | Gemma 4 E2B | `google/gemma-4-e2b` | About 4 GB |
-   | 16 GB or more | Gemma 4 E4B | `google/gemma-4-e4b` | About 6 GB |
+   | 8 GB or more | Gemma 4 E2B | `gemma 4 e2b` | About 4.4 GB |
+   | 16 GB or more | Gemma 4 E4B | `gemma 4 e4b` | 6 to 7 GB |
 
 3. Download the model:
-   - Search for it in *Model Search*.
+   - Search for it in *Model Search*, and click its name in the list. If you chose one from the table, the name at the top of its page should be `google/gemma-4-e2b` or `google/gemma-4-e4b`.
    - Open the list under *Download Options* to see the different quantizations. LM Studio shows whether each one fits your computer. If one says *Likely too large*, don't use it.
    - Choose a 4-bit version, such as `Q4_K_M`, and write down its name. On a Mac it may just say *4bit*.
    - Click *Download*.
@@ -128,7 +129,7 @@ You need:
    - Linux: *System Monitor*, or run `top`
 
    Then see how the model uses your computer:
-   - In LM Studio, click *Eject* next to the model's name, so that no model is loaded. Write down the CPU and memory use, and the GPU use if it's shown.
+   - In LM Studio, click the eject button (&#x23CF;) next to the model's name at the top of the window, so that no model is loaded. Write down the CPU and memory use, and the GPU use if it's shown.
    - Start a new chat, select your model, and ask it for something long, so you have time to watch. For example: `Write a 1,500-word story about a robot who learns to paint.`
    - While it's answering, write down the numbers again and take a screenshot of the system monitor. Save it as `system_monitor.png`.
 
