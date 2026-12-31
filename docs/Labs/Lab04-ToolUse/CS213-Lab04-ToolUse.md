@@ -57,6 +57,12 @@ By the end of this lab you will be able to:
 - Write 15 prompts with the tool calls you expect
 - Run them with a local model and a cloud model, and record whether each picked the right tool, sent valid arguments, and finished the task
 
+## Part 5 (Optional): Use GitHub's MCP Server
+
+- Add <a href="https://github.com/github/github-mcp-server" target="_blank">GitHub's MCP server</a> to LM Studio in read-only mode, with only the `repos` and `issues` toolsets
+- Use a personal access token that can only read your own repositories, and keep it out of anything you submit
+- Ask the model about the issues in your Lab 2 repository, and check its answers on GitHub
+
 ## Write Your Report
 
 Put your report in the project's `README.md` file. Outline of the headings:

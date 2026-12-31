@@ -39,6 +39,7 @@ By the end of this week you will:
 - Know what's coming in weeks 6&ndash;9, and how each topic could fit into your term project.
 - Take the midterm quiz.
 - Submit your term project proposal.
+- Optional: learn to use AI as a first-pass code reviewer, in the [AI Code Review](CS213-Unit05-3-AiCodeReview.md) notes and the [optional AI code review lab](../Labs/LabOptional-AiCodeReview/CS213-OptionalLab-AiCodeReview.md).
 
 This week's work supports these [course learning outcomes](../CS213_Syllabus.md#learning-outcomes):
 
@@ -54,6 +55,8 @@ This week's work supports these [course learning outcomes](../CS213_Syllabus.md#
 - **Term project proposal: due Thursday, Feb. 4**
    See the preview of topics 6&ndash;9 for ideas, and Canvas for the requirements.
 - **No reading quiz this week.**
+- **Optional lab: AI code review**
+   If you'd like to try it, the optional lab is due Sunday, Feb. 7. It pairs well with the Lab 4 code review you're doing this week.
 
 ## Discussion
 
@@ -74,6 +77,7 @@ Do you have any questions or comments about:
   - Term project proposal.
 - Sunday 2/7
   - Start next week's reading.
+  - Optional AI code review lab.
 
 ## Reminders
 

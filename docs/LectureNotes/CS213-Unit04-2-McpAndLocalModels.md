@@ -42,6 +42,21 @@ author: Brian Bird
 - Name clashes and how many tools a small model can handle
 - Connecting your client from week 4's first session to MCP servers
 
+## MCP Servers You Can Use
+
+- GitHub's MCP server (the github/github-mcp-server repository)
+  - GitHub's official server: lets an AI app read repositories and manage issues, pull requests, and Actions
+  - Remote, hosted by GitHub, or local, run with Docker or a binary
+  - Toolsets limit what it exposes, such as only `repos`, `issues`, and `pull_requests`
+  - Read-only mode (`--read-only`) turns off every tool that changes anything
+  - Signs in with OAuth or a personal access token; give the token only the access it needs
+  - Example: an agent reads an issue and the pull request for it, as in Lab 2
+- The MCP reference servers (the modelcontextprotocol/servers repository)
+  - A few small servers kept by the MCP project as examples: Everything, Fetch, Filesystem, Git, Memory, Sequential Thinking, and Time
+  - Good code to read before you write your own server
+  - Older servers, including an earlier GitHub server, have moved to an archive; use GitHub's own server instead
+- Finding other servers: the MCP Registry, and how to judge whether a server is trustworthy
+
 ## MCP with Local Models
 
 - LM Studio as an MCP host (`mcp.json`)
@@ -60,6 +75,8 @@ author: Brian Bird
 - <a href="https://github.com/modelcontextprotocol/python-sdk" target="_blank">MCP Python SDK</a>&mdash;GitHub repository
 - <a href="https://lmstudio.ai/docs/app/mcp" target="_blank">Use MCP servers</a>&mdash;LM Studio
 - <a href="https://lcc-cit.github.io/CS212-CourseMaterials/LectureNotes/CS212-Unit09-1-MCP.html" target="_blank">Model Context Protocol</a>&mdash;CS 212 lecture notes
+- <a href="https://github.com/github/github-mcp-server" target="_blank">GitHub MCP Server</a>&mdash;GitHub repository
+- <a href="https://github.com/modelcontextprotocol/servers" target="_blank">MCP reference servers</a>&mdash;GitHub repository
 
 
 *Note: Parts of this document were drafted with assistance from Claude.*
