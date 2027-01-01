@@ -44,8 +44,8 @@ In week 1 you chose a quantized model to fit your computer's memory. This week y
     </ul>
   </div>
   <figure style="position: relative; flex: 0 0 200px; width: 200px; margin: 0 auto;">
-    <img src="../Images/4-bit-linear-PCM.svg" alt="A graph of a smooth red wave sampled at evenly spaced points. Each sample is rounded to one of 16 whole-number levels from minus 8 to 7, shown as blue dots on gray grid lines, so the dots only roughly follow the wave" width="200" style="display: block;">
-    <figcaption style="position: absolute; top: 100%; left: 0; right: 0; text-align: center; font-size: small;">Diagram: Aquegg, <a href="https://commons.wikimedia.org/wiki/File:4-bit-linear-PCM.svg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a></figcaption>
+    <img src="../Images/IEEE_754r_Half_Floating_Point_Format.svg" alt="Diagram of the 16 bits in a half-precision floating point number: 1 sign bit, 5 exponent bits, and 10 fraction bits" width="200" style="display: block;">
+    <figcaption style="position: absolute; top: 100%; left: 0; right: 0; text-align: center; font-size: small;">Diagram: Habbit, <a href="https://commons.wikimedia.org/wiki/File:IEEE_754r_Half_Floating_Point_Format.svg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a></figcaption>
   </figure>
 </div>
 

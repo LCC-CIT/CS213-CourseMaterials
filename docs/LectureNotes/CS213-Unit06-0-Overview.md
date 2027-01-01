@@ -44,8 +44,8 @@ Different models are good at different things, and they cost different amounts. 
     </ul>
   </div>
   <figure style="position: relative; flex: 0 0 200px; width: 200px; margin: 0 auto;">
-    <img src="../Images/Railroad_switch_details_a.jpg" alt="A railroad switch where one track splits into two, with the movable rails and blue switch machinery between the ties" width="200" style="display: block;">
-    <figcaption style="position: absolute; top: 100%; left: 0; right: 0; text-align: center; font-size: small;">Photo: Xunil, <a href="https://commons.wikimedia.org/wiki/File:Railroad_switch_details_a.jpg">Wikimedia Commons</a>, public domain</figcaption>
+    <img src="../Images/Pexels_2881229_fiber_switch_cables.jpg" alt="Bundles of teal fiber optic cables plugged into the ports of a network switch" width="200" style="display: block;">
+    <figcaption style="position: absolute; top: 100%; left: 0; right: 0; text-align: center; font-size: small;">Photo: Brett Sayles, <a href="https://www.pexels.com/photo/2881229/">Pexels</a>, <a href="https://www.pexels.com/license/">Pexels License</a></figcaption>
   </figure>
 </div>
 

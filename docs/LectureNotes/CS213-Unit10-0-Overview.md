@@ -45,8 +45,8 @@ This week we'll look at current topics in AI programming. *Decision models*, suc
     </ul>
   </div>
   <figure style="position: relative; flex: 0 0 200px; width: 200px; margin: 0 auto;">
-    <img src="../Images/Toutes_directions.JPG" alt="A French street sign with black arrows pointing in many directions from one road" width="200" style="display: block;">
-    <figcaption style="position: absolute; top: 100%; left: 0; right: 0; text-align: center; font-size: small;">Photo: Dyon Joël, <a href="https://commons.wikimedia.org/wiki/File:Toutes_directions.JPG">Wikimedia Commons</a>, public domain</figcaption>
+    <img src="../Images/Pexels_4974915_solo_dev_desk.jpg" alt="A person at a desk, chin in hand, reading documentation on a large monitor with a laptop showing code beside it" width="200" style="display: block;">
+    <figcaption style="position: absolute; top: 100%; left: 0; right: 0; text-align: center; font-size: small;">Photo: Olia Danilevich, <a href="https://www.pexels.com/photo/4974915/">Pexels</a>, <a href="https://www.pexels.com/license/">Pexels License</a></figcaption>
   </figure>
 </div>
 

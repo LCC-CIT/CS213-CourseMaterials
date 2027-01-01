@@ -44,8 +44,8 @@ Welcome to CS 213! In CS 212 your programs called *cloud models* over the intern
     </ul>
   </div>
   <figure style="position: relative; flex: 0 0 200px; width: 200px; margin: 0 auto;">
-    <img src="../Images/Nvidia_DGX_Spark_oblique_view_dllu.jpg" alt="An NVIDIA DGX Spark, a small gold-colored desktop computer, on a wooden table" width="200" style="display: block;">
-    <figcaption style="position: absolute; top: 100%; left: 0; right: 0; text-align: center; font-size: small;">Photo: Daniel Lu, <a href="https://commons.wikimedia.org/wiki/File:Nvidia_DGX_Spark_oblique_view_dllu.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a></figcaption>
+    <img src="../Images/Pexels_4974912_solo_coding_two_laptops.jpg" alt="Hands typing on a laptop with several terminal windows open, next to a second laptop on a wooden table" width="200" style="display: block;">
+    <figcaption style="position: absolute; top: 100%; left: 0; right: 0; text-align: center; font-size: small;">Photo: Olia Danilevich, <a href="https://www.pexels.com/photo/4974912/">Pexels</a>, <a href="https://www.pexels.com/license/">Pexels License</a></figcaption>
   </figure>
 </div>
 
