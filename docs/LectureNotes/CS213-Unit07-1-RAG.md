@@ -1,6 +1,6 @@
 ---
 title: Retrieval-Augmented Generation
-description: How RAG gives an LLM access to your own documents: embeddings, vector databases, chunking, and retrieval.
+description: "How RAG gives an LLM access to your own documents: embeddings, vector databases, chunking, and retrieval."
 keywords: RAG, retrieval-augmented generation, embeddings, vector database, chunking, semantic search
 generator: Typora
 author: Brian Bird

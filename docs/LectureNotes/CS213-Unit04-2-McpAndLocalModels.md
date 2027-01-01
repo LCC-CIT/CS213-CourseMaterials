@@ -1,6 +1,6 @@
 ---
 title: MCP and Local Models
-description: MCP beyond the CS 212 weather tutorial: resources and prompts, remote servers over Streamable HTTP, clients that use several servers, and MCP security, with local models.
+description: "MCP beyond the CS 212 weather tutorial: resources and prompts, remote servers over Streamable HTTP, clients that use several servers, and MCP security, with local models."
 keywords: MCP, Model Context Protocol, MCP server, MCP client, tools, local model
 generator: Typora
 author: Brian Bird

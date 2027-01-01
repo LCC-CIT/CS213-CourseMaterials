@@ -1,6 +1,6 @@
 ---
 title: Model Distillation
-description: Optional: how distillation trains a small student model from a large teacher model, and how to do it on the class workstations.
+description: "Optional: how distillation trains a small student model from a large teacher model, and how to do it on the class workstations."
 keywords: Distillation, knowledge distillation, teacher model, student model, synthetic data, small language model
 generator: Typora
 author: Brian Bird

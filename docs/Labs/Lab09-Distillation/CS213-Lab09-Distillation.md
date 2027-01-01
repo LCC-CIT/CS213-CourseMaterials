@@ -1,6 +1,6 @@
 ---
 title: "Lab 9: Distilling a Model (Optional)"
-description: Optional lab: use a large teacher model to make training data, fine-tune a small student model on it, and compare the two.
+description: "Optional lab: use a large teacher model to make training data, fine-tune a small student model on it, and compare the two."
 keywords: Distillation, teacher model, student model, synthetic data, fine-tuning, DGX Spark
 material: Lab Instructions
 generator: Typora

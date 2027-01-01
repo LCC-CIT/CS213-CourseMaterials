@@ -1,6 +1,6 @@
 ---
 title: Function Calling
-description: Writing the tool-calling loop yourself: tool definitions, multi-step and parallel tool calls, validating arguments, and measuring how well a model uses tools.
+description: "Writing the tool-calling loop yourself: tool definitions, multi-step and parallel tool calls, validating arguments, and measuring how well a model uses tools."
 keywords: Function calling, tool use, tool calls, JSON schema, chat completion API
 generator: Typora
 author: Brian Bird

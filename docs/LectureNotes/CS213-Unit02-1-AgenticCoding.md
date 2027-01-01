@@ -1,6 +1,6 @@
 ---
 title: AI-Assisted and Agentic Coding
-description: Review of AI-assisted coding from CS 212, then how coding agents work inside: the agent loop, tools, context, and permissions, and how to choose and configure an agent.
+description: "Review of AI-assisted coding from CS 212, then how coding agents work inside: the agent loop, tools, context, and permissions, and how to choose and configure an agent."
 keywords: Agentic coding, coding agent, AI-assisted coding, Claude Code, Copilot, Codex, Gemini CLI
 generator: Typora
 author: Brian Bird

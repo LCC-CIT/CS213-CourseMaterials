@@ -1,6 +1,6 @@
 ---
 title: Integrating Local Inference into an App
-description: How an app uses a local model through a local server: errors, streaming, structured output, and conversation history.
+description: "How an app uses a local model through a local server: errors, streaming, structured output, and conversation history."
 keywords: Local inference, OpenAI SDK, streaming, structured output, JSON, LM Studio, Ollama, Jan
 generator: Typora
 author: Brian Bird
