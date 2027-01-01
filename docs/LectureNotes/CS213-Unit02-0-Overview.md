@@ -74,9 +74,10 @@ Do you have any questions or comments about:
 
 - Tuesday 1/12
   - Class: AI assisted and agentic coding.
+  - Lab 1 peer review is due.
 - Thursday 1/14
   - Class: Managing a coding agent.
-  - Lab 1 is due (no code review for lab 1).
+  - The production version of Lab 1 is due.
 - Saturday 1/16
   - Lab 2 beta version&mdash;share it with your lab partner on Discord.
 - Sunday 1/17

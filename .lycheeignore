@@ -9,3 +9,6 @@
 ^https://chatgpt\.com/$
 # Unsplash answers automated link checkers with 401 Unauthorized.
 ^https://unsplash\.com/
+
+# Canvas course pages need a login, and answer link checkers with 400 Bad Request.
+^https://canvas\.lanecc\.edu/courses/

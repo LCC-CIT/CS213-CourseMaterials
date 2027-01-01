@@ -242,11 +242,19 @@ Put your report in the project's `README.md` file. Write it in your own words. O
 3. **When I Would Use a Local Model**
    - One situation where a local model is the better choice, and one where a cloud model is better. Give a reason for each, based on what you saw in this lab.
 
+## Peer Review
+
+This lab doesn't involve much code writing, so you will do a *peer review* instead of a code review. You and a lab partner will check each other's screenshots and reports. You don't need to evaluate the code.
+
+1. Beta version: By Saturday, 1/9, share the beta version of your lab work in your team's Discord channel. Include the files listed in [Submitting Your Lab Work on Canvas](#submitting-your-lab-work-on-canvas). It doesn't need to be complete, but check your screenshots for anything private, such as the titles of your other chats, before you share them.
+2. Peer review: Download the [Lab 1 Peer Review Form](CS213_PeerReviewForm-Lab01.docx) and fill out the "Beta" column for your lab partner's work. By Tuesday, 1/12, share the form in your team's Discord channel and submit it to [Lab 1&mdash;Peer Review](https://canvas.lanecc.edu/courses/5632/assignments/187720) on Canvas.
+3. Production version: Use the review you received to improve your work, and fill out the "Prod." column of that form. By Thursday, 1/14, submit your lab work and the form to [Lab 1&mdash;Production Version](https://canvas.lanecc.edu/courses/5632/assignments/187114) on Canvas.
+
+See [Getting and Giving a Peer/Code Review](../../CS213_GettingStartedGuide.md#getting-and-giving-a-peercode-review) in the Getting Started Guide for more about reviews, including what to do if your lab partner doesn't post a beta version or a review.
+
 ## Submitting Your Lab Work on Canvas
 
-No code review is needed for this lab assignment.
-
-Submit a zip file of your `local_llm` folder, or a link to your GitHub repository. Put your screenshots in the folder too. Use exactly these file names, because some of the grading is automated:
+Submit a zip file of your `local_llm` folder, or a link to your GitHub repository. Put your screenshots, and the peer review form you received from your lab partner, in the folder too. Use exactly these file names, because some of the grading is automated:
 
 | **File** | **From** |
 | --- | --- |
@@ -254,6 +262,7 @@ Submit a zip file of your `local_llm` folder, or a link to your GitHub repositor
 | `check_setup.py` and `evidence.json` | Part 3 |
 | `README.md` | Part 4 |
 | `pyproject.toml` and `uv.lock` | Made by `uv` |
+| `CS213_PeerReviewForm-Lab01.docx` | Your lab partner, with the "Prod." column filled out by you |
 
 **Don't include the `.venv` folder.** It holds thousands of files. If you're making a zip file, delete `.venv` first. You can get it back by running `uv sync`.
 

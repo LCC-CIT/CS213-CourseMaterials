@@ -79,10 +79,12 @@ Do you have any questions or comments about:
 - Tuesday 1/5
   - Class: Introduction to the course and running local models.
   - Read the lecture notes, [Intro to Using Local Models](CS213-Unit01-1-LocalModels.md).
-  - Start [Lab 1](../Labs/Lab01-LocalLLM/CS213-Lab01-LocalModels.md). It's due next Thursday, 1/14, and there's no code review for this lab.
+  - Start [Lab 1](../Labs/Lab01-LocalLLM/CS213-Lab01-LocalModels.md). This lab has a peer review instead of a code review. The production version is due next Thursday, 1/14.
 - Thursday 1/7
   - Class: Types of models and choosing a model.
   - We'll choose lab partner teams.
+- Saturday 1/9
+  - Lab 1 beta version&mdash;share it with your lab partner on Discord.
 - Sunday 1/10
   - Quiz 1 over this week's reading.
   - Start next week's reading.
@@ -124,3 +126,6 @@ Ask questions in the class Discussion channel on Discord. <!-- TODO: add the lin
 ---
 
 <a href="http://creativecommons.org/licenses/by-sa/4.0/" target="_blank"><img src="https://i.creativecommons.org/l/by-sa/4.0/88x31.png" alt="Creative Commons License"></a> AI Programming 2 Course Materials by <a href="https://profbird.dev" target="_blank">Brian Bird</a>, written in <time>2026</time>, are licensed under a <a href="http://creativecommons.org/licenses/by-sa/4.0/" target="_blank">Creative Commons Attribution-ShareAlike 4.0 International License</a>. 
+
+---
+

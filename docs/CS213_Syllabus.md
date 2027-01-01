@@ -55,18 +55,6 @@ See the <a href="https://lcc-cit.github.io/CS213-CourseMaterials/CS213_GettingSt
 
 You will need to download and install any software you don't already have on your computer. The software has already been installed on the computers in the classroom and in the CIT computer lab.
 
-
-####  Free and Discounted Software for Students
-
-None of the software provided in these offers is required for this class, but you may want to take advantage of the free and discounted software offers.
-
-- <a href="https://gemini.google/students/" target="_blank">**Google Gemini for Students**</a> College students can sign up for a free one-year subscription to Google One AI Premium (Gemini Pro plan).
-- <a href="https://signup.azure.com/studentverification?offerType=3" target="_blank">**Azure Dev Tools for Teaching**</a> (previously known as Microsoft Imagine Premium, Dream Spark, and MSDNAA) is a subscription-based offering, paid for by the LCC CIT department, providing access to professional development and design tools, software, and services from Microsoft. 
-- <a href="https://help.lanecc.edu/TDClient/389/Portal/KB/ArticleDet?ID=5328" target="_blank">**Microsoft Office 365**</a> LCC students and staff can get a free subscription to Office 365, which includes Microsoft Word, Excel, PowerPoint, Access, and more.
-- **<a href="https://lanecc.onthehub.com/WebStore/ProductsByMajorVersionList.aspx?cmi_mnuMain=f189368a-f0a6-e811-8109-000d3af41938" target="_blank">On The Hub</a>** has partnered with Microsoft, Adobe, IBM, Symantec, VMware and other software publishers to offer discounted and free software for students and faculty.
-
-
-
 ### Computer Lab and Tutoring
 
 #### CIT Computer Lab and In-Person Tutoring
@@ -88,13 +76,13 @@ The table below summarizes the possible points for each assessment task as well 
 | **Assessment Tasks**               | **Points Each**          | **Total Points** | Percentage |
 | ---------------------------------- | ------------------------ | ---------------- | ---------- |
 | Labs  1 - 8                        | 40                       | 320              | 32%        |
-| Code  Reviews<sup>*</sup> 1 - 8    | 8                        | 64               | 6.4%       |
+| Peer/Code Reviews<sup>*</sup> 1 - 8    | 8                        | 64               | 6.4%       |
 | Reading  Quizzes<sup>*</sup> 1 - 8 | 8                        | 64               | 6.4%       |
 | Term Project                       | 252                      | 252              | 25.2%        |
 | Midterm and Final Quizzes          | Midterm: 100, Final: 200 | 300              | 30%        |
 | **Course Total**                   |                          | **1000**         |            |
 
-<sup>*</sup> The lowest code review grade and the lowest reading quiz grade will be dropped from the grade calculation.
+<sup>*</sup> The lowest peer/code review grade and the lowest reading quiz grade will be dropped from the grade calculation.
 
 ### Grade Scale
 
@@ -187,7 +175,7 @@ View [academic calendars](https://www.lanecc.edu/calendars/academic-calendar) on
 
 - Tuesday
   - Participate in **class** (in-person, via Zoom, or watch the Zoom recording).
-  - Submit a **code review** of last week's lab for your lab partner (starting the 3rd week).
+  - Submit a **peer/code review** of last week's lab for your lab partner (starting the 2nd week).
 
 - Thursday
   - Participate in **class**.
@@ -206,15 +194,15 @@ View [academic calendars](https://www.lanecc.edu/calendars/academic-calendar) on
 | Week / days | Topics                                | Activities                                  |
 | ---------------- | ------------------------------------- | ------------------------------------------------------------ |
 | **1**<br />1/4&ndash;10 | Running local models. <br />Understanding different model types | Introduce yourself on Discord<br />Lab 1&mdash;LM Studio and llama.cpp<br />Quiz 1 |
-| **2**<br />1/11&ndash;17 | AI assisted and agentic coding | Start lab 2<br />Quiz 2 |
-| **3**<br />1/18&ndash;24 | Integrating local inference into an app | Start lab 3<br />Quiz 3<br />Lab 2 code review, production version |
-| **4**<br />1/25&ndash;31 | Tool use: function calling, MCP, etc. | Start lab 4<br />Quiz 4<br />Lab 3 code review, production version |
-| **5**<br />2/1&ndash;7 | Preview of topics 6-9, midterm | Lab 4 code review, production version<br />Midterm quiz: Thursday, 2/4 (hybrid section)<br />See Canvas for locations and dates for the online class section. |
+| **2**<br />1/11&ndash;17 | AI assisted and agentic coding | Start lab 2<br />Quiz 2<br />Lab 1 peer review, production version |
+| **3**<br />1/18&ndash;24 | Integrating local inference into an app | Start lab 3<br />Quiz 3<br />Lab 2 peer/code review, production version |
+| **4**<br />1/25&ndash;31 | Tool use: function calling, MCP, etc. | Start lab 4<br />Quiz 4<br />Lab 3 peer/code review, production version |
+| **5**<br />2/1&ndash;7 | Preview of topics 6-9, midterm | Lab 4 peer/code review, production version<br />Midterm quiz: Thursday, 2/4 (hybrid section)<br />See Canvas for locations and dates for the online class section. |
 | **6**<br />2/8&ndash;14 | Using a model router  | Term project proposal<br />Start lab 5<br />Quiz 5 |
-| **7**<br />2/15&ndash;21 | Implementing RAG         | Start lab 6<br />Quiz 6<br />Lab 5 code review, production version |
-| **8**<br />2/22&ndash;28 | Fine-tuning a model | Start lab 7<br />Quiz 7<br />Lab 6 code review, production version |
-| **9**<br />3/1&ndash;7 | Quantizing a model                 | Start lab 8<br />Quiz 8<br />Lab 7 code review, production version |
-| **10**<br />3/8&ndash;14 | Current topics (decision models, agent harnesses, etc.) <br/>     Term project completion | Lab 8 code review, production version<br />Term Project code review, production version |
+| **7**<br />2/15&ndash;21 | Implementing RAG (Retrieval Augmented Generation) | Start lab 6<br />Quiz 6<br />Lab 5 peer/code review, production version |
+| **8**<br />2/22&ndash;28 | Fine-tuning a model | Start lab 7<br />Quiz 7<br />Lab 6 peer/code review, production version |
+| **9**<br />3/1&ndash;7 | Quantizing a model                 | Start lab 8<br />Quiz 8<br />Lab 7 peer/code review, production version |
+| **10**<br />3/8&ndash;14 | Current topics (decision models, agent harnesses, etc.) <br/>     Term project completion | Lab 8 peer/code review, production version<br />Term Project code review, production version |
 | **11**<br />3/15&ndash;16 | Term project presentations and final exam | Final quiz: Tuesday, 3/16 (hybrid class section)<br />See Canvas for locations and dates for the online class section. |
 
 <a href="#top">Go back to the top</a>
