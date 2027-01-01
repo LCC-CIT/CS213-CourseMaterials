@@ -44,6 +44,28 @@ These images were used in the weekly overviews before Dec. 31, 2026. They're sti
 | 8 | Fine-tuning | TuningFork659Hz.jpg | Flapdragon | Public domain | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:TuningFork659Hz.jpg) |
 | 9 | Quantization | 3-bit_resolution_analog_comparison.png | Hyacinth | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/) | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:3-bit_resolution_analog_comparison.png) |
 
+## Additional Candidate Overview Images
+
+These candidate images were downloaded into `docs/Images/` for consideration as replacements for the weekly overview images. None of the overview pages were modified for these candidates. High-resolution Wikimedia Commons photos were downloaded at `1280px` wide; diagrams were downloaded as their original SVGs. Licenses were checked via the Wikimedia Commons API on Dec. 31, 2026.
+
+| Week | Topic | Image file | Role | Author | License | Source |
+| --- | --- | --- | --- | --- | --- | --- |
+| 1 | Local models | KXRORS_S300_RTX_5070_and_NVIDIA_DGX_Spark.jpg | Primary | Daniel Lu (User:dllu) | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:KXRORS_S300_SFF_PC_with_GeForce_RTX_5070_Founders_Edition_next_to_NVIDIA_DGX_Spark_2026_dllu.jpg) |
+| 2 | Agentic coding | Diagram_of_reflexion.svg | Primary | Noah Shinn, Federico Cassano, Edward Berman, Ashwin Gopinath, Karthik Narasimhan, Shunyu Yao | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Diagram_of_reflexion.svg) |
+| 4 | Tool use and MCP | Model_Context_Protocol_logo.svg | Alternative | Model Context Protocol | Public domain *(trademark guidelines still apply)* | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Model_Context_Protocol_logo.svg) |
+| 5 | Midterm and AI code review | Aula_de_examenes_Caminos.jpg | Primary | Snooze123 | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Aula_de_ex%C3%A1menes_Caminos.jpg) |
+| 5 | Midterm and AI code review | DTU_exam_building_101_photo_2.jpg | Alternative | Nillerdk | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/) | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:DTU_exam_building_101_photo_2.jpg) |
+| 6 | Model routers | Network_switches_server_rack_LEDs.jpg | Alternative | Shixart1985 | [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/) | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Network_switches_arranged_in_a_server_rack_with_visible_LED_lights_indicating_connection_status_and_power_levels.jpg) |
+| 7 | RAG | RAG_diagram.svg | Primary | Turtlecrown | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:RAG_diagram.svg) |
+| 8 | Fine-tuning | ADT_Mixing_Console.jpg | Primary | Prof. Pod | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:ADT_Mixing_Console.jpg) |
+| 8 | Fine-tuning | Board_Perspective_4038854881.jpg | Alternative | Atomic Taco from Seattle, WA, USA | [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0/) | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Board_Perspective_(4038854881).jpg) |
+| 8 | Fine-tuning | Colored_neural_network.svg | Alternative | Glosser.ca | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/) | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Colored_neural_network.svg) |
+| 9 | Quantization | 4-bit-linear-PCM.svg | Primary | Aquegg | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/) | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:4-bit-linear-PCM.svg) |
+| 11 | Presentations and final | Nicky_Case_GDC_2019_02.jpg | Primary | Official GDC | [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/) | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Nicky_Case_-_Game_Developers_Conference_2019_-_02.jpg) |
+| 11 | Presentations and final | Showcase_Wiki_Women_Hackathon_2024_11.jpg | Alternative | Kasyap | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Showcase_at_Wiki_Women_Hackathon_2024_at_IIIT_Hyderabad_(19)_11.jpg) |
+
+*Note: Two other recommended candidates (`Nvidia_DGX_Spark_oblique_view_dllu.jpg` for Week 1 and `Model_Context_Protocol_Component_diagram.svg` for Week 4) were already in `docs/Images/` and listed in the Weekly Overview Images table above. For Week 10, the two Google DeepMind Visualising AI images listed under Course Image Candidates below are already in this folder (`photo-1664448021787-7893ce42f81a.avif` by Tim West and `photo-1655635643568-f30d5abc618a.avif` by Rose Pilkington).*
+
 ## Course Image Candidates
 
 These are options for the course image on the Canvas course card and elsewhere. Canvas shows course card images at about 262 by 146 pixels, so a wide image with a roughly 16:9 shape works best. A larger image of that shape scales down cleanly.
