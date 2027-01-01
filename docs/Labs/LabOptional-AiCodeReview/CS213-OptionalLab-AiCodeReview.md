@@ -29,6 +29,7 @@ By the end of this lab you will be able to:
 ## Before You Start
 
 - Read the lecture notes, [AI Code Review](../../LectureNotes/CS213-Unit05-3-AiCodeReview.md).
+- Optional: look at the example for this unit, [Test Guard](../../Examples/Unit05-TestGuard/README.md). It reviews a change in layers and looks for weakened tests.
 - This lab is optional. <!-- TODO: decide whether it's extra credit, and how many points -->
 - You need a pull request to review. Use one of these:
   - Your pull request from [Lab 2](../Lab02-AgenticCoding/CS213-Lab02-AgenticCoding.md).

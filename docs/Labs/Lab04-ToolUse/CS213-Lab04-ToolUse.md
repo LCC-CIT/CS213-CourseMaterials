@@ -29,6 +29,7 @@ By the end of this lab you will be able to:
 ## Before You Start
 
 - Read the lecture notes, [Function Calling](../../LectureNotes/CS213-Unit04-1-FunctionCalling.md) and [MCP and Local Models](../../LectureNotes/CS213-Unit04-2-McpAndLocalModels.md).
+- Optional: look at the example for this unit, [Equipment Desk](../../Examples/Unit04-EquipmentDesk/README.md). It has a tool-calling loop and two MCP servers.
 - Review <a href="https://lcc-cit.github.io/CS212-CourseMaterials/LectureNotes/CS212-Unit09-1-MCP.html" target="_blank">Model Context Protocol</a> from CS 212. In CS 212 Lab 8 you built a weather server and client from a tutorial. This lab goes further.
 - Use a local model that is good at tool use. Many small models aren't. <!-- TODO: list models that were tested on student laptops -->
 - Use only MCP servers that you write yourself, or ones on the approved list. <!-- TODO: approved list -->

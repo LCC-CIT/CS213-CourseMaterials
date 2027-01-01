@@ -29,6 +29,7 @@ By the end of this lab you will be able to:
 ## Before You Start
 
 - Read the lecture notes, [Introduction to Fine-Tuning](../../LectureNotes/CS213-Unit08-1-FineTuning.md) and [The Fine-Tuning Workflow](../../LectureNotes/CS213-Unit08-2-FineTuningWorkflow.md).
+- Optional: look at the example for this unit, [Lost and Found](../../Examples/Unit08-LostAndFound/README.md). It fine-tunes a very small model on a laptop.
 - Get your account on the class's NVIDIA DGX Spark workstations, and connect with SSH. <!-- TODO: how students get access -->
 - Plan for about 10 hours of compute time. Training runs wait in a queue, so start early.
 - If you can't use the workstations, use a free Kaggle notebook. Kaggle gives about 30 hours of NVIDIA P100 GPU time a week, after you verify your phone number. <!-- TODO: test the lab on Kaggle -->

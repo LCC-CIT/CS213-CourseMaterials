@@ -1,0 +1,17 @@
+[
+  {"question": "How much does it cost to rent a small plot?", "source": "Plot Sizes and Fees"},
+  {"question": "I can't afford the price. What can I do?", "source": "Plot Sizes and Fees"},
+  {"question": "Where do I turn in form G-2?", "source": "Getting a Plot"},
+  {"question": "I'm moving away in May. Do I get any money back?", "source": "Giving Up a Plot"},
+  {"question": "Can I sprinkle my tomatoes at lunchtime?", "source": "Watering Hours"},
+  {"question": "What does the red tag mean?", "source": "Hoses"},
+  {"question": "Which days can plot 14 water during a stage 2 drought?", "source": "Dry Spells"},
+  {"question": "Can I get irrigation in January?", "source": "Winter Shutoff"},
+  {"question": "Something is eating my lettuce. Can I use poison on it?", "source": "Weed and Bug Control"},
+  {"question": "Which bin has the finished compost?", "source": "Compost"},
+  {"question": "Who can use the rototiller?", "source": "Tools and the Shed"},
+  {"question": "My neighbor's sunflowers block my light. Who can help us settle it?", "source": "Solving Disagreements"},
+  {"question": "May I bring my puppy?", "source": "Children and Pets"},
+  {"question": "Is there a place to park my truck?", "source": null},
+  {"question": "Can I keep chickens in my plot?", "source": null}
+]

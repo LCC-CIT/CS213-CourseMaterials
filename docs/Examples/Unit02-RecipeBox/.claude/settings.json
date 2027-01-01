@@ -1,0 +1,15 @@
+{
+  "permissions": {
+    "allow": ["Bash(uv run pytest *)", "Bash(uv run ruff check *)", "Bash(git diff *)"],
+    "ask": ["Bash(git push *)"],
+    "deny": ["Edit(tests/test_characterization.py)", "Read(.env)"]
+  },
+  "hooks": {
+    "PostToolUse": [
+      {
+        "matcher": "Edit|Write",
+        "hooks": [{ "type": "command", "command": "uv run pytest -q 1>&2 || exit 2" }]
+      }
+    ]
+  }
+}

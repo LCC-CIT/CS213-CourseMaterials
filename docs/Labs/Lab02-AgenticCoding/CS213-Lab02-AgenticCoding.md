@@ -29,6 +29,7 @@ By the end of this lab you will be able to:
 ## Before You Start
 
 - Read the lecture notes, [AI-Assisted and Agentic Coding](../../LectureNotes/CS213-Unit02-1-AgenticCoding.md) and [Managing a Coding Agent](../../LectureNotes/CS213-Unit02-2-ManagingCodingAgents.md).
+- Optional: look at the example for this unit, [Recipe Box](../../Examples/Unit02-RecipeBox/README.md). It follows one change to an existing app from the issue to the review.
 - Review <a href="https://lcc-cit.github.io/CS212-CourseMaterials/LectureNotes/CS212-Unit07-2-AI-AssistedCoding.html" target="_blank">AI-Assisted Coding</a> from CS 212. In CS 212 Lab 6 you built a new app with an AI assistant. In this lab the code already exists.
 - Have `uv`, `git`, and a GitHub account.
 - Choose a coding agent that runs in the terminal or as an agent in your editor. <!-- TODO: list the agents students can use, and whether they need a paid plan -->

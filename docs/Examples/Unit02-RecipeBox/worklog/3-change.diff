@@ -1,0 +1,67 @@
+diff --git a/recipe_box/shopping.py b/recipe_box/shopping.py
+index 43445e5..59c95fa 100644
+--- a/recipe_box/shopping.py
++++ b/recipe_box/shopping.py
+@@ -2,6 +2,9 @@
+ 
+ from .models import Ingredient, Recipe
+ 
++# How many teaspoons are in each unit of volume
++TEASPOONS = {"tsp": 1, "tbsp": 3, "cup": 48}
++
+ 
+ def scale(recipe: Recipe, servings: int) -> Recipe:
+     """The same recipe for a different number of people."""
+@@ -11,11 +14,23 @@ def scale(recipe: Recipe, servings: int) -> Recipe:
+ 
+ 
+ def shopping_list(recipes: list[Recipe]) -> list[Ingredient]:
+-    """Every ingredient in the recipes, added together, sorted by name."""
+-    totals: dict[tuple[str, str], float] = {}
++    """Every ingredient in the recipes, added together, sorted by name.
++
++    Volumes of the same ingredient are combined, even if their units are different.
++    """
++    groups: dict[tuple[str, str], list[Ingredient]] = {}
+     for recipe in recipes:
+         for i in recipe.ingredients:
+-            key = (i.name, i.unit)
+-            totals[key] = totals.get(key, 0) + i.amount
+-    items = [Ingredient(amount, unit, name) for (name, unit), amount in totals.items()]
+-    return sorted(items, key=lambda i: (i.name, i.unit))
++            kind = "volume" if i.unit in TEASPOONS else i.unit
++            groups.setdefault((i.name, kind), []).append(i)
++    return sorted((add_up(group) for group in groups.values()), key=lambda i: (i.name, i.unit))
++
++
++def add_up(items: list[Ingredient]) -> Ingredient:
++    """Combine amounts of one ingredient. Mixed volumes use the largest unit in the list."""
++    units = {i.unit for i in items}
++    if len(units) == 1:
++        return Ingredient(sum(i.amount for i in items), items[0].unit, items[0].name)
++    largest = max(units, key=TEASPOONS.__getitem__)
++    teaspoons = sum(i.amount * TEASPOONS[i.unit] for i in items)
++    return Ingredient(round(teaspoons / TEASPOONS[largest], 2), largest, items[0].name)
+diff --git a/tests/test_shopping.py b/tests/test_shopping.py
+index 482077b..555a57f 100644
+--- a/tests/test_shopping.py
++++ b/tests/test_shopping.py
+@@ -15,3 +15,18 @@ def test_scale_changes_every_amount():
+ def test_same_unit_is_added_together():
+     items = shopping_list([recipe((1, "cup", "flour")), recipe((2, "cup", "flour"))])
+     assert items == [Ingredient(3, "cup", "flour")]
++
++
++def test_mixed_volumes_use_the_largest_unit():
++    items = shopping_list([recipe((1, "tbsp", "sugar")), recipe((1, "tsp", "sugar"))])
++    assert items == [Ingredient(1.33, "tbsp", "sugar")]
++
++
++def test_all_three_volume_units_are_combined():
++    items = shopping_list([recipe((1, "cup", "milk"), (4, "tbsp", "milk"), (12, "tsp", "milk"))])
++    assert items == [Ingredient(1.5, "cup", "milk")]
++
++
++def test_mixed_volumes_do_not_absorb_weights():
++    items = shopping_list([recipe((3, "tsp", "salt"), (1, "tbsp", "salt"), (5, "g", "salt"))])
++    assert items == [Ingredient(5, "g", "salt"), Ingredient(2, "tbsp", "salt")]

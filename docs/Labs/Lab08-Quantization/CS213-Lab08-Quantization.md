@@ -28,6 +28,7 @@ By the end of this lab you will be able to:
 ## Before You Start
 
 - Read the lecture notes, [How Quantization Works](../../LectureNotes/CS213-Unit09-1-Quantization.md) and [Quantizing a Model with llama.cpp](../../LectureNotes/CS213-Unit09-2-QuantizingWithLlamaCpp.md).
+- Optional: look at the example for this unit, [Quantize by Hand](../../Examples/Unit09-QuantizeByHand/README.md). It shows what quantization does to the weights.
 - Use your fine-tuned model from [Lab 7](../Lab07-FineTuning/CS213-Lab07-FineTuning.md), or a small base model. <!-- TODO: decide -->
 - Use your account on the class's NVIDIA DGX Spark workstations, or a free Kaggle notebook. Plan for about 4 to 10 hours of compute time.
 

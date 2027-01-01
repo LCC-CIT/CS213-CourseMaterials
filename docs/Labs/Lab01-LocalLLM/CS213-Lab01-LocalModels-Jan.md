@@ -28,6 +28,8 @@ By the end of this lab you will be able to:
 
 Read the lecture notes, [Intro to Using Local Models](../../LectureNotes/CS213-Unit01-1-LocalModels.md). They explain the terms and ideas you will use in this lab.
 
+This unit also has an example, [Model Fit](../../Examples/Unit01-ModelFit/README.md). It predicts how fast a model can run and then measures it.
+
 This version of the lab uses [Jan](https://www.jan.ai). There is also an [LM Studio version](CS213-Lab01-LocalModels.md). Do the version your instructor assigns.
 
 You need:

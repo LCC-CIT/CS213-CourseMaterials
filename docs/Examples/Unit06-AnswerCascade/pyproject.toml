@@ -1,0 +1,23 @@
+[project]
+name = "answer-cascade"
+version = "0.1.0"
+description = "CS 213 Unit 6 example: try a small local model first, and move up only when it isn't sure"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = ["litellm>=1.90", "python-dotenv>=1.0"]
+
+[dependency-groups]
+dev = ["pytest>=8", "ruff>=0.6"]
+
+[tool.uv]
+package = false
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
+
+[tool.ruff]
+line-length = 100
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "I", "B"]

@@ -1,0 +1,4 @@
+# Where the model runs, and which one to use. Change these to match your computer.
+server = "http://127.0.0.1:1234/v1"
+model = "google/gemma-3-1b"
+timeout_seconds = 120

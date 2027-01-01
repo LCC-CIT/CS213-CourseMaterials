@@ -29,6 +29,7 @@ By the end of this lab you will be able to:
 ## Before You Start
 
 - Read the lecture notes, [Model Routers](../../LectureNotes/CS213-Unit06-1-ModelRouters.md) and [Building a Router](../../LectureNotes/CS213-Unit06-2-BuildingARouter.md).
+- Optional: look at the example for this unit, [Answer Cascade](../../Examples/Unit06-AnswerCascade/README.md). It moves up to a larger model when a small one isn't sure.
 - Get an API key for a cloud provider, and keep it in a `.env` file. <!-- TODO: which provider, and any free credits -->
 - Have LM Studio's server running with a small model.
 

@@ -1,0 +1,10 @@
+[
+  {"prompt": "What kinds of cameras can I borrow?", "tools": ["find_equipment"]},
+  {"prompt": "Do you have a tripod?", "tools": ["find_equipment"]},
+  {"prompt": "Is item CAM-1 free from 2027-02-03 to 2027-02-04?", "tools": ["check_availability"]},
+  {"prompt": "Is item PRO-1 free on 2027-02-10?", "tools": ["check_availability"]},
+  {"prompt": "Is the projector free from 2027-02-10 to 2027-02-12?", "tools": ["find_equipment", "check_availability"]},
+  {"prompt": "Are items CAM-1 and CAM-2 free on 2027-02-02?", "tools": ["check_availability", "check_availability"]},
+  {"prompt": "Check that TRI-1 is free on 2027-02-08, and if it is, reserve it for Sam for that day.", "tools": ["check_availability", "reserve"]},
+  {"prompt": "Thanks, that's all I needed!", "tools": []}
+]

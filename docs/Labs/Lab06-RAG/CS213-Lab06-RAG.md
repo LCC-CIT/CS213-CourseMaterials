@@ -29,6 +29,7 @@ By the end of this lab you will be able to:
 ## Before You Start
 
 - Read the lecture notes, [Retrieval-Augmented Generation](../../LectureNotes/CS213-Unit07-1-RAG.md) and [Building a RAG Pipeline](../../LectureNotes/CS213-Unit07-2-BuildingRAG.md).
+- Optional: look at the example for this unit, [Garden Handbook](../../Examples/Unit07-GardenHandbook/README.md). It compares three ways to search a small set of documents.
 - Download an embedding model in LM Studio. <!-- TODO: name a tested embedding model -->
 - Choose a set of documents. <!-- TODO: provide documents, such as the course materials, or let students choose -->
 

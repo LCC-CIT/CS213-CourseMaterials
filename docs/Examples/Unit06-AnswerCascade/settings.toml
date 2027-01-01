@@ -1,0 +1,29 @@
+# The cascade tries these models in order, from cheapest to most expensive.
+# Names use LiteLLM's format: provider/model. Prices are in dollars per million tokens.
+# Look up the current prices for the cloud model that you choose.
+
+samples = 3   # how many times to ask each local model
+agree = 3     # how many of the answers have to match
+
+[[steps]]
+name = "small"
+model = "openai/google/gemma-3-1b"
+server = "http://127.0.0.1:1234/v1"
+local = true
+input_price = 0.0
+output_price = 0.0
+
+[[steps]]
+name = "medium"
+model = "openai/google/gemma-4-e4b"
+server = "http://127.0.0.1:1234/v1"
+local = true
+input_price = 0.0
+output_price = 0.0
+
+[[steps]]
+name = "cloud"
+model = "openrouter/your-provider/your-model"
+local = false
+input_price = 1.0
+output_price = 5.0

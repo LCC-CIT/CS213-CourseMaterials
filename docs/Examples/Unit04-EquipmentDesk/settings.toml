@@ -1,0 +1,9 @@
+# Change these to match your computer.
+server = "http://127.0.0.1:1234/v1"
+model = "google/gemma-4-e4b"
+max_steps = 6
+
+# MCP servers to connect to. Start the "desk" server yourself; see README.md.
+[mcp_servers]
+desk = "http://127.0.0.1:8000/mcp"
+calendar = "calendar_server.py"

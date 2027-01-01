@@ -1,0 +1,12 @@
+[
+  {"question": "A pack of pens costs $4. How much do 3 packs cost?", "answer": 12},
+  {"question": "A shelf holds 24 books. How many books do 5 shelves hold?", "answer": 120},
+  {"question": "A $50 jacket is 20% off. What's the sale price in dollars?", "answer": 40},
+  {"question": "Tickets are $8 for adults and $5 for children. What do 2 adults and 3 children pay?", "answer": 31},
+  {"question": "A store had 60 mugs. It sold a quarter of them, then got 12 more. How many does it have now?", "answer": 57},
+  {"question": "A printer makes 18 pages a minute. How many minutes does it take to print 270 pages?", "answer": 15},
+  {"question": "An order has 7 notebooks at $3.50 each and $6 shipping. Orders over $30 get $5 off. What's the total?", "answer": 25.5},
+  {"question": "A cafe uses 2.5 kg of beans a day and is open 6 days a week. Beans come in 5 kg bags. How many bags does it need for 4 weeks?", "answer": 12},
+  {"question": "Ana and Ben split a bill of $84. Ana pays twice as much as Ben. How many dollars does Ana pay?", "answer": 56},
+  {"question": "A price went up 10% and then down 10%. It started at $200. What is it now?", "answer": 198}
+]

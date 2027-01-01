@@ -1,0 +1,17 @@
+[
+  {
+    "title": "Pancakes",
+    "servings": 4,
+    "ingredients": [[1.5, "cup", "flour"], [1, "tbsp", "sugar"], [1, "", "egg"], [1.25, "cup", "milk"], [3, "tbsp", "butter"]]
+  },
+  {
+    "title": "Biscuits",
+    "servings": 8,
+    "ingredients": [[2, "cup", "flour"], [1, "tsp", "sugar"], [0.75, "cup", "milk"], [6, "tbsp", "butter"]]
+  },
+  {
+    "title": "Omelet",
+    "servings": 1,
+    "ingredients": [[3, "", "egg"], [1, "tbsp", "milk"], [2, "tsp", "butter"]]
+  }
+]

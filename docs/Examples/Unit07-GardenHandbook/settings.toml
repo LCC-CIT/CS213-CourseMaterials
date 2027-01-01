@@ -1,0 +1,12 @@
+# Change these to match your computer.
+server = "http://127.0.0.1:1234/v1"
+chat_model = "google/gemma-4-e4b"
+embedding_model = "text-embedding-nomic-embed-text-v1.5"
+
+# Some embedding models work better with a few words in front of the text. Read your
+# model's page to find out which words. These are for nomic-embed-text.
+document_prefix = "search_document: "
+query_prefix = "search_query: "
+
+max_words = 120   # the longest chunk, in words
+results = 3       # how many chunks to put in the prompt

@@ -29,6 +29,7 @@ By the end of this lab you will be able to:
 ## Before You Start
 
 - Read the lecture notes, [Model Distillation](../../LectureNotes/CS213-Unit10-3-Distillation.md).
+- Optional: look at the example for this unit, [Needs Reply](../../Examples/Unit10-NeedsReply/README.md). It distills a local LLM into a tiny decision model.
 - Finish [Lab 7](../Lab07-FineTuning/CS213-Lab07-FineTuning.md). This lab reuses its fine-tuning workflow.
 - Use the class's NVIDIA DGX Spark workstations. The teacher model needs the job queue. A free Kaggle notebook can work with a smaller teacher.
 - Choose an open teacher model whose license allows training other models on its output. <!-- TODO: name a tested teacher and student -->

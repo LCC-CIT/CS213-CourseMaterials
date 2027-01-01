@@ -1,0 +1,3 @@
+# Change these to match your computer. A model of 4B parameters or more gives better reviews.
+server = "http://127.0.0.1:1234/v1"
+model = "google/gemma-4-e4b"
