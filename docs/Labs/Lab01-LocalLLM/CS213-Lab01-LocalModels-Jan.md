@@ -28,7 +28,7 @@ By the end of this lab you will be able to:
 
 Read the lecture notes, [Intro to Using Local Models](../../LectureNotes/CS213-Unit01-1-LocalModels.md). They explain the terms and ideas you will use in this lab.
 
-This version of the lab uses [Jan](https://www.jan.ai). There is also an [LM Studio version](CS213-Unit01-1-LocalModels-LMStudio.md). Do the version your instructor assigns.
+This version of the lab uses [Jan](https://www.jan.ai). There is also an [LM Studio version](CS213-Lab01-LocalModels.md). Do the version your instructor assigns.
 
 You need:
 
