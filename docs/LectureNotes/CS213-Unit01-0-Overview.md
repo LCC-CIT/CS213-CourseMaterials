@@ -60,6 +60,8 @@ This week's work supports these [course learning outcomes](../CS213_Syllabus.md#
    Be aware of LCC's <u>no-show/drop</u> policy. You must complete at least one activity, such as Quiz 1, during the first week or you will be dropped from the class!
 - **Last day for a refund**
    Next Monday, Jan. 11, is the last day to get a refund if you drop a class.
+- **Lab partner teams are set**
+   Your team is listed on the *People* page in Canvas, under *Teams*. Most teams are carried over from CS 212. Say hello to your lab partners in your team's Discord channel.
 - **Start the Lab 1 downloads early**
    You'll download 6 to 8 GB of models for Lab 1, and you need about 15 GB of free disk space. The downloads can take an hour or more on a slow connection, so you may want to do them on campus.
 
@@ -82,7 +84,7 @@ Do you have any questions or comments about:
   - Start [Lab 1](../Labs/Lab01-LocalLLM/CS213-Lab01-LocalModels.md). This lab has a peer review instead of a code review. The production version is due next Thursday, 1/14.
 - Thursday 1/7
   - Class: Types of models and choosing a model.
-  - We'll choose lab partner teams.
+  - Meet with your lab partner team.
 - Saturday 1/9
   - Lab 1 beta version&mdash;share it with your lab partner on Discord.
 - Sunday 1/10
