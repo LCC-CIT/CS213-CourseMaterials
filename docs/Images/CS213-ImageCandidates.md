@@ -25,7 +25,7 @@ The CC BY and CC BY-SA images need a credit with the author, the license and a l
 | 6 | Model routers | Railroad_switch_details_a.jpg | Xunil | Public domain | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Railroad_switch_details_a.jpg) |
 | 7 | RAG | Card_catalog_drawer.jpg | Dr. Marcus Gossler | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/) | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Schlagwortkatalog.jpg) |
 | 8 | Fine-tuning | Hand_on_mixing_board.jpg | hanmaili | [CC0](https://creativecommons.org/publicdomain/zero/1.0/) | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Fader_tweaked_on_Mackie_D8B_Digital_Mixer_%282011-07-04_by_hanmaili%29_pixabay_-_225498.jpg) |
-| 9 | Quantization | Posterization_example.jpg | Diliff (assumed by Wikimedia Commons) | [CC BY 2.5](https://creativecommons.org/licenses/by/2.5/) | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Posterization_example.jpg) |
+| 9 | Quantization | 4-bit-linear-PCM.svg | Aquegg | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/) | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:4-bit-linear-PCM.svg) |
 | 10 | Current topics and decision models | Toutes_directions.JPG | Dyon Joël | Public domain | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Toutes_directions.JPG) |
 | 11 | Presentations and final | Evelin_presenting_at_Wikimedia_presentation.jpg | Beatrice Murch | [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/) | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Evelin_presenting_at_Wikimedia_presentation.jpg) |
 
@@ -43,6 +43,7 @@ These images were used in the weekly overviews before Dec. 31, 2026. They're sti
 | 7 | RAG | Library_books_-_Shelving_stacks_(3554627444).jpg | CCAC North Library | [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/) | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Library_books_-_Shelving_stacks_%283554627444%29.jpg) |
 | 8 | Fine-tuning | TuningFork659Hz.jpg | Flapdragon | Public domain | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:TuningFork659Hz.jpg) |
 | 9 | Quantization | 3-bit_resolution_analog_comparison.png | Hyacinth | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/) | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:3-bit_resolution_analog_comparison.png) |
+| 9 | Quantization | Posterization_example.jpg | Diliff (assumed by Wikimedia Commons) | [CC BY 2.5](https://creativecommons.org/licenses/by/2.5/) | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Posterization_example.jpg) |
 
 ## Additional Candidate Overview Images
 
@@ -60,11 +61,10 @@ These candidate images were downloaded into `docs/Images/` for consideration as 
 | 8 | Fine-tuning | ADT_Mixing_Console.jpg | Primary | Prof. Pod | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:ADT_Mixing_Console.jpg) |
 | 8 | Fine-tuning | Board_Perspective_4038854881.jpg | Alternative | Atomic Taco from Seattle, WA, USA | [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0/) | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Board_Perspective_(4038854881).jpg) |
 | 8 | Fine-tuning | Colored_neural_network.svg | Alternative | Glosser.ca | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/) | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Colored_neural_network.svg) |
-| 9 | Quantization | 4-bit-linear-PCM.svg | Primary | Aquegg | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/) | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:4-bit-linear-PCM.svg) |
 | 11 | Presentations and final | Nicky_Case_GDC_2019_02.jpg | Primary | Official GDC | [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/) | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Nicky_Case_-_Game_Developers_Conference_2019_-_02.jpg) |
 | 11 | Presentations and final | Showcase_Wiki_Women_Hackathon_2024_11.jpg | Alternative | Kasyap | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Showcase_at_Wiki_Women_Hackathon_2024_at_IIIT_Hyderabad_(19)_11.jpg) |
 
-*Note: Two other recommended candidates (`Nvidia_DGX_Spark_oblique_view_dllu.jpg` for Week 1 and `Model_Context_Protocol_Component_diagram.svg` for Week 4) were already in `docs/Images/` and listed in the Weekly Overview Images table above. For Week 10, the two Google DeepMind Visualising AI images listed under Course Image Candidates below are already in this folder (`photo-1664448021787-7893ce42f81a.avif` by Tim West and `photo-1655635643568-f30d5abc618a.avif` by Rose Pilkington).*
+*Note: The Week 9 candidate, `4-bit-linear-PCM.svg`, is now the Week 9 overview image and is listed in the Weekly Overview Images table. Two other recommended candidates (`Nvidia_DGX_Spark_oblique_view_dllu.jpg` for Week 1 and `Model_Context_Protocol_Component_diagram.svg` for Week 4) were already in `docs/Images/` and listed in the Weekly Overview Images table above. For Week 10, the two Google DeepMind Visualising AI images listed under Course Image Candidates below are already in this folder (`photo-1664448021787-7893ce42f81a.avif` by Tim West and `photo-1655635643568-f30d5abc618a.avif` by Rose Pilkington).*
 
 ## Course Image Candidates
 
