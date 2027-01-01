@@ -55,7 +55,15 @@ author: Brian Bird
 - Using a local model with a coding agent
   - Claude Code can use LM Studio's server, which accepts Anthropic's API format
   - It needs a long context (25,000 tokens or more), a model that is good with tools, and a fast computer
-  - On most student laptops it's too slow; a shared model on a workstation may work
+  - On most student laptops it's too slow
+- Using a small cloud model instead of a local one
+  - A small open-weight model on OpenRouter, such as Gemma 4 26B A4B, is a good substitute: it's the same kind of model you could run locally on a more powerful computer
+  - Claude Code connects to OpenRouter the same way it connects to LM Studio: you change the address, the key, and the model name
+  - A similar service will work if it accepts Anthropic's API format. Other agents, such as Codex CLI, have their own settings for this
+  - The agent resends the conversation with every step, so one task can use hundreds of thousands of tokens. Small models cost only cents per million tokens; free models have a daily request limit
+  - What you give up: your code and prompts go to OpenRouter and the company running the model, so don't use it with private code
+  - Small models make more mistakes with tools than the large models coding agents are designed for. Give them smaller tasks and check their work
+  - Setup steps are in [Lab 2](../Labs/Lab02-AgenticCoding/CS213-Lab02-AgenticCoding.md#using-claude-code-with-a-small-model-on-openrouter)
 
 ## Social and Ethical Issues
 
@@ -65,6 +73,8 @@ author: Brian Bird
 
 ## References
 
+- [Use Claude Code with LM Studio](https://lmstudio.ai/docs/integrations/claude-code)&mdash;LM Studio documentation
+- [Claude Code](https://openrouter.ai/docs/cookbook/coding-agents/claude-code-integration)&mdash;OpenRouter documentation
 - <a href="https://code.claude.com/docs/en/sub-agents" target="_blank">Create custom subagents</a>&mdash;Claude Code documentation
 - <a href="https://github.com/google-gemini/gemini-cli" target="_blank">Gemini CLI</a>&mdash;GitHub repository
 - <a href="https://github.com/openai/codex" target="_blank">Codex CLI</a>&mdash;GitHub repository

@@ -59,8 +59,10 @@ This week's work supports these [course learning outcomes](../CS213_Syllabus.md#
 
 ## Announcements
 
+- **Term project presentations: Tuesday, Mar. 16**
+   See Canvas for the presentation guidelines. <!-- TODO: add the order of presentations and how they're graded -->
 - **Final quiz: Tuesday, Mar. 16** (hybrid section)
-   The quiz is closed book, but you may bring one 8&frac12; &times; 11 sheet of notes. Online students, see Canvas for dates and locations.
+   The quiz covers weeks 1&ndash;10. <!-- TODO: confirm --> It's closed book, but you may bring one 8&frac12; &times; 11 sheet of notes. Online students, see Canvas for dates and locations, and [Instructional Testing Services](https://www.lanecc.edu/get-support/academic-support/instructional-testing-services) for information about the testing center.
 - **Late work**
    No late assignments will be accepted after Tuesday, Mar. 16.
 
@@ -70,6 +72,7 @@ Do you have any questions or comments about:
 
 - Term project presentations?
 - Anything you'd like reviewed before the final?
+- What we covered this term, and where to go next?
 
 ## Things to Do This Week
 

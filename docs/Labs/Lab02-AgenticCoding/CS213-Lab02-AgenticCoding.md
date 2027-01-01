@@ -33,7 +33,55 @@ By the end of this lab you will be able to:
 - Review <a href="https://lcc-cit.github.io/CS212-CourseMaterials/LectureNotes/CS212-Unit07-2-AI-AssistedCoding.html" target="_blank">AI-Assisted Coding</a> from CS 212. In CS 212 Lab 6 you built a new app with an AI assistant. In this lab the code already exists.
 - Have `uv`, `git`, and a GitHub account.
 - Choose a coding agent that runs in the terminal or as an agent in your editor. <!-- TODO: list the agents students can use, and whether they need a paid plan -->
-- A local model on a typical student laptop is probably too slow and not reliable enough with tools for a coding agent. Use a cloud model, or a shared model on the class's DGX Spark workstations if one is available. <!-- TODO: decide -->
+- A local model on a typical student laptop is probably too slow for a coding agent. Instead, use a small model on <a href="https://openrouter.ai/" target="_blank">OpenRouter</a> or a similar LLM API service. See the next section. If you already have a plan for a coding agent, you can use that.
+
+### Using Claude Code with a Small Model on OpenRouter
+
+These steps use Gemma 4 26B A4B, a larger member of the model family you used in Lab 1. <!-- TODO: test this model on the Study Planner issues -->
+
+1. Install <a href="https://code.claude.com/docs/en/overview" target="_blank">Claude Code</a>, if you don't have it.
+
+2. Sign in to OpenRouter and create an API key for this lab. Give the key a low credit limit, such as $2, so that a mistake can't cost much.
+
+3. Open a terminal in your project folder and enter these commands, with your own key. They only affect this terminal window, so you'll need to enter them again if you open a new one.
+
+   On macOS or Linux:
+
+   ```bash
+   export ANTHROPIC_BASE_URL="https://openrouter.ai/api"
+   export ANTHROPIC_AUTH_TOKEN="your-openrouter-key"
+   export ANTHROPIC_API_KEY=""
+   export ANTHROPIC_DEFAULT_HAIKU_MODEL="google/gemma-4-26b-a4b-it"
+   export CLAUDE_CODE_SUBAGENT_MODEL="google/gemma-4-26b-a4b-it"
+   claude --model google/gemma-4-26b-a4b-it
+   ```
+
+   On Windows, in PowerShell:
+
+   ```powershell
+   $env:ANTHROPIC_BASE_URL = "https://openrouter.ai/api"
+   $env:ANTHROPIC_AUTH_TOKEN = "your-openrouter-key"
+   $env:ANTHROPIC_API_KEY = ""
+   $env:ANTHROPIC_DEFAULT_HAIKU_MODEL = "google/gemma-4-26b-a4b-it"
+   $env:CLAUDE_CODE_SUBAGENT_MODEL = "google/gemma-4-26b-a4b-it"
+   claude --model google/gemma-4-26b-a4b-it
+   ```
+
+   - The address ends in `/api`, not `/api/v1`.
+   - The Haiku and subagent settings keep Claude Code from using a more expensive model for small jobs and subagents.
+
+4. In Claude Code, enter `/status`. The base URL should be `https://openrouter.ai/api`. If it shows a Claude account instead, enter `/logout`, quit, and start Claude Code again.
+
+5. Ask a question about the code, then check the <a href="https://openrouter.ai/activity" target="_blank">Activity page</a> on OpenRouter to see which model was used and what it cost.
+
+Things to know:
+
+- <u>Never put your API key in a file in your repository.</u>
+- Your prompts and the code the agent reads are sent to OpenRouter and the company that runs the model. That's fine for this lab, but don't do it with private code.
+- This model cost about 5 cents per million input tokens and 22 cents per million output tokens when this was written. Check the current price on OpenRouter.
+- There is also a free version, `google/gemma-4-26b-a4b-it:free`. Free models are limited to 50 requests a day unless you have bought at least $10 in credits. An agent makes a request for every step, so you can use up 50 quickly.
+- Claude Code is designed for Anthropic's models, and OpenRouter doesn't guarantee that it will work with others. Keep each task small, and if the model has trouble with tools, try another one that supports tool use, such as `qwen/qwen3-coder-30b-a3b-instruct`.
+- To use a different service, look for one that accepts Anthropic's API format, or use a coding agent that works with that service.
 
 ## Part 1: Set Up the Project and the Agent
 
@@ -66,7 +114,7 @@ By the end of this lab you will be able to:
 
 Put your report in the project's `README.md` file. Outline of the headings:
 
-1. **My Agent and Setup**: which agent and model you used, your permission settings, and your custom command or hook
+1. **My Agent and Setup**: which agent, model, and service you used, your permission settings, and your custom command or hook
 1. **Understanding the Code**: what the agent got right and wrong when it explained the code
 1. **The Pull Request**: the issue, the plan, and how many tries it took to pass the checks
 1. **The Review**: which findings you accepted or rejected, and why
@@ -104,7 +152,9 @@ Submit a link to your GitHub repository, or a zip file of your project folder wi
 | The agent changes files outside the issue | Make the task smaller, and add a rule to `AGENTS.md`. |
 | The agent changes the tests so they pass | Undo the change with git, and tell the agent not to edit the characterization tests. |
 | The workflow fails on GitHub but the tests pass on your computer | Check the Python version and the install step in the workflow file. |
-| You ran out of free usage | <!-- TODO --> |
+| You ran out of free usage | Wait until the next day, or switch to the paid version of a small model on OpenRouter. |
+| OpenRouter gives a 404 error | Check that `ANTHROPIC_BASE_URL` is `https://openrouter.ai/api`, without `/v1`. |
+| The model describes a change but doesn't make it, or its tool calls fail | Ask for one small step at a time. If it keeps happening, try another model that supports tool use. |
 
 ## Reference
 
@@ -112,6 +162,7 @@ Submit a link to your GitHub repository, or a zip file of your project folder wi
 - <a href="https://git-scm.com/docs/git-worktree" target="_blank">git worktree</a>&mdash;Git documentation
 - <a href="https://agents.md/" target="_blank">AGENTS.md</a>
 - <a href="https://lmstudio.ai/docs/integrations/claude-code" target="_blank">Using Claude Code with LM Studio</a>&mdash;LM Studio
+- <a href="https://openrouter.ai/docs/cookbook/coding-agents/claude-code-integration" target="_blank">Claude Code</a>&mdash;OpenRouter
 
 
 *Parts of this document were drafted using Claude.*
