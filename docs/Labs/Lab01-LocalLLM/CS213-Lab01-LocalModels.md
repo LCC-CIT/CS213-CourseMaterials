@@ -246,7 +246,7 @@ Put your report in the project's `README.md` file. Write it in your own words. O
 
 This lab doesn't involve much code writing, so you will do a *peer review* instead of a code review. You and a lab partner will check each other's screenshots and reports. You don't need to evaluate the code.
 
-1. Beta version: By Saturday, 1/9, share the beta version of your lab work in your team's Discord channel. Include the files listed in [Submitting Your Lab Work on Canvas](#submitting-your-lab-work-on-canvas). It doesn't need to be complete, but check your screenshots for anything private, such as the titles of your other chats, before you share them.
+1. Beta version: By Saturday, 1/9, finish the whole lab, and then share your work in your team's Discord channel. Everyone does the same lab, so <u>don't share your work until it's complete</u>. It can still have mistakes. Include the files listed in [Submitting Your Lab Work on Canvas](#submitting-your-lab-work-on-canvas). Check your screenshots for anything private, such as the titles of your other chats, before you share them.
 2. Peer review: Download the [Lab 1 Peer Review Form](CS213_PeerReviewForm-Lab01.docx) and fill out the "Beta" column for your lab partner's work. By Tuesday, 1/12, share the form in your team's Discord channel and submit it to [Lab 1&mdash;Peer Review](https://canvas.lanecc.edu/courses/5632/assignments/187720) on Canvas.
 3. Production version: Use the review you received to improve your work, and fill out the "Prod." column of that form. By Thursday, 1/14, submit your lab work and the form to [Lab 1&mdash;Production Version](https://canvas.lanecc.edu/courses/5632/assignments/187114) on Canvas.
 

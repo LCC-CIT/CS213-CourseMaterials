@@ -79,7 +79,7 @@ Do you have any questions or comments about:
   - Term project proposal.
   - Class: Building a router.
 - Saturday 2/13
-  - Lab 5 beta version&mdash;share it with your lab partner on Discord.
+  - Lab 5 beta version&mdash;when it's complete (bugs are OK), share a link to its GitHub repository with your lab partner on Discord.
 - Sunday 2/14
   - Quiz 5 over this week's reading.
   - Start next week's reading.

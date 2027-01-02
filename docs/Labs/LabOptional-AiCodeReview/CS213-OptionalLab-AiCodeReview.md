@@ -158,7 +158,7 @@ Put your report in the reviewer project's `README.md` file. Use these headings:
 
 This lab is optional. Submit it by Sunday, Feb. 7. <!-- TODO: confirm the due date --> There's no code review for this lab.
 
-Submit a link to your GitHub repository, or a zip file of your project folder without the `.venv` folder. Include:
+Submit a link to your GitHub repository, not a zip file. If the repository is private, add your instructor as a collaborator. Don't put the `.venv` folder in the repository. Include:
 
 - `review.py`, `pyproject.toml`, and `uv.lock`
 - A copy of your `REVIEW.md`

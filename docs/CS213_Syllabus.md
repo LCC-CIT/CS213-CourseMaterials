@@ -182,7 +182,7 @@ View [academic calendars](https://www.lanecc.edu/calendars/academic-calendar) on
   - Submit the **lab production version** from last week.
 
 - Saturday
-  - Share the **beta version** of this week's lab on Discord.
+  - Share the **beta version** of this week's lab on Discord. It should be complete, but it can still have bugs.
 - Sunday
   - Take the reading **quiz** over this week's assigned reading.
   - Start the assigned **reading** for next week.

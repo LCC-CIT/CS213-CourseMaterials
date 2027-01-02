@@ -67,7 +67,7 @@ Put your report in the project's `README.md` file. Outline of the headings:
 
 This lab is optional. <!-- TODO: decide whether it's extra credit, and how many points --> Submit it by Tuesday, 3/16, the last day for late work. There is no code review for this lab.
 
-Submit a link to your GitHub repository, or a zip file of your project folder without the `.venv` folder. Files to include:
+Submit a link to your GitHub repository, not a zip file. If the repository is private, add your instructor as a collaborator. Don't put the `.venv` folder in the repository. Files to include:
 
 - Your prompts, the filtered dataset, and your scripts
 - Your comparison results

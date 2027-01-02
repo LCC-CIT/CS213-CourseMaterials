@@ -78,7 +78,7 @@ Things to know:
 
 - <u>Never put your API key in a file in your repository.</u>
 - Your prompts and the code the agent reads are sent to OpenRouter and the company that runs the model. That's fine for this lab, but don't do it with private code.
-- This model cost about 5 cents per million input tokens and 22 cents per million output tokens when this was written. Check the current price on OpenRouter.
+- This model cost about 2 cents per million input tokens and 9 cents per million output tokens when this was written. Check the current price on OpenRouter.
 - There is also a free version, `google/gemma-4-26b-a4b-it:free`. Free models are limited to 50 requests a day unless you have bought at least $10 in credits. An agent makes a request for every step, so you can use up 50 quickly.
 - Claude Code is designed for Anthropic's models, and OpenRouter doesn't guarantee that it will work with others. Keep each task small, and if the model has trouble with tools, try another one that supports tool use, such as `qwen/qwen3-coder-30b-a3b-instruct`.
 - To use a different service, look for one that accepts Anthropic's API format, or use a coding agent that works with that service.
@@ -124,15 +124,16 @@ Put your report in the project's `README.md` file. Outline of the headings:
 
 This lab follows the weekly cycle in the syllabus:
 
-- **Beta version:** share it with your lab partner on Discord by Saturday, 1/16.
-- **Code review:** review your lab partner's beta version and submit the review by Tuesday, 1/19. See the <a href="https://lcc-cit.github.io/CS212-CourseMaterials/Labs/CodeReviewProcedure.html" target="_blank">code review procedure</a>.
-- **Production version:** submit it by Thursday, 1/21.
+- **Beta version:** by Saturday, 1/16, finish the whole lab, and then share a link to your GitHub repository in your team's Discord channel. Everyone does the same lab, so <u>don't share your work until it's complete</u>. It can still have bugs.
+- **Code review:** fill out the "Beta" column of the <a href="https://lcc-cit.github.io/CS212-CourseMaterials/Labs/CS212_CodeReviewForm-Generic.docx" target="_blank">code review form</a> for your lab partner's work. By Tuesday, 1/19, share it in your team's Discord channel and submit it to [Lab 2&mdash;Code Review](https://canvas.lanecc.edu/courses/5632/assignments/187115) on Canvas. See [Getting and Giving a Peer/Code Review](../../CS213_GettingStartedGuide.md#getting-and-giving-a-peercode-review) in the Getting Started Guide.
+- **Production version:** fill out the "Prod." column of the review you received, and put the form in your repository. By Thursday, 1/21, submit a link to the repository to [Lab 2&mdash;Production Version](https://canvas.lanecc.edu/courses/5632/assignments/187116) on Canvas.
 
-Submit a link to your GitHub repository, or a zip file of your project folder without the `.venv` folder. Files to include:
+Submit a link to your GitHub repository, not a zip file. If the repository is private, add your instructor and lab partner as collaborators. Don't put the `.venv` folder in the repository. What to include:
 
-- A link to your fork, with the merged pull request and its checks
+- Your code, with the merged pull request and its checks
 - `AGENTS.md`, your workflow file, and your custom command or hook
 - `README.md` with your report
+- The code review form you received from your lab partner
 
 ## Grading Criteria
 

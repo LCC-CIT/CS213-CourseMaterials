@@ -144,21 +144,23 @@ Labs are hands-on assignments. The [course schedule](CS213_Syllabus.md#course-sc
 
 #### Lab Partners
 
-Each of you will be assigned to a team with one or two lab partners on Canvas. When a lab has different versions (A, B, and C), each lab partner will do a different version. This allows each student to look at the other’s work and give them help and feedback without seeing a solution to their own assignment.
+Each of you will be assigned to a team with one or two lab partners on Canvas. Everyone does the same lab assignment, so you and your lab partners will be reviewing solutions to a lab you've done too. That's why you should <u>share your lab work only after it's complete</u>. It can still have bugs. Finding them is what the review is for. You can help each other before then, but don't share your solution.
 
 #### Getting and Giving a Peer/Code Review
 
-Some labs will have a code review and others will have a peer review. Both work the same way code reviews did in CS 212. The syllabus lists the [due dates](CS213_Syllabus.md#weekly-learning-activities) for each step. For each lab that has a review:
+Some labs will have a code review and others will have a peer review. Both work much like code reviews did in CS 212, but everyone does the same version of the lab, and a beta version has to be complete before you share it. The syllabus lists the [due dates](CS213_Syllabus.md#weekly-learning-activities) for each step. For each lab that has a review:
 
-1. Beta version: Share the beta (draft) version of your lab work in your team's Discord channel.
+1. Beta version: Finish the whole lab, and then share it in your team's Discord channel. It should be complete, but it doesn't have to be free of bugs.
 2. Peer/code review: Check your lab partner's work and complete the "Beta" column of the review form. Share the review in your team's Discord channel and submit it on Canvas.
-3. Production version: Revise your own work, and fill out the "Production" column of the review you received. Submit the production version of your lab work and the completed form on Canvas.
+3. Production version: Revise your own work, and fill out the "Prod." column of the review you received. Submit the production version of your lab work and the completed form on Canvas.
+
+If the lab is a coding assignment, share and submit it as a link to a GitHub repository, not as a zip file. Put the completed review form in the repository. If the repository is private, add your lab partner and instructor as collaborators. Never put an API key or a `.env` file in a repository.
 
 #### What to Do If Something Goes Wrong
 
 - Q: What if my lab partner didn’t post a beta version for me to review?
 
-  A: Communicate with them and find out when they will have a beta version ready. Remind them that a beta version doesn’t need to be fully complete. Review their work for them when they send it. As long as you review your partner’s work before the due date for the final version, your review won’t be counted late.
+  A: Communicate with them and find out when they will have a beta version ready. Remind them that a beta version has to be complete, but it can still have bugs. Review their work for them when they send it. As long as you review your partner’s work before the due date for the final version, your review won’t be counted late.
 
 - Q: What if I have already communicated with my lab partner and they haven’t responded or they have said they won’t be posting a beta version anytime soon?
 
@@ -172,11 +174,11 @@ Some labs will have a code review and others will have a peer review. Both work 
 
 - Q: Can I do a peer/code review for someone else in addition to my lab partner?
 
-  A: Sure, it is good experience for you and helpful for the other person. If the lab has different versions, they need to have done a different version than the one you did.
+  A: Sure, it is good experience for you and helpful for the other person. Both of you should finish the lab before you share your work.
 
 - Q: Can I get more than one peer/code review for a particular lab?
 
-  A: Sure, it’s fine for someone else, in addition to your lab partner, to review your work. If the lab has different versions, they need to have done a different version than the one you did.
+  A: Sure, it’s fine for someone else, in addition to your lab partner, to review your work. Both of you should finish the lab before you share your work.
 
 ## Online Course Communication
 

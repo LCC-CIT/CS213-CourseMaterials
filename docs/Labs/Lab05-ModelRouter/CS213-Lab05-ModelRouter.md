@@ -67,11 +67,11 @@ Put your report in the project's `README.md` file. Outline of the headings:
 
 This lab follows the weekly cycle in the syllabus:
 
-- **Beta version:** share it with your lab partner on Discord by Saturday, 2/13.
-- **Code review:** review your lab partner's beta version and submit the review by Tuesday, 2/16. See the <a href="https://lcc-cit.github.io/CS212-CourseMaterials/Labs/CodeReviewProcedure.html" target="_blank">code review procedure</a>.
-- **Production version:** submit it by Thursday, 2/18.
+- **Beta version:** by Saturday, 2/13, finish the whole lab, and then share a link to your GitHub repository in your team's Discord channel. Everyone does the same lab, so <u>don't share your work until it's complete</u>. It can still have bugs.
+- **Code review:** review your lab partner's beta version and submit the review by Tuesday, 2/16. See [Getting and Giving a Peer/Code Review](../../CS213_GettingStartedGuide.md#getting-and-giving-a-peercode-review) in the Getting Started Guide.
+- **Production version:** fill out the "Prod." column of the review you received, and put the form in your repository. Submit a link to the repository by Thursday, 2/18.
 
-Submit a link to your GitHub repository, or a zip file of your project folder without the `.venv` folder. Files to include:
+Submit a link to your GitHub repository, not a zip file. If the repository is private, add your instructor and lab partner as collaborators. Don't put the `.venv` folder in the repository. Files to include:
 
 - Your router code
 - Your test prompts and log file

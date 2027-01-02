@@ -78,7 +78,7 @@ Do you have any questions or comments about:
   - Lab 5 production version.
   - Class: Building a RAG pipeline.
 - Saturday 2/20
-  - Lab 6 beta version&mdash;share it with your lab partner on Discord.
+  - Lab 6 beta version&mdash;when it's complete (bugs are OK), share a link to its GitHub repository with your lab partner on Discord.
 - Sunday 2/21
   - Quiz 6 over this week's reading.
   - Start next week's reading.

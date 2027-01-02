@@ -79,7 +79,7 @@ Do you have any questions or comments about:
   - Class: Managing a coding agent.
   - The production version of Lab 1 is due.
 - Saturday 1/16
-  - Lab 2 beta version&mdash;share it with your lab partner on Discord.
+  - Lab 2 beta version&mdash;when it's complete (bugs are OK), share a link to its GitHub repository with your lab partner on Discord.
 - Sunday 1/17
   - Quiz 2 over this week's reading.
   - Start next week's reading.

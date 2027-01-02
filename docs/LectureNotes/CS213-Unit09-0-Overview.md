@@ -77,7 +77,7 @@ Do you have any questions or comments about:
   - Lab 7 production version.
   - Class: Quantizing a model with llama.cpp.
 - Saturday 3/6
-  - Lab 8 beta version&mdash;share it with your lab partner on Discord.
+  - Lab 8 beta version&mdash;when it's complete (bugs are OK), share a link to its GitHub repository with your lab partner on Discord.
   - Term project beta version&mdash;share it with your lab partner.
 - Sunday 3/7
   - Quiz 8 over this week's reading.

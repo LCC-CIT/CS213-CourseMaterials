@@ -86,7 +86,7 @@ Do you have any questions or comments about:
   - Class: Types of models and choosing a model.
   - Meet with your lab partner team.
 - Saturday 1/9
-  - Lab 1 beta version&mdash;share it with your lab partner on Discord.
+  - Lab 1 beta version&mdash;when it's complete (bugs are OK), share it with your lab partner on Discord.
 - Sunday 1/10
   - Quiz 1 over this week's reading.
   - Start next week's reading.

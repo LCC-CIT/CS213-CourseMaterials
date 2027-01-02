@@ -3,3 +3,5 @@ __pycache__/
 .pytest_cache/
 .ruff_cache/
 *.json
+# Share the coding agent's settings
+!.claude/settings.json

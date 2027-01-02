@@ -79,7 +79,7 @@ Do you have any questions or comments about:
   - Lab 2 production version.
   - Class: Running a model inside your app.
 - Saturday 1/23
-  - Lab 3 beta version&mdash;share it with your lab partner on Discord.
+  - Lab 3 beta version&mdash;when it's complete (bugs are OK), share a link to its GitHub repository with your lab partner on Discord.
 - Sunday 1/24
   - Quiz 3 over this week's reading.
   - Start next week's reading.

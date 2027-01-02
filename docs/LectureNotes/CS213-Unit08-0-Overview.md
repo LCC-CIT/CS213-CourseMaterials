@@ -78,7 +78,7 @@ Do you have any questions or comments about:
   - Lab 6 production version.
   - Class: The fine-tuning workflow.
 - Saturday 2/27
-  - Lab 7 beta version&mdash;share it with your lab partner on Discord.
+  - Lab 7 beta version&mdash;when it's complete (bugs are OK), share a link to its GitHub repository with your lab partner on Discord.
 - Sunday 2/28
   - Quiz 7 over this week's reading.
   - Start next week's reading.

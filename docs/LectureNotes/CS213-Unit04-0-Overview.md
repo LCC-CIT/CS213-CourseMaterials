@@ -79,7 +79,7 @@ Do you have any questions or comments about:
   - Lab 3 production version.
   - Class: MCP and local models.
 - Saturday 1/30
-  - Lab 4 beta version&mdash;share it with your lab partner on Discord.
+  - Lab 4 beta version&mdash;when it's complete (bugs are OK), share a link to its GitHub repository with your lab partner on Discord.
 - Sunday 1/31
   - Quiz 4 over this week's reading.
   - Start reviewing for the midterm.
