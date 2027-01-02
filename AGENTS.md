@@ -25,7 +25,7 @@ Course materials for CS 213, AI Programming 2, at Lane Community College. The si
 - Keep Markdown compatible with GFM input, as configured in `docs/_config.yml`.
 - Preserve existing front matter. A page with front matter is rendered through the layout; a page without it is not.
 - Don't commit generated output such as `_site/` or `.html` copies of `.md` pages.
-- Don't change `docs/_config.yml` `title`/`description` without asking. They currently refer to CS 212 while the syllabus is for CS 213.
+- Don't change `docs/_config.yml` `title`/`description` without asking.
 
 ## Checks
 
