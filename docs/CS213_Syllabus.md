@@ -11,7 +11,7 @@ title: CS 213 Syllabus
 | **Course Number** | CS 213                                                       |      | **Name**          | Brian Bird                                                   |
 | **CRN**           | Hybrid (on campus) 31462<br />Online 31463                   |      | **E-mail**        | [birdb@lanecc.edu](mailto:birdb@lanecc.edu)                  |
 | **Day & Time**    | Tu, Th 12:00&ndash;1:50                                      |      | **Office Hours**  | M&mdash;Th, 4:00&ndash;4:50 <br />In person & on Zoom        |
-| **Classroom**     | Bldg. 19, Room 126 and [Zoom](https://lanecc.zoom.us/j/95646808995) |      | **Office**        | Tu&mdash;Th: Bldg 19, Rm 152 and [Zoom](https://lanecc.zoom.us/j/8982554800) |
+| **Classroom**     | Bldg. 19, Room 126 and [Zoom](https://lanecc.zoom.us/j/95646808995) |      | **Office**        | M&mdash;Th: Bldg 19, Rm 152 and [Zoom](https://lanecc.zoom.us/j/8982554800) |
 
 <h2>Table of Contents</h2>
 
