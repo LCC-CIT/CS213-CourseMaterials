@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="author" content="Brian Bird">
+    <meta name="description" content="Course materials for CS 213, Artificial Intelligence Programming 2, at Lane Community College">
+    <title>CS 213: AI Programming 2</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
+    <!-- Used in link previews -->
+    <meta property="og:title" content="CS 213: AI Programming 2">
+    <meta property="og:type" content="website">
+    <meta property="og:image" content="https://lcc-cit.github.io/CS213-CourseMaterials/Images/CS213_course_image.jpg">
+    <meta property="og:url" content="https://lcc-cit.github.io/CS213-CourseMaterials/">
+    <meta property="og:description" content="Course materials for CS 213, Artificial Intelligence Programming 2, at Lane Community College">
+</head>
+<body>
+    <header class="container mt-4">
+        <h1>CS 213: Artificial Intelligence Programming 2</h1>
+        <div class="row align-items-center mt-3">
+            <div class="col-12 col-md-4 col-lg-3">
+                <figure class="mb-3">
+                    <img src="Images/CS213_course_image.jpg" alt="Colorful ribbons spreading out in all directions from a gray square" title="An artist’s view of a large language model" class="img-fluid rounded">
+                    <figcaption class="small text-body-secondary">Image: Tim West for Google DeepMind, <a href="https://unsplash.com/photos/a-bunch-of-colorful-wires-Lsf2CjZUygs">Unsplash</a>, <a href="https://unsplash.com/license">Unsplash License</a></figcaption>
+                </figure>
+            </div>
+            <div class="col-12 col-md-8 col-lg-9">
+                <p>Welcome to the course materials for CS 213 at Lane Community College. This course builds on CS 212 and covers more ways to write AI-powered software using Large Language Models (LLMs): running models on your own computer, AI-assisted and agentic coding, tool use, model routing, retrieval-augmented generation (RAG), fine-tuning, and quantization.</p>
+                <p>Assignments, quizzes, and due dates are on <a href="https://canvas.lanecc.edu/courses/5632">Canvas</a>.</p>
+                <p>
+                    <a href="CS213_GettingStartedGuide.html" class="btn btn-primary me-2 mb-2">Getting Started Guide</a>
+                    <a href="CS213_Syllabus.html" class="btn btn-secondary me-2 mb-2">Syllabus</a>
+                    <a href="https://github.com/LCC-CIT/CS213-Examples" class="btn btn-outline-secondary mb-2">Example Code</a>
+                </p>
+            </div>
+        </div>
+    </header>
+
+    <main class="container mt-4">
+        <h2 class="h4">Lecture Notes and Labs</h2>
+        <!-- Remove a week's "Preliminary" badge when you remove "(Preliminary)" from its Canvas module. -->
+        <p>Weeks marked Preliminary are drafts and may change. Please don't do the work in them until the label is removed.</p>
+        <div class="row">
+            <div class="col-12 col-lg-6">
+            <section class="mb-4">
+                <h3 class="h5">Week 1: Running Local Models</h3>
+                <ul class="list-group">
+                    <li class="list-group-item"><a href="LectureNotes/CS213-Unit01-0-Overview.html">Week 1 Overview</a></li>
+                    <li class="list-group-item"><a href="LectureNotes/CS213-Unit01-1-LocalModels.html">Local Models</a></li>
+                    <li class="list-group-item"><a href="Labs/Lab01-LocalLLM/CS213-Lab01-LocalModels.html">Lab 1: Running an LLM on a Local Machine</a></li>
+                </ul>
+            </section>
+            <section class="mb-4">
+                <h3 class="h5">Week 2: AI-Assisted and Agentic Coding <span class="badge text-bg-secondary fw-normal">Preliminary</span></h3>
+                <ul class="list-group">
+                    <li class="list-group-item"><a href="LectureNotes/CS213-Unit02-0-Overview.html">Week 2 Overview</a></li>
+                    <li class="list-group-item"><a href="LectureNotes/CS213-Unit02-1-AgenticCoding.html">AI-Assisted and Agentic Coding</a></li>
+                    <li class="list-group-item"><a href="LectureNotes/CS213-Unit02-2-ManagingCodingAgents.html">Managing a Coding Agent</a></li>
+                    <li class="list-group-item"><a href="Labs/Lab02-AgenticCoding/CS213-Lab02-AgenticCoding.html">Lab 2: Agentic Coding on an Existing Codebase</a></li>
+                </ul>
+            </section>
+            <section class="mb-4">
+                <h3 class="h5">Week 3: Local Inference in an App <span class="badge text-bg-secondary fw-normal">Preliminary</span></h3>
+                <ul class="list-group">
+                    <li class="list-group-item"><a href="LectureNotes/CS213-Unit03-0-Overview.html">Week 3 Overview</a></li>
+                    <li class="list-group-item"><a href="LectureNotes/CS213-Unit03-1-LocalInferenceInApps.html">Integrating Local Inference into an App</a></li>
+                    <li class="list-group-item"><a href="LectureNotes/CS213-Unit03-2-RunningModelsInYourApp.html">Running a Model Inside Your App</a></li>
+                    <li class="list-group-item"><a href="Labs/Lab03-LocalInferenceApp/CS213-Lab03-LocalInferenceApp.html">Lab 3: Building an App with a Local Model</a></li>
+                </ul>
+            </section>
+            <section class="mb-4">
+                <h3 class="h5">Week 4: Tool Use: Function Calling and MCP <span class="badge text-bg-secondary fw-normal">Preliminary</span></h3>
+                <ul class="list-group">
+                    <li class="list-group-item"><a href="LectureNotes/CS213-Unit04-0-Overview.html">Week 4 Overview</a></li>
+                    <li class="list-group-item"><a href="LectureNotes/CS213-Unit04-1-FunctionCalling.html">Function Calling</a></li>
+                    <li class="list-group-item"><a href="LectureNotes/CS213-Unit04-2-McpAndLocalModels.html">MCP and Local Models</a></li>
+                    <li class="list-group-item"><a href="Labs/Lab04-ToolUse/CS213-Lab04-ToolUse.html">Lab 4: Tool Use and MCP</a></li>
+                </ul>
+            </section>
+            <section class="mb-4">
+                <h3 class="h5">Week 5: Preview of Topics 6&ndash;9 and Midterm <span class="badge text-bg-secondary fw-normal">Preliminary</span></h3>
+                <ul class="list-group">
+                    <li class="list-group-item"><a href="LectureNotes/CS213-Unit05-0-Overview.html">Week 5 Overview</a></li>
+                    <li class="list-group-item"><a href="LectureNotes/CS213-Unit05-1-PreviewOfTopics6-9.html">Preview of Topics 6&ndash;9</a></li>
+                    <li class="list-group-item"><a href="LectureNotes/CS213-Unit05-2-MidtermReview.html">Midterm Review</a></li>
+                    <li class="list-group-item"><a href="LectureNotes/CS213-Unit05-3-AiCodeReview.html">AI Code Review</a></li>
+                    <li class="list-group-item"><a href="LectureNotes/CS213-MidtermStudyGuide.html">Midterm Study Guide</a></li>
+                    <li class="list-group-item"><a href="Labs/LabOptional-AiCodeReview/CS213-OptionalLab-AiCodeReview.html">Optional Lab: AI Code Review</a></li>
+                </ul>
+            </section>
+            </div>
+            <div class="col-12 col-lg-6">
+            <section class="mb-4">
+                <h3 class="h5">Week 6: Using a Model Router <span class="badge text-bg-secondary fw-normal">Preliminary</span></h3>
+                <ul class="list-group">
+                    <li class="list-group-item"><a href="LectureNotes/CS213-Unit06-0-Overview.html">Week 6 Overview</a></li>
+                    <li class="list-group-item"><a href="LectureNotes/CS213-Unit06-1-ModelRouters.html">Model Routers</a></li>
+                    <li class="list-group-item"><a href="LectureNotes/CS213-Unit06-2-BuildingARouter.html">Building a Router</a></li>
+                    <li class="list-group-item"><a href="Labs/Lab05-ModelRouter/CS213-Lab05-ModelRouter.html">Lab 5: Building a Model Router</a></li>
+                </ul>
+            </section>
+            <section class="mb-4">
+                <h3 class="h5">Week 7: Implementing RAG <span class="badge text-bg-secondary fw-normal">Preliminary</span></h3>
+                <ul class="list-group">
+                    <li class="list-group-item"><a href="LectureNotes/CS213-Unit07-0-Overview.html">Week 7 Overview</a></li>
+                    <li class="list-group-item"><a href="LectureNotes/CS213-Unit07-1-RAG.html">Retrieval-Augmented Generation</a></li>
+                    <li class="list-group-item"><a href="LectureNotes/CS213-Unit07-2-BuildingRAG.html">Building a RAG Pipeline</a></li>
+                    <li class="list-group-item"><a href="Labs/Lab06-RAG/CS213-Lab06-RAG.html">Lab 6: Retrieval-Augmented Generation</a></li>
+                </ul>
+            </section>
+            <section class="mb-4">
+                <h3 class="h5">Week 8: Fine-Tuning a Model <span class="badge text-bg-secondary fw-normal">Preliminary</span></h3>
+                <ul class="list-group">
+                    <li class="list-group-item"><a href="LectureNotes/CS213-Unit08-0-Overview.html">Week 8 Overview</a></li>
+                    <li class="list-group-item"><a href="LectureNotes/CS213-Unit08-1-FineTuning.html">Introduction to Fine-Tuning</a></li>
+                    <li class="list-group-item"><a href="LectureNotes/CS213-Unit08-2-FineTuningWorkflow.html">The Fine-Tuning Workflow</a></li>
+                    <li class="list-group-item"><a href="Labs/Lab07-FineTuning/CS213-Lab07-FineTuning.html">Lab 7: Fine-Tuning a Model</a></li>
+                </ul>
+            </section>
+            <section class="mb-4">
+                <h3 class="h5">Week 9: Quantizing a Model <span class="badge text-bg-secondary fw-normal">Preliminary</span></h3>
+                <ul class="list-group">
+                    <li class="list-group-item"><a href="LectureNotes/CS213-Unit09-0-Overview.html">Week 9 Overview</a></li>
+                    <li class="list-group-item"><a href="LectureNotes/CS213-Unit09-1-Quantization.html">How Quantization Works</a></li>
+                    <li class="list-group-item"><a href="LectureNotes/CS213-Unit09-2-QuantizingWithLlamaCpp.html">Quantizing a Model with llama.cpp</a></li>
+                    <li class="list-group-item"><a href="Labs/Lab08-Quantization/CS213-Lab08-Quantization.html">Lab 8: Quantizing a Model</a></li>
+                </ul>
+            </section>
+            <section class="mb-4">
+                <h3 class="h5">Week 10: Current Topics and Term Project <span class="badge text-bg-secondary fw-normal">Preliminary</span></h3>
+                <ul class="list-group">
+                    <li class="list-group-item"><a href="LectureNotes/CS213-Unit10-0-Overview.html">Week 10 Overview</a></li>
+                    <li class="list-group-item"><a href="LectureNotes/CS213-Unit10-1-CurrentTopics.html">Current Topics in AI Programming</a></li>
+                    <li class="list-group-item"><a href="LectureNotes/CS213-Unit10-2-TermProjectWorkshop.html">Term Project Workshop</a></li>
+                    <li class="list-group-item"><a href="LectureNotes/CS213-Unit10-3-Distillation.html">Model Distillation</a></li>
+                    <li class="list-group-item"><a href="Labs/Lab09-Distillation/CS213-Lab09-Distillation.html">Lab 9: Distilling a Model (Optional)</a></li>
+                </ul>
+            </section>
+            <section class="mb-4">
+                <h3 class="h5">Week 11: Finals Week <span class="badge text-bg-secondary fw-normal">Preliminary</span></h3>
+                <ul class="list-group">
+                    <li class="list-group-item"><a href="LectureNotes/CS213-Unit11-0-Overview.html">Week 11 Overview</a></li>
+                    <li class="list-group-item"><a href="LectureNotes/CS213-FinalStudyGuide.html">Final Study Guide</a></li>
+                </ul>
+            </section>
+            </div>
+        </div>
+    </main>
+
+    <footer class="container border-top mt-4 pt-3 mb-4 small">
+        CS 213 course materials by <a href="https://profbird.dev">Brian Bird</a>. <a href="https://github.com/LCC-CIT/CS213-CourseMaterials">View the GitHub repository</a>.
+    </footer>
+</body>
+</html>
